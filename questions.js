@@ -30994,7 +30994,7 @@ const questionSets = [
         "question": "请简述DES算法的基本过程。",
         "options": [],
         "analysis": "",
-        "answer": 3
+        "answer": 0
       },
       {
         "id": 157,
@@ -31563,6 +31563,7596 @@ const questionSets = [
         ],
         "analysis": "",
         "answer": 0
+      }
+    ]
+  },
+  {
+    "set_name": "2026考证单选题3",
+    "items": [
+      {
+        "id": 1,
+        "type": "single",
+        "question": "在职业道德实践中，要求做到公私分明，以下不符合要求的是（    ）。",
+        "options": [
+          "A. 正确认识公与私的关系",
+          "B. 树立奉献意识",
+          "C. 从细微处严格要求自己",
+          "D. 从自身利益为主，公私兼顾"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 2,
+        "type": "single",
+        "question": "公司应明确员工的雇佣条件和考察评价的方法与程序，减少因雇佣不当而产生的安全风险。人员考察的内容不包括（    ）。",
+        "options": [
+          "A. 身份考验、来自组织和个人的品格鉴定",
+          "B. 家庭背景情况调查",
+          "C. 学历和履历的真实性和完整性",
+          "D. 学术及专业资格"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 3,
+        "type": "single",
+        "question": "关于企业文化，你认为正确的是（    ）。",
+        "options": [
+          "A. 企业文化是企业管理的重要因素",
+          "B. 企业文化是企业的外在表象",
+          "C. 企业文化产生于改革开放过程中的中国",
+          "D. 企业文化建设的核心内容是文娱和体育活动"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 4,
+        "type": "single",
+        "question": "下列不属于企业文化功能的是（    ）。",
+        "options": [
+          "A. 整合功能",
+          "B. 激励功能",
+          "C. 强制功能",
+          "D. 自律功能"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 5,
+        "type": "single",
+        "question": "在（    ）情况下，一个组织应对公众和媒体公告其信息系统中发生的信息安全事件。",
+        "options": [
+          "A. 当信息安全事件的负面影响扩展到本组织以外时",
+          "B. 只要发生了安全事件就应当公告",
+          "C. 只有公众的什么财产安全受到巨大危害时才公告",
+          "D. 当信息安全事件平息之后"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 6,
+        "type": "single",
+        "question": "加强职业道德修养的方式不包括（    ）。",
+        "options": [
+          "A. 学习职业道德规范",
+          "B. 自我放纵",
+          "C. 以先进典型为标尺",
+          "D. 慎独"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 7,
+        "type": "single",
+        "question": "在下列做法中，符合举止得体要求的是（    ）。",
+        "options": [
+          "A. 态度谦卑",
+          "B. 感情热烈",
+          "C. 行为适度",
+          "D. 举止随意"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 8,
+        "type": "single",
+        "question": "管理员账号可以（    ）。",
+        "options": [
+          "A. 在客户机上使用",
+          "B. 在自己的私人电脑上登录",
+          "C. 在工作电脑上登录",
+          "D. 将账号密码告诉给关系较好的同事"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 9,
+        "type": "single",
+        "question": "微型计算机中，控制器的基本功能是（    ）。",
+        "options": [
+          "A. 实现算术运算和逻辑运算",
+          "B. 存储各种控制信息",
+          "C. 保持各种控制状态",
+          "D. 控制机器各个部件协调一致地工作"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 10,
+        "type": "single",
+        "question": "使用（    ）命令可以检查网络适配器是否工作正常等网络问题。",
+        "options": [
+          "A. tracert",
+          "B. netstat",
+          "C. ping",
+          "D. arp"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 11,
+        "type": "single",
+        "question": "下列选项列出的计算机系统由低到高分层顺序中，正确的是（    ）。",
+        "options": [
+          "A. 硬件-应用软件-操作系统-其他系统软件",
+          "B. 硬件-操作系统-其他系统软件-应用软件",
+          "C. 硬件-其他系统软件-操作系统-应用软件",
+          "D. 硬件-应用软件-其他系统软件-操作系统"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 12,
+        "type": "single",
+        "question": "对高级语言程序的下列叙述中，正确的是（    ）。",
+        "options": [
+          "A. 计算机语言中，只有机器语言属于低级语言",
+          "B. 高级语言源程序可以被计算机直接执行",
+          "C. C语言属于高级语言",
+          "D. 机器语言是与机器硬件是无关的"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 13,
+        "type": "single",
+        "question": "多媒体计算机的硬件主要体现在配备了（    ）。",
+        "options": [
+          "A. 显卡",
+          "B. 网卡",
+          "C. 声卡",
+          "D. 调制解调器"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 14,
+        "type": "single",
+        "question": "在Windows系统中，默认权限最低的用户组是（    ）。",
+        "options": [
+          "A. everyone",
+          "B. administrator",
+          "C. power user",
+          "D. users"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 15,
+        "type": "single",
+        "question": "在Linux系统中，要列出一个目录下的所有文件需要使用的命令行为（    ）。",
+        "options": [
+          "A. ls -l",
+          "B. ls",
+          "C. ls -a",
+          "D. ls -d"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 16,
+        "type": "single",
+        "question": "下列选项中，属于移动互联网设备主流的操作系统的是（    ）。",
+        "options": [
+          "A. 三星、苹果、微软",
+          "B. Unix、Linux",
+          "C. iOS、Android",
+          "D. Windows10、Windows2016 Server"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 17,
+        "type": "single",
+        "question": "数据库系统在其内部具有3级模式，用来描述数据库中全体数据的全局逻辑结构和特性的是（    ）。",
+        "options": [
+          "A. 外模式",
+          "B. 概念模式",
+          "C. 内模式",
+          "D. 存储模式"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 18,
+        "type": "single",
+        "question": "SQL语句中修改表结构的命令是（    ）。",
+        "options": [
+          "A. MODIFY TABLE",
+          "B. MODIFY STRUCTURE",
+          "C. ALTER TABLE",
+          "D. ALTER STRUCTURE"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 19,
+        "type": "single",
+        "question": "OSI 代表的是以下哪一项（    ）。",
+        "options": [
+          "A. Organization for Standards Institute",
+          "B. Organization for Internet Standards",
+          "C. Open Standards Institute",
+          "D. Open Systems Interconnection"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 20,
+        "type": "single",
+        "question": "TCP/IP协议体系结构中，IP层对应OSI/RM模型的（    ）。",
+        "options": [
+          "A. 会话层",
+          "B. 网络层",
+          "C. 数据链路层",
+          "D. 传输层"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 21,
+        "type": "single",
+        "question": "小于（    ）的 TCP/UDP 端口号已保留与现有服务所对应，大于此数字的端口号可自由分配。",
+        "options": [
+          "A. 199",
+          "B. 100",
+          "C. 1024",
+          "D. 2048"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 22,
+        "type": "single",
+        "question": "以下应用层协议中，可以用做邮件服务的协议有（    ）。",
+        "options": [
+          "A. TFTP",
+          "B. SMTP",
+          "C. SNMP",
+          "D. HTTP"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 23,
+        "type": "single",
+        "question": "当路由器接收的 IP 报文的 TTL 值等于 0 时，采取的处理方式是（    ）。",
+        "options": [
+          "A. 将该分组分片",
+          "B. 丢掉该分组",
+          "C. 转发该分组",
+          "D. 以上答案均不对"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 24,
+        "type": "single",
+        "question": "如果多个局域网要进行网络互连，并且需要它们处于不同的广播域，可以使用的网络互连设备是（    ）。",
+        "options": [
+          "A. 交换机",
+          "B. 集线器",
+          "C. 网桥",
+          "D. 路由器"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 25,
+        "type": "single",
+        "question": "无线局域网 WLAN的传输介质是（    ）。",
+        "options": [
+          "A. 无线电波",
+          "B. 红外线",
+          "C. 载波电流",
+          "D. 卫星通信"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 26,
+        "type": "single",
+        "question": "当 AC 为旁挂式组网时，如果数据是直接转发，则数据流（    ）AC；如果数据是隧道转发模式，则数据流（ A ）AC。",
+        "options": [
+          "A. 不经过，经过",
+          "B. 不经过，不经过",
+          "C. 经过，经过",
+          "D. 经过，不经过"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 27,
+        "type": "single",
+        "question": "在STP网络中，可以通过配置（    ）来指定根桥。",
+        "options": [
+          "A. 桥优先级",
+          "B. 端口速率",
+          "C. 双工模式",
+          "D. 管理IP"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 28,
+        "type": "single",
+        "question": "现代的病毒木马融合了（    ）这些新技术。",
+        "options": [
+          "A. 进程注入",
+          "B. 注册表隐藏",
+          "C. 漏洞扫描",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 29,
+        "type": "single",
+        "question": "当路由器的主控板发生故障，以下选项中不可能发生的是（    ）。",
+        "options": [
+          "A. 路由器自动切换到备用主控板进行工作",
+          "B. 转发数据包出现丢包情况",
+          "C. 切换备用主控板失败，路由器宕机",
+          "D. 路由器正常工作"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 30,
+        "type": "single",
+        "question": "下列哪个协议可提供“ping”和“traceroute”这样的故障诊断功能（    ）。",
+        "options": [
+          "A. ICMP",
+          "B. IGMP",
+          "C. ARP",
+          "D. RARP"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 31,
+        "type": "single",
+        "question": "等保2.0中，不属于双因子鉴别的是。（    ）。",
+        "options": [
+          "A. 口令+验证码",
+          "B. 口令+人脸识别",
+          "C. 口令+令牌",
+          "D. 口令+指纹"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 32,
+        "type": "single",
+        "question": "为保障网络安全，维护网络安全空间主权和国家安全、社会公共利益，保护公民、法人和其他组织的合法权益，促进经济社会信息化健康发展，加强在中华人民共和国境内建设、运营、维护和使用网络，以及网络安全的监督管理，2015年6月，第十二届全国人大常委会第十五次会议初次审议了一部法律草案，并于7月6日起在网上全文公布，向社会公开征求意见，这部法律草案是（    ）。",
+        "options": [
+          "A. 《中华人民共和国保守安全秘密法（草案）》",
+          "B. 《中华人民共和国国家安全法（草案）》",
+          "C. 《中华人民共和国网络安全法（草案）》",
+          "D. 《中华人民共和国互联网安全法（草案）》"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 33,
+        "type": "single",
+        "question": "OSI 参考模型物理层的主要功能是（    ）。",
+        "options": [
+          "A. 物理地址定义",
+          "B. 建立端到端连接",
+          "C. 在终端设备间传送比特流，定义了电压、接口、电缆标准和传输距离等",
+          "D. 将数据从某一端主机传送到另一端主机"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 34,
+        "type": "single",
+        "question": "以下不属于IP报文中的部分字段的含义和作用的是（    ）。",
+        "options": [
+          "A. 存活时间",
+          "B. 源IP地址",
+          "C. 源MAC地址",
+          "D. 片偏移"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 35,
+        "type": "single",
+        "question": "下列哪些IP地址是Ｂ类IP地址（    ）。",
+        "options": [
+          "A. 192.168.0.1",
+          "B. 168.0.128.1",
+          "C. 254.220.0.9",
+          "D. 12.30.0.1"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 36,
+        "type": "single",
+        "question": "当本地 TCP 进程需要发送4个数据段，每个段的长度为4字节，其第1个序列号为7806002。那么接收进程为表明其接收到第3个数据段而返回的确认号是（    ）。",
+        "options": [
+          "A. 7806010",
+          "B. 7806011",
+          "C. 7806014",
+          "D. 7806015"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 37,
+        "type": "single",
+        "question": "UDP自身不提供可靠性，但可在应用层上加一些ACK之类的可靠性机制。小于（    ）的TCP/UDP端口号已保留与现有服务一一对应，此数字以上的端口号可自由分配。",
+        "options": [
+          "A. 256",
+          "B. 512",
+          "C. 1024",
+          "D. 2048"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 38,
+        "type": "single",
+        "question": "下面关于POP3协议和SMTP协议功能论述正确的是（    ）。",
+        "options": [
+          "A. 用户代理和本地邮件服务器通信使用POP3，邮件服务器之间通信使用SMTP",
+          "B. 本地代理到远程邮件服务器用SMTP，邮件服务器到接收代理使用POP3",
+          "C. 本地代理到远程邮件服务器用POP3，邮件服务器到接收代理使用SMTP",
+          "D. 只有从远程邮件服务器读取邮件时，才使用POP3，其它的都使用SMTP"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 39,
+        "type": "single",
+        "question": "交换机是（    ）知道将帧转发到哪个端口的。",
+        "options": [
+          "A. 查询 MAC 地址表",
+          "B. 查询ARP 地址表",
+          "C. 读取帧的源 ARP 地址",
+          "D. 读取帧的源 MAC 地址"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 40,
+        "type": "single",
+        "question": "关于NAT技术，以下选项中错误的是（    ）。",
+        "options": [
+          "A. 使用NAT技术时的基本场景是：私网与公网进行通信",
+          "B. NAT技术可以在一定程度上节约公有IP地址资源",
+          "C. Easy IP是NAPT的一种特殊情况",
+          "D. IP地址中私有IP地址数量远小于公有IP地址数量，NAT技术的使用，可以节约私有IP地址资源。"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 41,
+        "type": "single",
+        "question": "VRP 不支持以下哪种方式对路由器进行配置（    ）。",
+        "options": [
+          "A. 通过 Telnet 对路由器进行配置",
+          "B. 通过 Console 口对路由器进行配置",
+          "C. 通过 FTP 对路由器进行配置",
+          "D. 通过 miniUSB 口对路由器进行配置"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 42,
+        "type": "single",
+        "question": "以下哪一项是中国无线局域网安全强制性标准（    ）。",
+        "options": [
+          "A. WiFi",
+          "B. WAPI",
+          "C. WLAN",
+          "D. WiMAX"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 43,
+        "type": "single",
+        "question": "Linux系统中，用户登录加密的密码存放在（    ）文件中。",
+        "options": [
+          "A. /etc/password",
+          "B. /etc/pwd",
+          "C. /etc/shadow",
+          "D. /etc/passwd"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 44,
+        "type": "single",
+        "question": "以下哪个密码符合创建用户时默认的密码复杂性要求：（    ）。",
+        "options": [
+          "A. Ab1@",
+          "B. iaoLli1#",
+          "C. bcdefGhijklm",
+          "D. user"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 45,
+        "type": "single",
+        "question": "安全模型中，（    ）是状态机模型的一种，它将系统的安全状态表示成一个大的矩形阵列：每个主体拥有一行，每个客体拥有一列，交叉项表示主体对客体的访问模式。",
+        "options": [
+          "A. 存取矩阵模型",
+          "B. 网格化模型",
+          "C. 条带化模型",
+          "D. 安全阵列模型"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 46,
+        "type": "single",
+        "question": "TCSEC（可信计算机系统评估标准）将网络安全分为（    ）类应用服务的职责。",
+        "options": [
+          "A. 一",
+          "B. 二",
+          "C. 三",
+          "D. 四"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 47,
+        "type": "single",
+        "question": "（    ）公司在2013年开始向零信任架构转型之后，带动“零信任”安全架构的流行。",
+        "options": [
+          "A. 亚马逊",
+          "B. Intuit",
+          "C. 腾讯",
+          "D. Google"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 48,
+        "type": "single",
+        "question": "以下哪一项不是单机状态下的安全措施（    ）。",
+        "options": [
+          "A. 物理保护计算机，不允许非授权人员接触计算机",
+          "B. 访问控制，非授权人员无法读取或复制计算机中的信息",
+          "C. 防止计算机感染病毒",
+          "D. 禁止接入任何输出设备"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 49,
+        "type": "single",
+        "question": "签名不可以解决的鉴别问题有（    ）。",
+        "options": [
+          "A. 发送者伪造",
+          "B. 发送者否认",
+          "C. 接收方篡改",
+          "D. 第三方冒充"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 50,
+        "type": "single",
+        "question": "网络安全中的访问控制规则是处理主体对客体访问（    ）的合法性问题，一个主体只能访问经过授权使用的给定客体。",
+        "options": [
+          "A. 权限设置",
+          "B. 机制设置",
+          "C. 方法设置",
+          "D. 对象设置"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 51,
+        "type": "single",
+        "question": "最小权限的英文缩写是（    ）。",
+        "options": [
+          "A. PSAP",
+          "B. PPP",
+          "C. PSA",
+          "D. POLP"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 52,
+        "type": "single",
+        "question": "按照通用标准规范，安全审计主要包含数据生成、事件选择、事件存储、自动响应、（    ）、审计复核6个主要功能模块。",
+        "options": [
+          "A. 审计选择",
+          "B. 事件分析",
+          "C. 审计分析",
+          "D. 事件处理"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 53,
+        "type": "single",
+        "question": "在Linux系统中添加新用户的命令是（    ）。",
+        "options": [
+          "A. groupadd",
+          "B. usermod",
+          "C. userdel",
+          "D. useradd"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 54,
+        "type": "single",
+        "question": "在windows server系统中，为有效防止“穷举法”破解用户密码，应采取（    ）。",
+        "options": [
+          "A. 用户权利指派策略",
+          "B. 安全选项策略",
+          "C. 审核对象访问策略",
+          "D. 账户锁定策略"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 55,
+        "type": "single",
+        "question": "好的加密算法只能采用（    ）方法破译密文。",
+        "options": [
+          "A. 穷举",
+          "B. 数学分析",
+          "C. 明文和密文对照",
+          "D. 分析密文规律"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 56,
+        "type": "single",
+        "question": "数据库的（    ）是指数据的正确性和相容性。",
+        "options": [
+          "A. 安全性",
+          "B. 完整性",
+          "C. 并发控制",
+          "D. 恢复"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 57,
+        "type": "single",
+        "question": "恶意代码攻击模型整个作用过程中，通常第一部分的职责是（    ）。",
+        "options": [
+          "A. 侵入系统",
+          "B. 隐蔽策略",
+          "C. 潜伏",
+          "D. 维持或提升现有特权"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 58,
+        "type": "single",
+        "question": "（    ）不是特洛伊木马所窃取的信息。",
+        "options": [
+          "A. 计算机名字",
+          "B. 硬件信息",
+          "C. QQ用户密码",
+          "D. 系统文件"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 59,
+        "type": "single",
+        "question": "加壳的工具分为压缩壳和（    ）。",
+        "options": [
+          "A. 解压壳",
+          "B. 编辑壳",
+          "C. 保护壳",
+          "D. 加密壳"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 60,
+        "type": "single",
+        "question": "软件逆向工程是指软件开发过程的逆向过程，即从可运行的程序系统出发，对目标文件进行（    ），从而得出对应的源程序、系统结构以及相关设计原理和算法思想等。",
+        "options": [
+          "A. 反追踪",
+          "B. 反汇编",
+          "C. 反编译",
+          "D. 逆推"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 61,
+        "type": "single",
+        "question": "网络应用服务，是（    ），包括网站建设、虚拟主机、企业邮箱等服务。",
+        "options": [
+          "A. 在网络环境中为客户端提供各种服务的专用计算机系统",
+          "B. 互联网基础服务资讯提供平台",
+          "C. 为客户提供本地服务的程序",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 62,
+        "type": "single",
+        "question": "常见的应用服务有（    ）。",
+        "options": [
+          "A. VPN",
+          "B. DNS",
+          "C. E-mail",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 63,
+        "type": "single",
+        "question": "DNS服务是基于（    ）协议。",
+        "options": [
+          "A. HTTP",
+          "B. TCP",
+          "C. UDP",
+          "D. FTP"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 64,
+        "type": "single",
+        "question": "Windows的DNS服务配置过程中，将域名解析为IP地址，需要配置（    ）。",
+        "options": [
+          "A. 正向查找区域",
+          "B. 反向查找区域",
+          "C. 正向解析区域",
+          "D. 反向解析区域"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 65,
+        "type": "single",
+        "question": "DNS常见的威胁有（    ）。",
+        "options": [
+          "A. DNS隧道",
+          "B. DNS缓存中毒",
+          "C. DNS劫持/重定向",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 66,
+        "type": "single",
+        "question": "对DNS防护方法-分割DNS错误的说法是（    ）。",
+        "options": [
+          "A. 将内部DNS服务器和外部DNS服务器分隔开的网络配置方案",
+          "B. 为互联网服务的外部DNS服务器包含对外禁止访问的内部网络系统的相关服务",
+          "C. 内部DNS服务器专用来为内部网络系统进行名称解析，使得内部网络用户可以通过它连接到其他内部系统，其中就包括内部防火墙和内部DMZ",
+          "D. 外部DNS使得外部网络能够解析出主防火墙、外部DNS服务器、外部DMZ区的主机名字，但不能解析出内部网络系统主机的名字"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 67,
+        "type": "single",
+        "question": "WEB服务器使用的协议为HTTP或HTTPS，其中HTTP协议也称（    ）。",
+        "options": [
+          "A. 文件传输协议",
+          "B. 动态主机配置协议",
+          "C. 超文本传输协议",
+          "D. 域名解释协议"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 68,
+        "type": "single",
+        "question": "在配置IIS的网站时，希望在同一个服务器发布多个网站，可通过配置（    ）实现。",
+        "options": [
+          "A. 不同网站不同端口号",
+          "B. 不同网站不同MAC地址",
+          "C. 不同网站不同域名",
+          "D. 不同网站不同IP地址"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 69,
+        "type": "single",
+        "question": "常见的WEB攻击不包括（    ）。",
+        "options": [
+          "A. XSS攻击",
+          "B. SQL注入",
+          "C. ARP攻击",
+          "D. DDOS攻击"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 70,
+        "type": "single",
+        "question": "与传统端点安全防护采用预设安全策略的静态防御技术相比，下列有关EDR描述的说法中，错误的是（    ）。",
+        "options": [
+          "A. EDR加强了威胁检测的能力",
+          "B. EDR加强了响应取证的能力",
+          "C. EDR可以在威胁造成危害后立即进行检测和阻止",
+          "D. EDR具有能够快速检测、识别、监控和处理端点事件的能力"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 71,
+        "type": "single",
+        "question": "使用FTP服务传输文件，下列说法错误的是（    ）。",
+        "options": [
+          "A. FTP协议是文件传输协议",
+          "B. FTP是单通道传输协议",
+          "C. FTP协议是可靠的传输协议",
+          "D. IIS中可以添加FTP网站"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 72,
+        "type": "single",
+        "question": "常用的FTP服务器工具不包括（    ）。",
+        "options": [
+          "A. IIS",
+          "B. CuteFTP",
+          "C. Server-U",
+          "D. FileZilla"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 73,
+        "type": "single",
+        "question": "FTP常见的威胁不包括（    ）。",
+        "options": [
+          "A. 目录遍历攻击",
+          "B. ARP攻击",
+          "C. DDOS攻击",
+          "D. XSS攻击"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 74,
+        "type": "single",
+        "question": "配置IIS的 FTP 服务中，为防止FTP匿名登录，我们在FTP身份验证中（    ）。",
+        "options": [
+          "A. 启用匿名身份验证",
+          "B. 禁用匿名身份验证",
+          "C. 启用基本身份验证",
+          "D. 禁用基本身份验证"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 75,
+        "type": "single",
+        "question": "DHCP服务的作用是（    ）。",
+        "options": [
+          "A. 在局域网内为主机动态分配IP地址、子网掩码、网关、DNS等配置",
+          "B. 建立视频浏览服务",
+          "C. 在局域网内动态监视非法流量",
+          "D. 建立文件传输"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 76,
+        "type": "single",
+        "question": "在Ubuntu Linux中，DHCP的配置文件中有如下配置\nsubnet 172.16.33.0 netmask 255.255.255.0{\nrange 172.16.33.100 172.16.33.200;\noption domain-name-servers 172.16.33.1;\noption subnet-mask 255.255.255.0;\noption routers 172.16.33.254;\n}\n以下说法正确的是（  ）。",
+        "options": [
+          "A. DNS服务器的地址是172.16.33.1",
+          "B. 地址池中可以动态分配的IP地址有101个",
+          "C. DHCP分配的子网是172.16.33.0/16",
+          "D. 默认网关的IP地址是172.16.33.1"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 77,
+        "type": "single",
+        "question": "仿冒DHCP Server攻击的原理是（    ）。",
+        "options": [
+          "A. 当攻击者私自安装并运行DHCP Server 程序后，可以将自己伪装成DHCP Server",
+          "B. 攻击者利用ARP机制，欺骗客户端把攻击者当成DHCP服务器，把发向DHCP服务器的流量发给攻击者；同理，攻击者欺骗DHCP服务器，把攻击者当成DHCP客户端，把发向DHCP客户端的流量发给攻击者",
+          "C. 攻击者持续大量地向DHCP服务器申请IP地址，直到耗尽DHCP服务器地址池的IP地址，使DHCP服务器无法再给正常的主机分配IP地址",
+          "D. 通过拦截正常的网络通信数据，并进行数据篡改和嗅探，而通信的双方却毫不知情"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 78,
+        "type": "single",
+        "question": "为防范DHCP欺骗攻击，可配置（    ）来防范。",
+        "options": [
+          "A. DHCP Sniffer",
+          "B. DHCP Security",
+          "C. DHCP Snooping",
+          "D. DHCP flooding"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 79,
+        "type": "single",
+        "question": "在Linux中，可以使用Windows和Linux共享文件的工具是（    ）。",
+        "options": [
+          "A. DNS",
+          "B. Samba",
+          "C. DNS",
+          "D. DHCP"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 80,
+        "type": "single",
+        "question": "配置IPSec VPN实现总公司和分公司内网之间通过互联网安全的访问，需部署封装方式为（    ）。",
+        "options": [
+          "A. 传输模式",
+          "B. 通用模式",
+          "C. 专用模式",
+          "D. 隧道模式"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 81,
+        "type": "single",
+        "question": "以下对于VLAN的描述中，正确的是（    ）。",
+        "options": [
+          "A. 计算机可以产生并发送带Tag的IEEE 802.1Q帧",
+          "B. 部署VLAN时，交换机和计算机上都需要进行VLAN相关的配置",
+          "C. 在现实网络中，应用最为广泛的VLAN是三层VLAN",
+          "D. 在企业网络中，VLAN划分最多的方式是基于端口的VLAN划分"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 82,
+        "type": "single",
+        "question": "命令port trunk allow-pass vlan all的作用是（    ）。",
+        "options": [
+          "A. 该端口上允许所有VLAN的数据帧通过",
+          "B. 与该端口相连接的对端端口必须同时配置 port trunk permit vlan all",
+          "C. 相连的对端设备可以动态确定允许哪些VLAN ID通过",
+          "D. 若为相连的远端设备配置了port default vlan 3命令，则两台设备之间的VLAN 3无法互通"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 83,
+        "type": "single",
+        "question": "关于STP，下列描述正确的是（    ）。",
+        "options": [
+          "A. 端口的状态有可能从Listening状态直接迁移到Forwarding状态",
+          "B. 端口的状态有可能从Learning状态直接退回到Listening状态",
+          "C. 处于Blocking状态的端口是不能接收和发送STP协议帧的",
+          "D. 处于Blocking状态的端口是不能转发用户数据帧的"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 84,
+        "type": "single",
+        "question": "可以快速清除路由器的路由表动态信息来重新获得新的路由信息的选项是（    ）。",
+        "options": [
+          "A. 重新启动路由器",
+          "B. router#clear ip route *",
+          "C. 删除运行的动态路由协议",
+          "D. router#clear ip routing"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 85,
+        "type": "single",
+        "question": "静态路由的默认优先级为（    ）。",
+        "options": [
+          "A. 0",
+          "B. 60",
+          "C. 100",
+          "D. 120"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 86,
+        "type": "single",
+        "question": "交换机1已完成stelnet的配置，登录地址为192.168.0.1，用户名为admin密码为Test@123，那么从另外一台交换机2通过stelnet登录交换机1的命令是（    ）。",
+        "options": [
+          "A. Stelnet 192.168.0.1",
+          "B. Stelnet 192.168.0.1 admin",
+          "C. Stelnet 192.168.0.1 admin Test@123",
+          "D. Stelnet 192.168.0.1 Test@123"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 87,
+        "type": "single",
+        "question": "要从一台路由器远程登录到一台路由器，使用的应用程序为Telnet和（    ）。",
+        "options": [
+          "A. FTP",
+          "B. SSH",
+          "C. Http",
+          "D. ICMP"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 88,
+        "type": "single",
+        "question": "用管理用户权限对交换机恢复初始配置时，则下面哪项操作是必须的（    ）。",
+        "options": [
+          "A. 重置 saved configuration并重启",
+          "B. 清除 current configuration",
+          "C. 重启交换机",
+          "D. 重新指定下次启动加载的配置文件"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 89,
+        "type": "single",
+        "question": "华为路由器关闭ssh服务的命令是（    ）。",
+        "options": [
+          "A. ssh stop",
+          "B. ssh unable",
+          "C. ssh server stop",
+          "D. undo stelnet server enable"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 90,
+        "type": "single",
+        "question": "在Windows Server 2016操作系统中，管理员无法更改（    ）组的成员关系，但是可以为其分配权限和权利。",
+        "options": [
+          "A. Performance Monitor Users",
+          "B. Users",
+          "C. Administrator",
+          "D. Everyone"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 91,
+        "type": "single",
+        "question": "在Windows Server 2016操作系统中，NTFS文件权限主要包括（    ）、写入、读取和执行、修改。",
+        "options": [
+          "A. 读取",
+          "B. 替代",
+          "C. 列出文件夹目录",
+          "D. 删除"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 92,
+        "type": "single",
+        "question": "Linux系统账号分为（    ）、普通用户、内置用户。",
+        "options": [
+          "A. 超级用户",
+          "B. 匿名用户",
+          "C. 一般用户",
+          "D. 来宾用户"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 93,
+        "type": "single",
+        "question": "在Linux系统中，为当前账户创建密码的命令是（    ）。",
+        "options": [
+          "A. adduser",
+          "B. useradd",
+          "C. usermod",
+          "D. passwd"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 94,
+        "type": "single",
+        "question": "Linux系统中，文件权限类型不包括（    ）。",
+        "options": [
+          "A. 可读",
+          "B. 可写",
+          "C. 可复制",
+          "D. 可执行"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 95,
+        "type": "single",
+        "question": "资源安全管理通常会保护关键分区和（    ）。",
+        "options": [
+          "A. 用户",
+          "B. 个人信息",
+          "C. 文件",
+          "D. 日志系统"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 96,
+        "type": "single",
+        "question": "在Linux中，（    ）做法不能提升网络安全性。",
+        "options": [
+          "A. 使用ssh远程登录Linux系统",
+          "B. 定期检查系统中的日志",
+          "C. 防止ping",
+          "D. 关闭防火墙"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 97,
+        "type": "single",
+        "question": "Linux系统安全增强技术包括（    ）。",
+        "options": [
+          "A. 启用匿名访问",
+          "B. 配置最大权限",
+          "C. 开放远程访问",
+          "D. 禁用较弱口令"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 98,
+        "type": "single",
+        "question": "访问控制不包括包括（    ）。",
+        "options": [
+          "A. 自主访问控制",
+          "B. 强制访问控制",
+          "C. 基于角色的访问控制",
+          "D. 基于用户的访问控制"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 99,
+        "type": "single",
+        "question": "常见的访问控制模型有基于角色访问控制、（    ）、强制访问控制和基于属性访问控制几种。",
+        "options": [
+          "A. 基于权限访问控制",
+          "B. 自主访问控制",
+          "C. 基于时间访问控制",
+          "D. 端口访问控制"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 100,
+        "type": "single",
+        "question": "在访问控制策略制定端口、IP时是考虑（    ）。",
+        "options": [
+          "A. 不同网络应用的安全需求",
+          "B. 所有和应用相关的信息的确认",
+          "C. 网络信息传播和授权策略",
+          "D. 访问权限的更新与维护"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 101,
+        "type": "single",
+        "question": "操作系统官方公司为了防止攻击，不断推出（    ）包以保证系统的安全性。",
+        "options": [
+          "A. 程序",
+          "B. 补丁",
+          "C. 代码",
+          "D. APP"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 102,
+        "type": "single",
+        "question": "windows更新系统补丁的三种方法是：系统更新、（    ）和手动更新。",
+        "options": [
+          "A. 定时更新",
+          "B. 工具软件更新",
+          "C. 最大化更新",
+          "D. 有权更新"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 103,
+        "type": "single",
+        "question": "计算机病毒的防治技术可分成（    ）、消除、免疫、防御四个阶段。",
+        "options": [
+          "A. 预防",
+          "B. 杀除",
+          "C. 复制",
+          "D. 检测"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 104,
+        "type": "single",
+        "question": "关于基于特征的扫描技术，（    ）描述是错误的。",
+        "options": [
+          "A. 事先建立病毒特征库",
+          "B. 病毒特征可以标识未发现的病毒",
+          "C. 病毒特征是通过分析已经发现的病毒提取的",
+          "D. 病毒特征是可以标识某个病毒的一段代码或文本内容"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 105,
+        "type": "single",
+        "question": "病毒检测技术种类不包括（    ）。",
+        "options": [
+          "A. 反病毒程序计算各个可执行程序的校验",
+          "B. 反病毒程序常驻系统内存",
+          "C. 运行脚本程序反病毒",
+          "D. 从感染病毒的程序中清除病毒"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 106,
+        "type": "single",
+        "question": "防病毒软件使用中，上网时间超时弹出弹窗提示并断网的功能属于（    ）。",
+        "options": [
+          "A. U盘使用控制",
+          "B. 网站内容控制",
+          "C. 程序执行控制",
+          "D. 上网时段控制"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 107,
+        "type": "single",
+        "question": "下列选项中，（    ）是Internet的最高层域名。",
+        "options": [
+          "A. edu",
+          "B. www",
+          "C. gov",
+          "D. cn"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 108,
+        "type": "single",
+        "question": "负责IP地址与域名之间转换的是（    ）。",
+        "options": [
+          "A. DNS系统",
+          "B. FTP系统",
+          "C. UNIX系统",
+          "D. Windows NT系统"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 109,
+        "type": "single",
+        "question": "URL的组成是：协议名或传送方式://服务器域名或IP地址:端口号/路径/文件名，以下说法正确的是（    ）。",
+        "options": [
+          "A. 端口号是各种协议约定的逻辑端口，必须要写",
+          "B. 网页所在服务器的名称只能用域名表示",
+          "C. 在URL中只能使用http协议",
+          "D. URL用来表示网页所在服务器的名称及存放的路径"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 110,
+        "type": "single",
+        "question": "以下（    ）操作可以提高浏览器的安全性。\n①关闭自动完成\n②安全配置ActiveX\n③安全配置脚本\n④开启防火墙",
+        "options": [
+          "A. ②③④",
+          "B. ①③④",
+          "C. ①②③④",
+          "D. ①②④"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 111,
+        "type": "single",
+        "question": "以下关于DOS攻击的描述，正确的是（    ）。",
+        "options": [
+          "A. 不需要侵入受攻击的系统",
+          "B. 以窃取目标系统上的机密信息为目的",
+          "C. 导致目标系统无法处理正常用户的请求",
+          "D. 如果目标系统没有漏洞，远程攻击就不可能成功"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 112,
+        "type": "single",
+        "question": "某银行为用户提供网上服务，允许用户通过浏览器管理自己的银行卡账户信息。为保障通信的安全，该Web服务器可选的协议是（    ）。",
+        "options": [
+          "A. POP",
+          "B. SNMP",
+          "C. HTTP",
+          "D. HTTPS"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 113,
+        "type": "single",
+        "question": "下列选项中，（    ）是渗透测试的优势。",
+        "options": [
+          "A. 渗透测试以攻击者的思维模拟真实攻击，能发现如配置错误等运行维护期产生的漏洞",
+          "B. 渗透测试是用软件代替人工的一种测试方法，因此测试效率更高",
+          "C. 渗透测试使用人工进行测试，不依赖软件，因此测试更加准确",
+          "D. 渗透测试中必须要查看软件源代码，因此测试中发现的漏洞更多"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 114,
+        "type": "single",
+        "question": "下列选项中，不属于域名备案信息审核需要经过的步骤的是（    ）。",
+        "options": [
+          "A. 服务器ISP接入商审核",
+          "B. 待提交至通管局审核",
+          "C. 待通管局审核",
+          "D. 中国互联网络信息中心审核"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 115,
+        "type": "single",
+        "question": "下列关于《互联网域名管理办法》的规定，叙述错误的是（    ）。",
+        "options": [
+          "A. 任何组织和个人不得妨碍互联网域名系统的安全和稳定运行",
+          "B. \".CN\"和\".中国\"是中国的国家顶级域名",
+          "C. 中国互联网域名体系由中国互联网络信息中心予以公告",
+          "D. 提供域名服务，应当遵守国家相关法律法规，符合相关技术规范和标准"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 116,
+        "type": "single",
+        "question": "CDN的主要功能不包括（    ）。",
+        "options": [
+          "A. 节省骨干网带宽，减少带宽需求量",
+          "B. 降低“通信风暴”的影响，提高网络访问的稳定性",
+          "C. 通过阻断冗余链路来消除网络中可能存在的环路",
+          "D. 提供服务器端加速，解决由于用户访问量大造成的服务器过载问题"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 117,
+        "type": "single",
+        "question": "安全备份的策略不包括（    ）。",
+        "options": [
+          "A. 所有网络基础设施设备的配置和软件",
+          "B. 所有提供网络服务的服务器配置",
+          "C. 网络服务",
+          "D. 定期验证备份文件的正确性和完整性"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 118,
+        "type": "single",
+        "question": "（    ）就是每次备份的数据是相对于上一次全备份之后新增加的和修改过的数据。",
+        "options": [
+          "A. 完全备份",
+          "B. 增量备份",
+          "C. 差分备份",
+          "D. 按需备份"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 119,
+        "type": "single",
+        "question": "使用操作系统安装光盘重启计算机，若要启动恢复控制台要按下的键是（    ）。",
+        "options": [
+          "A. R",
+          "B. C",
+          "C. A",
+          "D. S"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 120,
+        "type": "single",
+        "question": "以下关于热备份的不足之处说法不正确的是（    ）。",
+        "options": [
+          "A. 不能出错，否则后果严重",
+          "B. 热备份不成功，所得结果不可用于时间点的恢复",
+          "C. 备份耗时长，恢复速度不够快",
+          "D. 由于难于维护，所以要特别仔细小心，不允许“以失败告终”"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 121,
+        "type": "single",
+        "question": "一台Windows主机初次启动，如果无法从DHCP服务器获取IP地址，那么此主机可能会使用下面（    ）IP地址。",
+        "options": [
+          "A. 0.0.0.0",
+          "B. 127.0.0.1",
+          "C. 169.254.2.33",
+          "D. 255.255.255.255"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 122,
+        "type": "single",
+        "question": "在TCP协议中，用于进行流量控制的字段为（    ）。",
+        "options": [
+          "A. 端口号",
+          "B. 序列号",
+          "C. 应答编号",
+          "D. 窗口"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 123,
+        "type": "single",
+        "question": "若要诊断网络是否通畅，是否丢包，则可使用的诊断命令是（    ）。",
+        "options": [
+          "A. ping",
+          "B. tracert",
+          "C. netstat",
+          "D. nslookup"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 124,
+        "type": "single",
+        "question": "网络延迟和丢包率的常用命令是（    ）。",
+        "options": [
+          "A. ping",
+          "B. telnet",
+          "C. ftp",
+          "D. rlogin"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 125,
+        "type": "single",
+        "question": "要显示本机路由表信息，可以执行（    ）命令。",
+        "options": [
+          "A. netstat -e -s",
+          "B. netstat -c",
+          "C. netstat -r",
+          "D. netstat -s"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 126,
+        "type": "single",
+        "question": "Pathping命令是结合了ping和（    ）的一个路由跟踪命令。",
+        "options": [
+          "A. ping",
+          "B. tracert",
+          "C. arp",
+          "D. ipconfig"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 127,
+        "type": "single",
+        "question": "要添加一条到达目标10.41.0.0（子网掩码为255.255.255.0）的路由，下一个跃点的地址为10.27.0.1，则输入（    ）命令。",
+        "options": [
+          "A. route add 10.41.0.0 mask 255.255.0.0 10.27.0.1",
+          "B. route add 10.41.0.0 mask 0.0.255.255 10.27.0.1",
+          "C. route add 10.27.0.1 mask 255.255.0.0 10.41.0.0",
+          "D. route add 10.27.0.1 mask 0.0.255.255 10.41.0.0"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 128,
+        "type": "single",
+        "question": "在Windows系统中，可以使用（    ）命令测试DNS正向解析功能。",
+        "options": [
+          "A. arp",
+          "B. nslookup",
+          "C. cernet",
+          "D. netstat"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 129,
+        "type": "single",
+        "question": "Iftop命令的功能是（    ）。",
+        "options": [
+          "A. 管理网络环境、服务、用户、登录等本地信息",
+          "B. 显示或修改本地IP路由表的条目",
+          "C. 允许从本地或远程显示或修改当前正在运行的计算机的网络配置",
+          "D. 可以用来监控网卡的实时流量（可以指定网段）、反向解析IP、显示端口信息等"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 130,
+        "type": "single",
+        "question": "拒绝服务攻击是（    ）。",
+        "options": [
+          "A. 用超出被攻击目标处理能力的海量数据包消耗可用系统、带宽资源等方法的攻击",
+          "B. 全称是Distributed Denied of Services",
+          "C. 拒绝来自一台服务器所发送回应请求的指令",
+          "D. 入侵控制一台服务器后远程关机"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 131,
+        "type": "single",
+        "question": "SYN扫描首先向目标主机发送连接请求，当目标主机返回响应后，立即切断连接过程，并查看响应情况。如果目标主机返回（    ），表示目标主机的该端口开放。",
+        "options": [
+          "A. SYN/ACK",
+          "B. RESET信息",
+          "C. RST/ACK",
+          "D. ID头信息"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 132,
+        "type": "single",
+        "question": "下列选项中，不属于缓冲区溢出的是（    ）。",
+        "options": [
+          "A. 堆栈溢出",
+          "B. 堆溢出",
+          "C. 基于Lib库的溢出",
+          "D. 数组溢出"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 133,
+        "type": "single",
+        "question": "下列工具中属于日常用来扫描Web漏洞的是（    ）。",
+        "options": [
+          "A. IBM APPSCAN",
+          "B. Nessus",
+          "C. Nmap",
+          "D. X-SCAN"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 134,
+        "type": "single",
+        "question": "社会工程学常被黑客用于（    ）。",
+        "options": [
+          "A. 口令获取",
+          "B. ARP攻击",
+          "C. 重放攻击",
+          "D. DDoS攻击"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 135,
+        "type": "single",
+        "question": "根据安全事件的危害程度，分为三类安全事件，其中不包括（    ）。",
+        "options": [
+          "A. 重大安全事件",
+          "B. 严重安全事故",
+          "C. 一般安全事件",
+          "D. 次要安全事件"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 136,
+        "type": "single",
+        "question": "攻击者向程序的缓冲区写入超过其长度的数据，从而破坏程序的堆栈结构，使程序转向执行他们所设计的入侵程序，以达到其攻击的目的，这是利用系统的（    ）漏洞。",
+        "options": [
+          "A. 缓冲器溢出",
+          "B. 热键",
+          "C. 服务拒绝",
+          "D. 升级程序"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 137,
+        "type": "single",
+        "question": "下面关于网络钓鱼错误的说法是（    ）。",
+        "options": [
+          "A. 攻击者利用欺骗性的电子邮件和伪造的 Web 站点来进行网络诈骗活动",
+          "B. 受骗者往往会泄露自己的私人资料，如信用卡号、银行卡账户、身份证号等内容",
+          "C. 传播恶意代码",
+          "D. 诈骗者通常会将自己伪装成网络银行、在线零售商和信用卡公司等可信的品牌，骗取用户的私人信息"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 138,
+        "type": "single",
+        "question": "通过名称判断以下（    ）病毒是木马病毒。",
+        "options": [
+          "A. Worm_downad.dd",
+          "B. Tspy_qqpass.ajr",
+          "C. Troj_generic.apc",
+          "D. Bkdr_delf.hko"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 139,
+        "type": "single",
+        "question": "下列不属于数据库漏洞的是（    ）。",
+        "options": [
+          "A. 社会工程学攻击",
+          "B. SQL注入",
+          "C. 拒绝服务攻击",
+          "D. 弱密码"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 140,
+        "type": "single",
+        "question": "下面哪些方法对防御文件上传攻击有帮助（    ）。",
+        "options": [
+          "A. 限制上传目录，并自动重命名",
+          "B. 使用JS验证上传文件的类型、使用后缀名和文件类型等多方面检查并限制上传文件类型",
+          "C. 重命名",
+          "D. 使用Content-Type检查并限制上传文件类型"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 141,
+        "type": "single",
+        "question": "下列对越权攻击的解释最准确的是（    ）。",
+        "options": [
+          "A. 引诱用户点击虚拟网络连接的一种攻击方法",
+          "B. 应用在检查授权时存在纰漏，使得攻击者在获得低权限用户账户后，利用一些方式绕过权限检查，访问或者操作其他用户或者更高权限",
+          "C. 一种很强大的木马攻击手段",
+          "D. 将恶意代码嵌入到用户浏览器的WEB页面中，从而达到恶意的目的"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 142,
+        "type": "single",
+        "question": "代码审核分类不包括（    ）。",
+        "options": [
+          "A. 正式的代码审查",
+          "B. 结对编程",
+          "C. 轻量型的正式代码审查",
+          "D. 轻量型的非正式代码审查"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 143,
+        "type": "single",
+        "question": "动态类型编程语言不包括（    ）。",
+        "options": [
+          "A. JS",
+          "B. PYTHON",
+          "C. PHP",
+          "D. C++"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 144,
+        "type": "single",
+        "question": "渗透测试的分类不包括（    ）。",
+        "options": [
+          "A. 白盒测试",
+          "B. 蓝盒测试",
+          "C. 灰盒测试",
+          "D. 黑盒测试"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 145,
+        "type": "single",
+        "question": "恶意代码的共同特征不包含（    ）。",
+        "options": [
+          "A. 恶意的目的",
+          "B. 本身是计算机程序",
+          "C. 通过执行发生作用",
+          "D. 索取钱财"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 146,
+        "type": "single",
+        "question": "反向连接后门和普通后门的区别是（    ）。",
+        "options": [
+          "A. 这种后门无法清除",
+          "B. 根本没有区别",
+          "C. 只能由控制端主动连接，所以防止外部连入即可",
+          "D. 主动连接控制端、防火墙配置不严格时可以穿透防火墙"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 147,
+        "type": "single",
+        "question": "实现蠕虫之间、蠕虫同黑客之间进行交流功能的是（    ）蠕虫程序扩展功能模块。",
+        "options": [
+          "A. 控制模块",
+          "B. 破坏模块",
+          "C. 隐藏模块",
+          "D. 通信模块"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 148,
+        "type": "single",
+        "question": "关于恶意代码流行趋势，以下说法（    ）是错误的。",
+        "options": [
+          "A. 计算机病毒技术与黑客技术日益融合在一起",
+          "B. 计算机病毒的编写变得越来越轻松，因为互联网上可以轻松下载病毒编写工具",
+          "C. 计算机病毒制造者的主要目的是炫耀自己高超的技术",
+          "D. 计算机病毒的数量呈指数性成长，传统的依靠病毒码解毒的防毒软件渐渐显得力不从心"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 149,
+        "type": "single",
+        "question": "目前使用的防毒软件的主要作用是（    ）。",
+        "options": [
+          "A. 检查计算机是否被已知病毒感染，并清除该病毒",
+          "B. 查出计算机已感染的任何病毒，清除其中一部分",
+          "C. 杜绝病毒对计算机的侵害",
+          "D. 检查计算机是否感染病毒，清除已被感染的病毒"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 150,
+        "type": "single",
+        "question": "针对WEB应用程序的攻击包括（    ）。",
+        "options": [
+          "A. 嗅探攻击",
+          "B. 注入攻击",
+          "C. XXS攻击",
+          "D. 拒绝服务攻击"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 151,
+        "type": "single",
+        "question": "MYSQL中，redolog日志指的是（    ）。",
+        "options": [
+          "A. 系统错误日志",
+          "B. 回滚日志",
+          "C. 重做事务日志",
+          "D. 二进制归档日志"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 152,
+        "type": "single",
+        "question": "针对服务应用的DDOS攻击，主要的防范办法是（    ）。",
+        "options": [
+          "A. 增加密码的长度和复杂性，定期更新密码",
+          "B. 及时给服务应用打新补丁，对代码进行审计",
+          "C. 关闭不必要端口，修改重要端口",
+          "D. 部署专抗DDOS的硬件防火墙"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 153,
+        "type": "single",
+        "question": "Windows Server 2016的DHCP服务器配置恢复是在（    ）功能实现的。",
+        "options": [
+          "A. DHCP管理控制台-IPv4-右键“恢复”",
+          "B. DHCP管理控制台-服务器-右键“恢复”",
+          "C. DHCP管理控制台-正向区域-右键“恢复”",
+          "D. DHCP管理控制台-反向区域-右键“恢复”"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 154,
+        "type": "single",
+        "question": "以下关于系统漏洞扫描技术和工具的描述，错误的是（    ）。",
+        "options": [
+          "A. 能否从主机系统内部检测系统配置的缺陷是系统管理员和黑客拥有的漏洞扫描器在技术上的最大区别",
+          "B. ISS的Internet Scanner通过依附于主机上的扫描器代理侦测主机内部的漏洞",
+          "C. 漏洞扫描工具的主要性能指标包括速度、漏洞数量的更新周期，以及是否支持定制攻击等",
+          "D. X-Scanner采用多线程方式对指定IP地址段进行安全漏洞扫描"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 155,
+        "type": "single",
+        "question": "安全操作系统的审计事件可分成的类别有（    ）。",
+        "options": [
+          "A. 注册事件",
+          "B. 使用系统的事件",
+          "C. 利用隐蔽通道的事件",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 156,
+        "type": "single",
+        "question": "防范操作系统安全风险的方式有（    ）。",
+        "options": [
+          "A. 给所有用户设置严格的口令",
+          "B. 删除多余的系统组件",
+          "C. 及时安装最新的安全补丁",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 157,
+        "type": "single",
+        "question": "Windows 2016服务器自带的备份恢复工具是（    ）。",
+        "options": [
+          "A. Ntbackup",
+          "B. Windows Ntbackup",
+          "C. Windows Backup",
+          "D. Windows Server Backup"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 158,
+        "type": "single",
+        "question": "加强（    ）、访问控制、资源管理、日志监控、操作审计的安全管理，强化数据访问权限控制，防止客户信息、经济数据外泄。",
+        "options": [
+          "A. 身份认证",
+          "B. 部门认证",
+          "C. 职位认证",
+          "D. 信息认证"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 159,
+        "type": "single",
+        "question": "数据库前置代理加密方式是指（    ）。",
+        "options": [
+          "A. 在数据库之前增加一道安全代理服务，所有访问数据库的行为都必须经过该安全代理服务，在此服务中实现如数据加解密、存取控制等安全策略，安全代理服务通过数据库的访问接口实现数据存储",
+          "B. 应用系统通过加密API(JDBC,ODBC,CAPI等)对敏感数据进行加密，将加密数据存储到数据库的底层文件中；在进行数据检索时，将密文数据取回到客户端，再进行解密，应用系统自行管理密钥体系",
+          "C. 对数据存储的载体从操作系统或文件系统层面进行加解密",
+          "D. 使用“视图”+“触发器”+“扩展索引”+“外部调用”的方式实现数据加密，同时保证应用完全透明"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 160,
+        "type": "single",
+        "question": "数据库恢复采用的方法有（    ）。",
+        "options": [
+          "A. 建立检查点",
+          "B. 建立副本",
+          "C. 建立日志文件",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "set_name": "2026考证判断题3",
+    "items": [
+      {
+        "id": 1,
+        "type": "judge",
+        "question": "职业道德是事业成功的保证。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "type": "judge",
+        "question": "爱岗敬业是对员工的基本要求。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 3,
+        "type": "judge",
+        "question": "计算机系统包含硬件系统和操作系统两大部分。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 4,
+        "type": "judge",
+        "question": "人和计算机进行信息交换是通过输入输出设备实现的。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 5,
+        "type": "judge",
+        "question": "三层交换机主要用于骨干网络和连接子网。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 6,
+        "type": "judge",
+        "question": "计算机中最小单位是二进制的一个数位。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 7,
+        "type": "judge",
+        "question": "应用软件的作用是扩大计算机的存储容量。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 8,
+        "type": "judge",
+        "question": "操作系统直接作用于硬件上，并为其它软件提供支持。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 9,
+        "type": "judge",
+        "question": "在OSI 参考模型中，网络层的功能主要是。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 10,
+        "type": "judge",
+        "question": "TCP/IP 模型的网络接口层对应于 OSI 模型的物理层、数据链路层和网络层。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 11,
+        "type": "judge",
+        "question": "IP地址219.25.23.56的缺省子网掩码有16位。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 12,
+        "type": "judge",
+        "question": "ipv6 地址 1070:0:0:0:8:0:0:417a 可以简写为 1070::8::417a。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 13,
+        "type": "judge",
+        "question": "TCP 连接的建立是一个三次握手的过程，而 TCP 连接的终止则要经过四次握手。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 14,
+        "type": "judge",
+        "question": "Ping命令的输出信息中包括目的地址、ICMP报文长度、序号、TTL值、以及往返时间。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 15,
+        "type": "judge",
+        "question": "网络规划设计的时候，应充分考虑用户功能需求、物理布局、设备类型、网络负载等综合情况。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 16,
+        "type": "judge",
+        "question": "交换机可以基于端口去划分vlan，在企业应用中来将不同部门的终端隔离开来。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 17,
+        "type": "judge",
+        "question": "当路由器的主备主控板都失效时，则路由器将停止路由功能，业务中断。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 18,
+        "type": "judge",
+        "question": "AP 可以通过 POE 交换机进行供电和数据传输。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 19,
+        "type": "judge",
+        "question": "UNIX超级用户账户只能有一个。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 20,
+        "type": "judge",
+        "question": "Windows Server 2016操作系统的版本主要包括个人版。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 21,
+        "type": "judge",
+        "question": "1Q帧格式中，用户有效取值的最大VLAN编号是4096。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 22,
+        "type": "judge",
+        "question": "VTP模式有3种，分别是：服务器模式、客户机模式、透明模式。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 23,
+        "type": "judge",
+        "question": "交换机的Trunk端口发送数据帧时，不检查数据帧中携带的VLAN ID，直接将数据帧透传。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 24,
+        "type": "judge",
+        "question": "STP协议中，用户数据帧能通过根端口和指定端口。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 25,
+        "type": "judge",
+        "question": "一般在路由器的接口视图下配置ip地址，配置完成后可以ping测对端地址进行测试连通性。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 26,
+        "type": "judge",
+        "question": "当网络比较庞大的时候，网络管理员需要运行snmp协议的专用网管软件来辅助管理网络设备，管理员可以通过网管软件提取交换机的配置文件、端口光功率、板件型号等基本参数信息，并且网管自动上报告警，方便管理。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 27,
+        "type": "judge",
+        "question": "随着网络规模的增大、复杂性的增加，SNMP已经不能适应当前复杂网络的管理，特别是不能满足配置管理的需求。为了弥补SNMP的缺陷，NETCONF协议应运而生。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 28,
+        "type": "judge",
+        "question": "管理级用户权限可以交换机上执行用于系统基本运行的命令，对业务提供支撑作用，包括文件系统、FTP、TFTP、用户管理命令、命令级别设置命令、用于业务故障诊断的debugging命令等。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 29,
+        "type": "judge",
+        "question": "可以通过配置不同用户的级别，来管理不同用户登录路由器时可以操作的权限。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 30,
+        "type": "judge",
+        "question": "在Windows Server 2016操作系统中，用户在网络中工作时所使用的身份标志称为用户帐户。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 31,
+        "type": "judge",
+        "question": "能够引起网络故障的原因有很多，但总的来说可以将它们分为硬件故障和软件故障两大类。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 32,
+        "type": "judge",
+        "question": "路由器可以完全隔离广播风暴。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 33,
+        "type": "judge",
+        "question": "层次化局域网模型中核心层主要提供多条路径来缓解通信瓶颈。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 34,
+        "type": "judge",
+        "question": "在使用ipconfig命令时，对于Release和Renew，如果未指定适配器名称，则会释放或更新所有绑定到TCP/IP的适配器的IP地址租约。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 35,
+        "type": "judge",
+        "question": "使用arp -a命令查询的ARP表，表项中的类型都是动态的。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 36,
+        "type": "judge",
+        "question": "tracert命令是基于ICMP协议的。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 37,
+        "type": "judge",
+        "question": "Nbtstat -R命令用于清除和重新加载NETBIOS名字高速缓存。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 38,
+        "type": "judge",
+        "question": "在Netsh命令引用中，有些命令包含需要字符串值的参数。如果字符串值在字符之间包含空格，则需要将字符串值括在括号中。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 39,
+        "type": "judge",
+        "question": "Net命令是一个命令提示行命令，管理网络环境、服务、用户登录等本地信息。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 40,
+        "type": "judge",
+        "question": "一般的网络攻击都分为3个阶段，即攻击的准备阶段、攻击的实施阶段以及攻击的善后阶段。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "set_name": "2026考证单选题4",
+    "items": [
+      {
+        "id": 1,
+        "type": "single",
+        "question": "职业道德是一种（    ）的约束机制。",
+        "options": [
+          "A. 强制性",
+          "B. 非强制性",
+          "C. 随意性",
+          "D. 自发性"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "type": "single",
+        "question": "关于职业道德的特征，表述不正确的是（    ）。",
+        "options": [
+          "A. 鲜明的职业性",
+          "B. 适用范围上的广泛性",
+          "C. 相对稳定性和连续性",
+          "D. 一定的强制性"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 3,
+        "type": "single",
+        "question": "下列（    ）属于职业道德的社会功能。",
+        "options": [
+          "A. 提高社会道德水平",
+          "B. 规范职业活动",
+          "C. 整合职业活动",
+          "D. 引导职业活动向和谐方向发展"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 4,
+        "type": "single",
+        "question": "社会主义职业道德的核心是（    ）。",
+        "options": [
+          "A. 爱岗敬业",
+          "B. 诚实守信",
+          "C. 为人民服务",
+          "D. 忠于革命事业"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 5,
+        "type": "single",
+        "question": "职业是人们在社会中所从事的作为谋生手段的工作，以下选项不属于职业的特征的是（    ）。",
+        "options": [
+          "A. 目的性",
+          "B. 社会性",
+          "C. 群体性",
+          "D. 个体性"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 6,
+        "type": "single",
+        "question": "（    ）给公司带来了最大的安全风险。",
+        "options": [
+          "A. 临时工",
+          "B. 咨询人员",
+          "C. 离职人员",
+          "D. 当前员工"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 7,
+        "type": "single",
+        "question": "（    ）负有决定信息分类级别的责任。",
+        "options": [
+          "A. 用户",
+          "B. 数据所有者",
+          "C. 审计员",
+          "D. 安全官"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 8,
+        "type": "single",
+        "question": "终端安全管理目标：规范支撑系统中终端用户的行为，降低来自支撑系统终端的安全威胁，可解决（    ）问题。",
+        "options": [
+          "A. 终端接入和配置管理；终端账号、秘密、漏洞补丁等系统安全管理；桌面及主机设置管理；终端防病毒管理",
+          "B. 终端账号、秘密、漏洞补丁等系统安全管理；桌面及主机设置管理；终端防病毒管理",
+          "C. 终端接入和配置管理；桌面及主机设置管理；终端防病毒管理",
+          "D. 终端接入和配置管理；终端账号、秘密、漏洞补丁等系统安全管理；桌面及主机设置管理"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 9,
+        "type": "single",
+        "question": "一台完整的冯.诺依曼型计算机的硬件系统应包含（    ）。",
+        "options": [
+          "A. CPU、运算器、存储器、输入设备和输出设备",
+          "B. CPU、存储器、输入设备和输出设备",
+          "C. CPU、辅助存储器、输入设备和输出设备",
+          "D. CPU、辅助存储器、键盘和显示器"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 10,
+        "type": "single",
+        "question": "在输入输出控制方法中，采用（    ）可以使得设备与主存间的数据块传送无需CPU干预。",
+        "options": [
+          "A. 程序控制输入输出",
+          "B. 中断",
+          "C. DMA",
+          "D. 总线控制"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 11,
+        "type": "single",
+        "question": "网卡的主要功能不包括（    ）。",
+        "options": [
+          "A. 将计算机连接到通信介质上",
+          "B. 进行电信号匹配",
+          "C. 实现数据传输",
+          "D. 网络互连"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 12,
+        "type": "single",
+        "question": "将十进制的整数化为二进制整数的方法是（    ）。",
+        "options": [
+          "A. 乘以二取整法",
+          "B. 除以二取整法",
+          "C. 乘以二取小数法",
+          "D. 除以二取余法"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 13,
+        "type": "single",
+        "question": "下列系统软件与应用软件的相互关系中，正确的是（    ）。",
+        "options": [
+          "A. 两者互为基础",
+          "B. 两者之间没有任何关系",
+          "C. 前者以后者为基础",
+          "D. 后者以前者为基础"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 14,
+        "type": "single",
+        "question": "下列选项中，不属于进程三种基本状态的是（    ）。",
+        "options": [
+          "A. 运行态",
+          "B. 就绪态",
+          "C. 后备态",
+          "D. 阻塞态"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 15,
+        "type": "single",
+        "question": "在Linux系统中，（    ）命令可以将普通用户转换为超级用户。",
+        "options": [
+          "A. super",
+          "B. passwd",
+          "C. tar",
+          "D. su"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 16,
+        "type": "single",
+        "question": "下列选项属于移动操作系统的是（    ）。",
+        "options": [
+          "A. Linux",
+          "B. Android",
+          "C. Windows 10",
+          "D. Windows 2016 Server"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 17,
+        "type": "single",
+        "question": "下列选项中，不属于数据库管理的是（    ）。",
+        "options": [
+          "A. 数据库的建立",
+          "B. 数据库的调整",
+          "C. 数据库的监控",
+          "D. 数据库的校对"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 18,
+        "type": "single",
+        "question": "在SQL数据库中，（    ）语句能校验整数列i的值不小于1不大于10。",
+        "options": [
+          "A. i BETWEEN 1 AND 10",
+          "B. i BETWEEN 0 AND 11",
+          "C. i IN INTERVAL(0,11)",
+          "D. i IN INTERVAL(1,10)"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 19,
+        "type": "single",
+        "question": "在七十年代末，国际标准化组织 ISO 提出了开放系统互连参考模型。协议分层大大简化了网络协议的复杂性，在 OSI7 层模型中，网络层的功能主要是（    ）。",
+        "options": [
+          "A. 在信道上传输原始的比特流",
+          "B. 加强物理层数据传输原始比特流的功能并且进行流量调控",
+          "C. 确定数据包从源端到目的端如何选择路由",
+          "D. 确保到达对方的各段信息正确无误"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 20,
+        "type": "single",
+        "question": "TCP/IP协议是公开发布的，数据包在网络上通常是明码传送，容易被（    ）。",
+        "options": [
+          "A. 窃听和欺骗",
+          "B. 代码",
+          "C. 行为监测法",
+          "D. 软件模拟法"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 21,
+        "type": "single",
+        "question": "RIP协议 是在（    ）之上的一种路由协议。",
+        "options": [
+          "A. Ethernet",
+          "B. IP",
+          "C. TCP",
+          "D. UDP"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 22,
+        "type": "single",
+        "question": "SMTP 协议是工作在（    ）。",
+        "options": [
+          "A. 网络层",
+          "B. 传输层",
+          "C. 会话层",
+          "D. 应用层"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 23,
+        "type": "single",
+        "question": "当路由器接收到报文后，根据其目的 IP 地址在路由表中查询没有对应的表项时，采取的处理方式是（    ）。",
+        "options": [
+          "A. 丢掉该分组",
+          "B. 将该分组分片",
+          "C. 转发该分组",
+          "D. 以上答案均不对"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 24,
+        "type": "single",
+        "question": "AP的主要功能为（    ）。",
+        "options": [
+          "A. 提供无线覆盖",
+          "B. 鉴权",
+          "C. 计费",
+          "D. 加密"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 25,
+        "type": "single",
+        "question": "当无线通信过程中信号强度太弱、错误率较高时，无线客户端会切换到其它无线 AP 的信道，这个过程称为（    ）。",
+        "options": [
+          "A. 关联",
+          "B. 重关联",
+          "C. 漫游",
+          "D. 负载平衡"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 26,
+        "type": "single",
+        "question": "下面关于双链路备份组网中，描述不正确的是（    ）。",
+        "options": [
+          "A. 双链路备份技术在网络重要节点提高了网络可靠性，保证了业务稳定",
+          "B. 备 AC 要一直处于上电状态",
+          "C. 在 AP 与主备 AC 建立主备链路的过程中，先建立的链路一定为主链路",
+          "D. 主备 AC 上的网络业务配置要保持一致"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 27,
+        "type": "single",
+        "question": "链路聚合成员端口应当按照一定要求和配置，以下可以不满足的选项是（    ）。",
+        "options": [
+          "A. 端口成员速率一致",
+          "B. 端口成员同属一个VLAN",
+          "C. 端口成员所用传输介质相同",
+          "D. 端口成员协商模式一致"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 28,
+        "type": "single",
+        "question": "防火墙通过（    ）来阻塞邮件附件中的病毒。",
+        "options": [
+          "A. 数据控制",
+          "B. 连接控制",
+          "C. ACL控制",
+          "D. 协议控制"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 29,
+        "type": "single",
+        "question": "以下措施不能用来避免网络风暴的是（    ）。",
+        "options": [
+          "A. 交换机开启stp协议",
+          "B. 交换机的端口开启边缘端口功能",
+          "C. 仅采用路由器三层接口完成接入",
+          "D. 网络设计时避免成环的网络结构"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 30,
+        "type": "single",
+        "question": "arp命令的格式中（    ）表示显示地址映射表项。",
+        "options": [
+          "A. arp",
+          "B. arp -a",
+          "C. arp -d inet_addr",
+          "D. arp -s inet_addr phys_addr"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 31,
+        "type": "single",
+        "question": "以下（    ）网络攻击会对《网络安全法》定义的网络运行安全造成影响。",
+        "options": [
+          "A. DDOS攻击",
+          "B. 网页篡改",
+          "C. 个人信息泄露",
+          "D. 发布谣言信息"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 32,
+        "type": "single",
+        "question": "在我国2017年正式发布的（    ）中规定“建设关键信息基础设施应当确保其具有支持业务稳定、持续运行的性能，并保证安全技术措施同步规划、同步建设、同步使用。”。",
+        "options": [
+          "A. 《数据安全法》",
+          "B. 《个人信息保护法》",
+          "C. 《网络安全法》",
+          "D. 《关于加强信息安全保障工作的意见》"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 33,
+        "type": "single",
+        "question": "以下关于OSI 参考模型的说法正确的是（    ）。",
+        "options": [
+          "A. 传输层的数据称为帧（Frame）",
+          "B. 网络层的数据称为段（Segment）",
+          "C. 数据链路层的数据称为数据包（Packet）",
+          "D. 物理层的数据称为比特（Bit）"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 34,
+        "type": "single",
+        "question": "下面哪个协议不是 TCP/IP 中的网络层协议（    ）。",
+        "options": [
+          "A. IP",
+          "B. RARP",
+          "C. ARP",
+          "D. UDP"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 35,
+        "type": "single",
+        "question": "设置默认路由使用的子网掩码是（    ）。",
+        "options": [
+          "A. 0.0.0.0",
+          "B. 255.255.255.255",
+          "C. 依赖于网络号的类别",
+          "D. 以上答案都不对"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 36,
+        "type": "single",
+        "question": "IPV6中IP地址的长度为（    ）。",
+        "options": [
+          "A. 32",
+          "B. 64",
+          "C. 96",
+          "D. 128"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 37,
+        "type": "single",
+        "question": "在发送 TCP 接收到确认 ACK 之前，但是其设置的重传计时器到时，这时发送TCP 会（    ）。",
+        "options": [
+          "A. 重传重要的数据段",
+          "B. 放弃该连接",
+          "C. 调整传送窗口尺寸",
+          "D. 向另一个目标端口重传数据"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 38,
+        "type": "single",
+        "question": "以下不是ICMP报文包含的内容的是（    ）。",
+        "options": [
+          "A. type",
+          "B. code",
+          "C. Checksum",
+          "D. sequence number"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 39,
+        "type": "single",
+        "question": "网络地址192.168.1.0/24，选择子网掩码为255.255.255.224，以下说法正确的是（    ）。",
+        "options": [
+          "A. 划分了4个有效子网",
+          "B. 划分了6个有效子网",
+          "C. 每个子网的有效主机数是30",
+          "D. 每个子网的有效主机数是31个"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 40,
+        "type": "single",
+        "question": "以下选项中，是交换机需要设置策略关闭的危险端口号的是（    ）。",
+        "options": [
+          "A. 22",
+          "B. 25",
+          "C. 80",
+          "D. 445"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 41,
+        "type": "single",
+        "question": "路由器中自身时刻维持着一张路由表，这张路由表是可以静态配置的，也可以是（    ）产生的。",
+        "options": [
+          "A. 生成树协议",
+          "B. 链路控制协议",
+          "C. 动态路由协议",
+          "D. 被承载网络层协议"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 42,
+        "type": "single",
+        "question": "当桥接无法建立无线链路，可能的原因是（    ）。",
+        "options": [
+          "A. 两个设备的信道不一样",
+          "B. 两个设备的 ESSID 不一样",
+          "C. 两个设备的名字不一样",
+          "D. 两个设备的 TCP/IP 模式不一样"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 43,
+        "type": "single",
+        "question": "UNIX系统中具有最高权限的用户名是（    ）。",
+        "options": [
+          "A. admin",
+          "B. supervisor",
+          "C. root",
+          "D. administrator"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 44,
+        "type": "single",
+        "question": "要在 Windows对等网中实现诸如打印共享之类的网络服务，仍需使用较低级的（    ）协议。",
+        "options": [
+          "A. Netware",
+          "B. NetBEUI",
+          "C. TCP/IP",
+          "D. DHCP"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 45,
+        "type": "single",
+        "question": "用户对信息系统的安全需求基于机密性要求、完整性要求、可记账性和（    ）几个方面。",
+        "options": [
+          "A. 可复制",
+          "B. 可用性",
+          "C. 可修改",
+          "D. 可靠性"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 46,
+        "type": "single",
+        "question": "以下哪个不是TCSEC（可信计算机系统评估标准）将网络安全划分的级别（    ）。",
+        "options": [
+          "A. A1",
+          "B. B2",
+          "C. D",
+          "D. LC"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 47,
+        "type": "single",
+        "question": "零信任把所有的应用都部署在（    ）上。",
+        "options": [
+          "A. 虚拟网",
+          "B. 内网",
+          "C. 私网",
+          "D. 公网"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 48,
+        "type": "single",
+        "question": "硬件安全机制包括存储保护、运行保护及（    ）。",
+        "options": [
+          "A. 网络保护",
+          "B. 平台保护",
+          "C. 备份保护",
+          "D. I/O保护"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 49,
+        "type": "single",
+        "question": "签名可以解决的鉴别问题包括发送者否认、接收方篡改、（    ）。",
+        "options": [
+          "A. 第三方冒充",
+          "B. 文件丢失",
+          "C. 发送方篡改",
+          "D. 第三方拦截"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 50,
+        "type": "single",
+        "question": "访问控制的模型是（    ）。",
+        "options": [
+          "A. 正式描述访问控制ID规范",
+          "B. 自主访问控制，强制访问控制，基于角色的访问控制和基于属性的访问控制",
+          "C. 正式描述敏感标签",
+          "D. 没有任何选择"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 51,
+        "type": "single",
+        "question": "最小权限原则限制代码运行所需的安全权限可以（    ）。",
+        "options": [
+          "A. 降低被恶意用户利用",
+          "B. 避免硬件破坏",
+          "C. 有可能代码运行不了",
+          "D. 代码长度会减少"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 52,
+        "type": "single",
+        "question": "按照通用标准规范，安全审计主要包含（    ）、事件选择、事件存储、自动响应、审计分析、审计复核6个主要功能模块。",
+        "options": [
+          "A. 数据处理",
+          "B. 数据分析",
+          "C. 数据生成",
+          "D. 数据备份"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 53,
+        "type": "single",
+        "question": "保障UNIX/Linux系统账号安全最为关键的措施是（    ）。",
+        "options": [
+          "A. 文件/etc/passwd和/etc/group必须有写保护",
+          "B. 删除/etc/passwd、/etc/group",
+          "C. 设置足够强度的账号密码",
+          "D. 使用shadow密码"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 54,
+        "type": "single",
+        "question": "Windows操作系统中的密码必须符合复杂性要求，定义的帐户密码至少有（    ）。",
+        "options": [
+          "A. 4",
+          "B. 5",
+          "C. 6",
+          "D. 8"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 55,
+        "type": "single",
+        "question": "安全的加密算法不具备（    ）特点。",
+        "options": [
+          "A. 只能用穷举法破译密文",
+          "B. 密钥长度足够",
+          "C. 经得住网格计算考验",
+          "D. 只能通过数学分析破译"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 56,
+        "type": "single",
+        "question": "SQL Server备份是动态的，这意味着（    ）。",
+        "options": [
+          "A. 你不必计划备份工作，SQL Server会自动为你完成",
+          "B. 允许用户在备份的同时访问数据",
+          "C. 在数据库恢复过程中，用户不能进入数据库",
+          "D. 备份要不断地进行"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 57,
+        "type": "single",
+        "question": "恶意代码通常分为（    ）。",
+        "options": [
+          "A. 病毒、木马、蠕虫、伪装程序、间谍软件",
+          "B. 病毒、木马、蠕虫、僵尸程序、间谍软件",
+          "C. 病毒、木马、蠕虫、僵尸程序、替代程序",
+          "D. 病毒、木马、蠕虫、僵尸程序、读频软件"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 58,
+        "type": "single",
+        "question": "恶意代码常见的攻击技术包括：进程注入技术、三线程技术、端口复用技术、（    ）等。",
+        "options": [
+          "A. 缓冲区溢出攻击技术",
+          "B. 端口正向连接技术",
+          "C. 端口管理技术",
+          "D. 抓包技术"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 59,
+        "type": "single",
+        "question": "加壳的程序需要阻止外部程序或软件对加壳程序本身的（    ）或者动态分析，以达到保护壳内原始程序以及软件不被外部程序破坏。",
+        "options": [
+          "A. 汇编分析",
+          "B. 反汇编分析",
+          "C. 编译分析",
+          "D. 反编译分析"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 60,
+        "type": "single",
+        "question": "一般将软件逆向工程分为系统级逆向和（    ）两个阶段。",
+        "options": [
+          "A. 代码级逆向",
+          "B. 应用级逆向",
+          "C. 程序级逆向",
+          "D. 代码级逆向"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 61,
+        "type": "single",
+        "question": "网络应用服务，是（    ），包括网站建设、虚拟主机、企业邮箱等服务。",
+        "options": [
+          "A. 在网络环境中为客户端提供各种服务的专用计算机系统",
+          "B. 为客户提供本地服务的程序",
+          "C. 互联网基础服务资讯提供平台",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 62,
+        "type": "single",
+        "question": "（    ）是指域名服务器。",
+        "options": [
+          "A. ARP",
+          "B. NAT",
+          "C. DNS",
+          "D. DOS"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 63,
+        "type": "single",
+        "question": "DNS服务是使用端口号（    ）。",
+        "options": [
+          "A. 63",
+          "B. 21",
+          "C. 69",
+          "D. 53"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 64,
+        "type": "single",
+        "question": "Linux下，DNS 客户端配置文件是（    ）。",
+        "options": [
+          "A. /etc/dns.conf",
+          "B. /etc/hosts",
+          "C. /etc/resolv.conf",
+          "D. /etc/dhcpd.conf"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 65,
+        "type": "single",
+        "question": "DNS隧道的原理是（    ）。",
+        "options": [
+          "A. 攻击者向公共DNS服务器发送DNS名称查询，使用受害者的地址作为源地址，导致公共DNS服务器的响应都被发送到目标系统",
+          "B. 攻击者将恶意数据注入DNS解析器的缓存系统，以将用户重定向到他们选择的网站",
+          "C. 利用DNS协议使用客户端-服务器模型注入恶意软件和其他数据。使用这些数据有效负载，网络犯罪分子可以接管DNS服务器，然后可能访问其管理功能和驻留在其上的应用程序",
+          "D. 攻击者会使用受感染主机的动态IP地址充当后端僵尸网络主机的反向代理"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 66,
+        "type": "single",
+        "question": "清除DNS缓存，要使用的命令是（    ）。",
+        "options": [
+          "A. ipconfig/flushdns",
+          "B. ipconfig/renew",
+          "C. ipconfig/all",
+          "D. ipconfig/release"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 67,
+        "type": "single",
+        "question": "使用浏览器浏览网页时，使用HTTP协议和HTTPS，下列说法错误的是（    ）。",
+        "options": [
+          "A. HTTPS协议在传输过程中进行了数据加密",
+          "B. HTTP协议比HTTPS协议更安全，因为HTTP协议是超文本传输协议",
+          "C. HTTP协议的默认端口是80",
+          "D. HTTPS协议的默认端口是443"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 68,
+        "type": "single",
+        "question": "在配置IIS的网站时，希望网站首页指向网页first.html，可通过配置（    ）实现。",
+        "options": [
+          "A. 首页文档",
+          "B. 虚拟文档",
+          "C. 网站首页",
+          "D. 默认文档"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 69,
+        "type": "single",
+        "question": "针对Web的XSS攻击（跨站脚本攻击）是指（    ）。",
+        "options": [
+          "A. 攻击者通过各种办法在用户访问页面的时候，插入一些自己的代码或者脚本，让用户访问页面的时候，就可以执行这个脚本",
+          "B. 攻击者诱导受害者进入第三方网站，在第三方网站中，攻击者盗用了你的身份，以你的名义发送恶意请求，向被攻击网站发送跨站请求",
+          "C. 攻击者成功的向服务器提交恶意的SQL查询代码，程序在接收后错误的将攻击者的输入作为查询语句的一部分执行，导致原始的查询逻辑被改变，额外的执行了攻击者精心构造的恶意代码",
+          "D. 发送大量请求是使服务器瘫痪"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 70,
+        "type": "single",
+        "question": "关闭IIS目录浏览功能是为了（    ）。",
+        "options": [
+          "A. 允许管理员修改服务器上授权的文件",
+          "B. 防止网站信息泄露",
+          "C. 浏览站点前索要WEB站点的证书",
+          "D. 允许WEB客户端的请求显示目录的内容"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 71,
+        "type": "single",
+        "question": "使用FTP服务传输文件，下列说法错误的是（    ）。",
+        "options": [
+          "A. FTP协议是文件传输协议",
+          "B. FTP有被动和主动两种传输模式",
+          "C. FTP协议是基于UDP协议传输的",
+          "D. IIS中可以添加FTP网站"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 72,
+        "type": "single",
+        "question": "在IIS中搭建FTP网站，下列说法错误的是（    ）。",
+        "options": [
+          "A. 基本访问方式是需要账号和密码登录的",
+          "B. FTP的默认端口可以修改",
+          "C. 访问FTP的权限可以设置读取和写入方式",
+          "D. 身份验证不可以采用匿名方式"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 73,
+        "type": "single",
+        "question": "FTP存在的漏洞不包括（    ）。",
+        "options": [
+          "A. 密文传输",
+          "B. 匿名身份验证",
+          "C. 不验证数据的完整性",
+          "D. 不验证数据源"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 74,
+        "type": "single",
+        "question": "在IIS里配置 FTP 服务，通过配置“FTP IPv4地址和域限制”，可以指定允许访问FTP站点的（    ）。",
+        "options": [
+          "A. 源IP地址",
+          "B. 源端口号",
+          "C. 目的端口号",
+          "D. 目的IP地址"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 75,
+        "type": "single",
+        "question": "DHCP服务是基于端口号UDP（    ）。",
+        "options": [
+          "A. 21",
+          "B. 69",
+          "C. 53",
+          "D. 68"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 76,
+        "type": "single",
+        "question": "配置DHCP服务中，配置保留地址是为了（    ）。",
+        "options": [
+          "A. 设置DNS服务器地址",
+          "B. 把地址池里的某个地址固定的分配给对应MAC地址的设备",
+          "C. 把地址池里的某个地址排除出来不分配",
+          "D. 设置网关地址"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 77,
+        "type": "single",
+        "question": "DHCP中间人攻击的原理是（    ）。",
+        "options": [
+          "A. 当攻击者私自安装并运行DHCP Server 程序后，可以将自己伪装成DHCP Server",
+          "B. 攻击者利用ARP机制，欺骗客户端把攻击者当成DHCP服务器，把发向DHCP服务器的流量发给攻击者；同理，攻击者欺骗DHCP服务器，把攻击者当成DHCP客户端，把发向DHCP客户端的流量发给攻击者",
+          "C. 攻击者持续大量地向DHCP服务器申请IP地址，直到耗尽DHCP服务器地址池的IP地址，使DHCP服务器无法再给正常的主机分配IP地址",
+          "D. 通过拦截正常的网络通信数据，并进行数据篡改和嗅探，而通信的双方却毫不知情"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 78,
+        "type": "single",
+        "question": "在Ubuntu Linux中查看DHCP状态的命令是（    ）。",
+        "options": [
+          "A. systemctl status isc-dhcp-server",
+          "B. systemctl status dhcp",
+          "C. systemctl status dhcpserver",
+          "D. systemctl status dhcp-server"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 79,
+        "type": "single",
+        "question": "工作在网络层的VPN是（    ）。",
+        "options": [
+          "A. PPTP VPN",
+          "B. IPSec VPN",
+          "C. SSL VPN",
+          "D. L2TP VPN"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 80,
+        "type": "single",
+        "question": "（    ） VPN无需配置客户端，使用B/S结构访问。",
+        "options": [
+          "A. SSL",
+          "B. IPSec",
+          "C. PPTP",
+          "D. L2TP"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 81,
+        "type": "single",
+        "question": "下列哪项不属于VLAN 端口类型（    ）。",
+        "options": [
+          "A. Access",
+          "B. Trunk",
+          "C. Tpid",
+          "D. Hybrid"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 82,
+        "type": "single",
+        "question": "以下是交换机命令SwitchA（VLAN）#vtp pruning的作用是（    ）。",
+        "options": [
+          "A. 退出VLAN配置模式",
+          "B. 删除一个VLAN",
+          "C. 进度配置子模式",
+          "D. 启动路由修剪功能"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 83,
+        "type": "single",
+        "question": "支持VLAN的以太网帧格式中，帧长最大值是（    ）。",
+        "options": [
+          "A. 1500",
+          "B. 1518",
+          "C. 1522",
+          "D. 1480"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 84,
+        "type": "single",
+        "question": "以下关于生成树协议中 Forwarding 状态描述错误的是（    ）。",
+        "options": [
+          "A. Forwarding 状态的端口不学习报文源 MAC 地址",
+          "B. Forwarding 状态的端口不一定会发送 BPDU 报文",
+          "C. Forwarding 状态的端口可以转发数据报文",
+          "D. Forwarding 状态的端口可以接收 BPDU 报文"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 85,
+        "type": "single",
+        "question": "保存系统配置需在VRP（    ）下进行。",
+        "options": [
+          "A. 用户视图",
+          "B. 系统视图",
+          "C. 接口视图",
+          "D. 其他视图"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 86,
+        "type": "single",
+        "question": "使用 SNMPv1 协议管理网络设备时，网络管理员使用哪条命令完成对网络设备的管理（    ）。",
+        "options": [
+          "A. Set Request",
+          "B. Response",
+          "C. Get-Next Request",
+          "D. Get-Request"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 87,
+        "type": "single",
+        "question": "可以对路由器进行远程管理，且符合网络安全规定的协议是（    ）。",
+        "options": [
+          "A. telnet",
+          "B. ssh",
+          "C. serial",
+          "D. raw"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 88,
+        "type": "single",
+        "question": "目前，公司只有一个网络管理员对网络进行维护，公司交换机通过 Telnet 直接输入密码后就可以进行远程管理。新来了员工后，公司希望给所有的管理员分配各自的用户名与密码，以及不同的权限等级。那么以下操作错误的是（    ）。",
+        "options": [
+          "A. 在配置每个管理员的帐户时，需要配置不同的权限级别",
+          "B. Telnet 配置的用户认证模式必须选择 AAA 模式",
+          "C. 在 AAA 视图下配置三个用户名和各自对应的密码",
+          "D. 每个管理员在运行 Telnet 命令时，使用设备的不同公网 IP 地址"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 89,
+        "type": "single",
+        "question": "级别是2级的用户可以操作以下什么级别的VRP命令（    ）。",
+        "options": [
+          "A. 0级和1级",
+          "B. 0级、1级和2级",
+          "C. 2级",
+          "D. 0级、1级、2级和3级"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 90,
+        "type": "single",
+        "question": "在Windows Server 2016操作系统中，用户在网络中工作时所使用的身份标志称为（    ）。",
+        "options": [
+          "A. 用户全名",
+          "B. 用户帐户",
+          "C. 身份证",
+          "D. 用户信息"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 91,
+        "type": "single",
+        "question": "Windows Server 2016默认的共享文件夹有（    ）、ADMIN$、IPC$。",
+        "options": [
+          "A. C$",
+          "B. C",
+          "C. D$",
+          "D. D"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 92,
+        "type": "single",
+        "question": "Linux系统账号分为超级用户、（    ）、内置用户。",
+        "options": [
+          "A. 特权用户",
+          "B. 普通用户",
+          "C. 内置用户",
+          "D. 来宾用户"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 93,
+        "type": "single",
+        "question": "在Linux系统中，root用户的ID是（    ）。",
+        "options": [
+          "A. =0",
+          "B. =100",
+          "C. >=500",
+          "D. >=1000"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 94,
+        "type": "single",
+        "question": "在Linux目录中，使用cd ~，切换到（    ）目录。",
+        "options": [
+          "A. 根",
+          "B. 下一层",
+          "C. 上一层",
+          "D. 当前用户家目录"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 95,
+        "type": "single",
+        "question": "Linux系统中，保护分区可以采用（    ）。",
+        "options": [
+          "A. 将同类应用安装在多个分区上",
+          "B. 将同类应用安装在一个分区上",
+          "C. 将不同的应用安装在相同的分区上",
+          "D. 将不同的应用安装在不同的分区上"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 96,
+        "type": "single",
+        "question": "在Linux中，以下（    ）做法不能提升网络安全性。",
+        "options": [
+          "A. 定期检查系统中的日志",
+          "B. 把系统信息取消隐藏",
+          "C. 防止ping",
+          "D. 使用防火墙iptables，防止网络攻击"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 97,
+        "type": "single",
+        "question": "Linux系统安全增强技术包括以下（    ）选项。",
+        "options": [
+          "A. 停用匿名账户",
+          "B. 配置最大权限",
+          "C. 开放远程访问",
+          "D. 禁用较弱口令"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 98,
+        "type": "single",
+        "question": "（    ）是指主体依据某些控制策略对客体进行的不同授权访问。",
+        "options": [
+          "A. 访问控制",
+          "B. 用户控制",
+          "C. 文件控制",
+          "D. 使用控制"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 99,
+        "type": "single",
+        "question": "常见的访问控制模型有基于角色访问控制、自主访问控制、强制访问控制和（    ）几种。",
+        "options": [
+          "A. 基于属性访问控制",
+          "B. 基于权限访问控制",
+          "C. 基于时间访问控制",
+          "D. 端口访问控制"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 100,
+        "type": "single",
+        "question": "在访问控制策略制定安全级别与分类是考虑（    ）。",
+        "options": [
+          "A. 不同网络应用的安全需求",
+          "B. 所有和应用相关的信息的确认",
+          "C. 网络信息传播和授权策略",
+          "D. 访问权限的更新与维护"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 101,
+        "type": "single",
+        "question": "为了解决操作系统的（    ）和安全性，系统开发商会发布系统更新程序用于修复系统，就是我们所说的系统漏洞补丁。",
+        "options": [
+          "A. 美观性",
+          "B. 顺畅性",
+          "C. 便捷性",
+          "D. 不稳定性"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 102,
+        "type": "single",
+        "question": "windows更新系统补丁的三种方法是：系统更新、工具软件更新和（    ）。",
+        "options": [
+          "A. 定时更新",
+          "B. 最大化更新",
+          "C. 手动更新",
+          "D. 有权更新"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 103,
+        "type": "single",
+        "question": "（    ）不是常见的计算机自动激发病毒的方式。",
+        "options": [
+          "A. 将病毒程序作为自启动项",
+          "B. 将病毒嵌入常用设备的设备驱动程序",
+          "C. 将病毒潜入BIOS 和引导区",
+          "D. 为病毒程序创建桌面快捷方式"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 104,
+        "type": "single",
+        "question": "以下（    ）病毒通常不是寄生病毒。",
+        "options": [
+          "A. 脚本病毒",
+          "B. 宏病毒",
+          "C. PE 病毒",
+          "D. 蠕虫病毒"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 105,
+        "type": "single",
+        "question": "关于基于特征的扫描技术，以下（    ）描述是错误的。",
+        "options": [
+          "A. 事先建立病毒特征库",
+          "B. 病毒特征是可以标识某个病毒的一段代码或文本内容",
+          "C. 病毒特征是通过分析已经发现的病毒提取的",
+          "D. 病毒特征可以标识未发现的病毒"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 106,
+        "type": "single",
+        "question": "使用防病毒软件时，通常要求用户每隔2周进行升级，其目的是（    ）。",
+        "options": [
+          "A. 对付最新的病毒",
+          "B. 程序中有错误",
+          "C. 经常杀查病毒",
+          "D. 定期杀查病毒"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 107,
+        "type": "single",
+        "question": "域名中可以包含的字符是（    ）。",
+        "options": [
+          "A. @",
+          "B. -",
+          "C. \\",
+          "D. #"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 108,
+        "type": "single",
+        "question": "www.sina.com.cn不是IP地址，而是（    ）。",
+        "options": [
+          "A. MAC地址",
+          "B. 网站编号",
+          "C. 域名",
+          "D. 网站标题"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 109,
+        "type": "single",
+        "question": "以下（    ）不属于URL的组成部分。",
+        "options": [
+          "A. 协议部分",
+          "B. 域名部分",
+          "C. 端口部分",
+          "D. 路径部分"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 110,
+        "type": "single",
+        "question": "浏览器存在的安全风险主要包含（    ）。",
+        "options": [
+          "A. 网络钓鱼、隐私跟踪",
+          "B. 网络钓鱼、隐私跟踪、数据劫持",
+          "C. 网络钓鱼、隐私跟踪、浏览器的安全漏洞",
+          "D. 网络钓鱼、隐私跟踪、数据劫持、浏览器的安全漏洞"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 111,
+        "type": "single",
+        "question": "许多黑客攻击都是利用软件实现中缓冲区溢出的漏洞，对于这一威胁，最可靠的解决方法是（    ）。",
+        "options": [
+          "A. 安装防火墙",
+          "B. 给系统安装最新的补丁",
+          "C. 安装入侵检测系统",
+          "D. 安装防病毒软件"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 112,
+        "type": "single",
+        "question": "以下关于https协议与http协议相比的优势说明，正确的是（    ）。",
+        "options": [
+          "A. https协议对传输的数据进行了加密，可以避免嗅探等攻击行为",
+          "B. https使用的端口号与http不同，让攻击者不易找到端口，具有较高的安全性",
+          "C. https协议是http协议的补充，不能独立运行，因此需要更高的系统性能",
+          "D. https协议使用了挑战机制，在会话过程中不传输用户名和密码，因此具有较高的安全性"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 113,
+        "type": "single",
+        "question": "某网站在设计对经过了威胁建模和攻击面分析，在开发时要求程序员编写安全的代码，但是在部署时由于管理员将备份存放在Web目录下导致了攻击者可以直接下载备份，为了发现系统中是否存在其他类似问题，以下哪种测试方法是最佳的测试方法。（    ）",
+        "options": [
+          "A. 模糊测试",
+          "B. 源代码测试",
+          "C. 渗透测试",
+          "D. 软件功能测试"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 114,
+        "type": "single",
+        "question": "下列关于域名备案相关的流程和规定的描述中，正确的是（    ）。",
+        "options": [
+          "A. 用户在提交网站备案信息后，就无法再修改信息",
+          "B. 备案信息被所属省通信管理局拒绝后，无法再次修改提交审核",
+          "C. 用户在填写备案信息时，提示有信息冲突，可能是填写的信息与已系统中现存信息重复",
+          "D. 用户在填写备案信息时，如果密码丢失，则需要重新申请备案信息"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 115,
+        "type": "single",
+        "question": "域名根服务器运行机构、域名注册管理机构和域名注册服务机构的许可有效期为（    ）年。",
+        "options": [
+          "A. 5",
+          "B. 10",
+          "C. 15",
+          "D. 20"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 116,
+        "type": "single",
+        "question": "CDN调度策略中，（    ）将用户调度至网络条件佳、延迟较小的服务节点。",
+        "options": [
+          "A. 网络质量",
+          "B. 地理位置",
+          "C. 节点负荷",
+          "D. 流量均衡"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 117,
+        "type": "single",
+        "question": "下列选项中，不属于完全备份机制特点描述的是（    ）。",
+        "options": [
+          "A. 每次备份的数据量较大",
+          "B. 需要存储的空间较小",
+          "C. 每次备份所需要的时间较长",
+          "D. 不能进行得太频繁"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 118,
+        "type": "single",
+        "question": "（    ）就是每次备份的数据只是相对于上一次备份后新增加的和修改过的数据。这种备份的优点很明显：没有重复的备份数据，既节省了磁带空间，又缩短了备份的时间。",
+        "options": [
+          "A. 完全备份",
+          "B. 增量备份",
+          "C. 差分备份",
+          "D. 按需备份"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 119,
+        "type": "single",
+        "question": "启动Ghost后，要进行分区对拷，需要选择的命令是（    ）。",
+        "options": [
+          "A. Disk To Partition",
+          "B. Partition From Image",
+          "C. Disk To Disk",
+          "D. Partition To Partition"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 120,
+        "type": "single",
+        "question": "关于热备份的说法正确的是（    ）。",
+        "options": [
+          "A. 可在表空间或者数据文件级备份",
+          "B. 备份时间段",
+          "C. 备份时数据库不可用",
+          "D. 可对几乎所有数据库实体作恢复，难以维护"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 121,
+        "type": "single",
+        "question": "用户访问某Web网站，浏览器上显示“HTTP-404”错误，则故障原因是（    ）。",
+        "options": [
+          "A. 默认路由器配置不当",
+          "B. 所请求当前页面不存在",
+          "C. Web服务器内部出错",
+          "D. 用户无权访问"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 122,
+        "type": "single",
+        "question": "（    ）不可能引发网络广播风暴。",
+        "options": [
+          "A. 网络成环",
+          "B. 网络抓包",
+          "C. ARP攻击",
+          "D. 蠕虫病毒"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 123,
+        "type": "single",
+        "question": "下列关于局域网IP地址规划设计的描述，正确的是（    ）。",
+        "options": [
+          "A. 各栋楼的IP网段的分配尽量做到连续，并最好能进行网段的聚合表达，以减少后期的路由配置工作量",
+          "B. 各栋楼的IP网段必须是连续的网段",
+          "C. 一个网段的子网掩码必须是255.255.255.0",
+          "D. 局域网用户的IP地址只能使用以192.168开头的IP地址"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 124,
+        "type": "single",
+        "question": "以下命令中，可以同时查看到本机IP地址和MAC地址的命令的是（    ）。",
+        "options": [
+          "A. ipconfig",
+          "B. ipconfig /all",
+          "C. ipconfig /release",
+          "D. ipconfig /renew"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 125,
+        "type": "single",
+        "question": "在Windows中，以下命令运行结果中不出现网关IP地址的是（    ）。",
+        "options": [
+          "A. arp",
+          "B. ipconfig",
+          "C. netstat",
+          "D. tracert"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 126,
+        "type": "single",
+        "question": "下面（    ）程序或命令可以用来探测源节点到目标节点之间数据报文所经过的路径。",
+        "options": [
+          "A. route",
+          "B. netstat",
+          "C. tracert",
+          "D. send"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 127,
+        "type": "single",
+        "question": "关于Nbtstat命令，说法正确的是（    ）。",
+        "options": [
+          "A. 使用该命令可以释放和刷新NetBIOS名称",
+          "B. 该命令的-n选项用于显示高速缓存中的内容",
+          "C. 该命令的-c选项显示寄存在本地的名字和服务程序",
+          "D. 该命令的-r选项+IP地址可以显示指定计算机的物理地址和名字列表"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 128,
+        "type": "single",
+        "question": "Netsh命令使用“add”参数，表示（    ）。",
+        "options": [
+          "A. 在项目列表上添加一个IP地址",
+          "B. 在项目列表上添加一个配置项目",
+          "C. 在项目列表上添加一个脚本文件",
+          "D. 在项目列表上添加一个网络接口"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 129,
+        "type": "single",
+        "question": "下列与Net相关的命令中，作用为显示域列表、计算机列表或指定计算机的共享资源列表的选项是（    ）。",
+        "options": [
+          "A. Net use",
+          "B. Net user",
+          "C. Net share",
+          "D. Net view"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 130,
+        "type": "single",
+        "question": "下列选项中，（    ）攻击不在网络层。",
+        "options": [
+          "A. IP欺诈",
+          "B. Teardrop",
+          "C. Smurf",
+          "D. SQL注入"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 131,
+        "type": "single",
+        "question": "端口扫描是一种（    ）型网络攻击。",
+        "options": [
+          "A. Dos",
+          "B. 利用",
+          "C. 信息收集",
+          "D. 虚假信息"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 132,
+        "type": "single",
+        "question": "下列选项中，不属于缓冲区溢出漏洞出现的原因的是（    ）。",
+        "options": [
+          "A. 用户输入数据太长，超出系统负荷",
+          "B. 某些高级语言没有缓冲区边界检查",
+          "C. 某些开发人员没有安全意识",
+          "D. 软件测试不够严格"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 133,
+        "type": "single",
+        "question": "下列（    ）不属于XSS跨站脚本漏洞攻击的危害。",
+        "options": [
+          "A. 钓鱼欺骗",
+          "B. 身份盗用",
+          "C. SQL数据泄露",
+          "D. 网站挂马"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 134,
+        "type": "single",
+        "question": "人为的安全威胁包括主动攻击和被动攻击。主动攻击是攻击者主动对信息系统实施攻击，导致信息或系统功能改变。被动攻击不会导致系统信息的篡改，系统操作与状态不会改变。以下属于被动攻击的是（    ）。",
+        "options": [
+          "A. 嗅探",
+          "B. 越权访问",
+          "C. 重放攻击",
+          "D. 伪装"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 135,
+        "type": "single",
+        "question": "重大安全事件不包括（    ）。",
+        "options": [
+          "A. 系统重要业务数据损坏",
+          "B. 由于安全原因造成的网络通信物理或逻辑中断的事故",
+          "C. 由于安全原因信息系统运行停止造成的严重故障",
+          "D. 由于安全原因系统重要业务运行停止的事故"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 136,
+        "type": "single",
+        "question": "攻击者使用解压缩功能在非用户指定目录中放置文件，可使攻击者在用户系统的已知位置中放置文件，这是利用系统的（    ）漏洞。",
+        "options": [
+          "A. 缓冲器溢出",
+          "B. 热键",
+          "C. 服务拒绝",
+          "D. 压缩文件夹"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 137,
+        "type": "single",
+        "question": "网络钓鱼的技术包括（    ）。",
+        "options": [
+          "A. 链接操控",
+          "B. 过滤器规避",
+          "C. 网站伪造",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 138,
+        "type": "single",
+        "question": "计算机在未运行病毒程序的前提下，用户对病毒文件做下列（    ）操作是不安全的。",
+        "options": [
+          "A. 执行病毒文件",
+          "B. 查看计算机病毒代码",
+          "C. 拷贝病毒程序",
+          "D. 查看病毒文件名称"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 139,
+        "type": "single",
+        "question": "下列不属于数据库漏洞的是（    ）。",
+        "options": [
+          "A. 安全特性缺陷",
+          "B. 操作系统后门",
+          "C. 数据库账号管理",
+          "D. 垃圾邮件"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 140,
+        "type": "single",
+        "question": "文件上传漏洞产生的原因是（    ）。",
+        "options": [
+          "A. 弱密码",
+          "B. 缓冲区溢出",
+          "C. 程序员在开发文件上传功能时，并未考虑文件格式后缀的合法性校验或者是否只在前端通过js进行后缀检验",
+          "D. 人员的不良操作习惯"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 141,
+        "type": "single",
+        "question": "越权攻击分为（    ）。",
+        "options": [
+          "A. 本地越权和远程越权",
+          "B. 纵向越权和垂直越权",
+          "C. 水平越权和垂直越权",
+          "D. 水平越权和横向越权"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 142,
+        "type": "single",
+        "question": "正式代码审核是指（    ）。",
+        "options": [
+          "A. 用软件审核代码",
+          "B. 需要投入的资源比较少，一般会是在正常软件开发流程中同时进行",
+          "C. 两个程序员在一个计算机上共同工作，一个输入程序，另一个工程师审查他所输入的程序",
+          "D. 由软件开发者参加一连串的会议，一行一行的审查代码"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 143,
+        "type": "single",
+        "question": "静态类型编程语言不包括（    ）。",
+        "options": [
+          "A. C#",
+          "B. PYTHON",
+          "C. JAVA",
+          "D. C++"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 144,
+        "type": "single",
+        "question": "下面关于黑盒测试准确的描述是（    ）。",
+        "options": [
+          "A. 安全审计员在不清楚被测单位的内部技术结构构造的情况下，从外部评估网络基础设施的安全性",
+          "B. 审计员可以获取被测单位的各种内部资料甚至不公开资料的情况下进行测试",
+          "C. 审计员仅了解被测单位有限情况下进行的测试",
+          "D. 审计员对被测单位进行漏洞扫描"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 145,
+        "type": "single",
+        "question": "恶意代码的基本技术不包含（    ）。",
+        "options": [
+          "A. 变异技术",
+          "B. 攻击技术",
+          "C. 生存技术",
+          "D. 隐藏技术"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 146,
+        "type": "single",
+        "question": "蠕虫程序有5个基本功能模块，哪个模块可实现搜集和建立被传染计算机上信息（    ）。",
+        "options": [
+          "A. 繁殖模块",
+          "B. 信息搜集模块",
+          "C. 攻击模块",
+          "D. 扫描搜索模块"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 147,
+        "type": "single",
+        "question": "冒充用户发送虚假链接、图片、邮件属于（    ）类型的恶意代码传播方式。",
+        "options": [
+          "A. 利用操作系统和应用软件的漏洞进行传播",
+          "B. 通过网站传播",
+          "C. 利用用户之间的信任关系传播",
+          "D. 利用移动媒介传播"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 148,
+        "type": "single",
+        "question": "关于恶意代码流行趋势，以下说法（    ）是错误的。",
+        "options": [
+          "A. 从传播速度上来看，恶意代码的暴发和传播速度越来越快",
+          "B. 从攻击意图来看，恶意代码的开发者越来越专业化，其意图也从娱乐和技术炫耀逐渐转为恶意牟利",
+          "C. 从功能上来看，恶意代码的分工趋向综合化",
+          "D. 从传播范围来看，恶意代码呈现多平台传播的特征"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 149,
+        "type": "single",
+        "question": "2017年5月12日，全球150多个国家爆发计算机病毒WannaCry，计算机中大量文件被加密锁定，受害者电脑被黑客锁定后，病毒会提示支付价值相当于300美元的比特币才可解锁。下列关于计算机病毒的叙述中，不正确的是（    ）。",
+        "options": [
+          "A. 计算机只要不上网就不会染上计算机病毒",
+          "B. 计算机病毒是人为编制的一种计算机程序",
+          "C. 计算机病毒可通过磁盘，网络等媒介传播、扩散",
+          "D. 计算机病毒具有潜伏性，传染性和破坏性"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 150,
+        "type": "single",
+        "question": "下列（    ）工具不属于WEB服务器漏洞扫描工具。",
+        "options": [
+          "A. Nikto",
+          "B. WEB Dumper",
+          "C. paros Proxy",
+          "D. Nessus"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 151,
+        "type": "single",
+        "question": "为了清除攻击Apache WWW服务时的访问记录，攻击者需要读取下列Apache的哪一种配置文件来确定日志文件的位置和文件名。（    ）",
+        "options": [
+          "A. http.conf",
+          "B. srm.conf",
+          "C. httpd.conf",
+          "D. access.conf"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 152,
+        "type": "single",
+        "question": "针对服务应用的撞库攻击，主要的防范办法是（    ）。",
+        "options": [
+          "A. 增加密码的长度和复杂性，定期更新密码，不同应用使用不同密码",
+          "B. 及时给服务应用打新补丁，对代码进行审计",
+          "C. 关闭不必要端口，修改重要端口",
+          "D. 部署专抗DDOS的硬件防火墙"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 153,
+        "type": "single",
+        "question": "以下用于进行数据恢复的工具软件是（    ）。",
+        "options": [
+          "A. MSOffice2010",
+          "B. WINRARC",
+          "C. 金山毒霸",
+          "D. EasyRecover"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 154,
+        "type": "single",
+        "question": "标准网络安全漏洞可以分为各个等级，C级漏洞表示（    ）。",
+        "options": [
+          "A. 允许本地用户提高访问权限，并可能使其获得系统控制的漏洞",
+          "B. 允许用户中断、降低或阻碍系统操作的漏洞",
+          "C. 允许恶意入侵者访问并可能会破坏整个目标系统的漏洞",
+          "D. 以上都不正确"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 155,
+        "type": "single",
+        "question": "下面（    ）功能属于操作系统中的日志记录功能。",
+        "options": [
+          "A. 对计算机用户访问系统和资源的情况进行记录",
+          "B. 保护系统程序和作业，禁止不合要求的对程序和数据的访问",
+          "C. 以合理的方式处理错误事件，而不至于影响其他程序的正常运行",
+          "D. 控制用户的作业排序和运行"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 156,
+        "type": "single",
+        "question": "使用安全内核的方法把可能引起安全问题的部分从操作系统的内核中去掉，形成安全等级更高的内核，目前对安全操作系统的加固和改造可以从几个方面进行，下面错误的是（    ）。",
+        "options": [
+          "A. 尽可能地采用独立安全内核",
+          "B. 驻留分组过滤模块",
+          "C. 采用随机连接序列号",
+          "D. 取消动态路由功能"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 157,
+        "type": "single",
+        "question": "关于操作系统恢复，下列说法中错误的是（    ）。",
+        "options": [
+          "A. 在备份时，如果知道备份文件具体路径，可单击“浏览文件”按钮",
+          "B. 恢复系统备份时，只能恢复到默认路径",
+          "C. 系统恢复后不需要重启计算机",
+          "D. 在备份时，如果知道备份文件的具体路径，可单击“搜索”按钮"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 158,
+        "type": "single",
+        "question": "企业重要数据要及时进行（    ），以防出现意外情况导致数据丢失。",
+        "options": [
+          "A. 备份",
+          "B. 杀毒",
+          "C. 加密",
+          "D. 转移"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 159,
+        "type": "single",
+        "question": "数据库的应用加密技术是指（    ）。",
+        "options": [
+          "A. 在数据库之前增加一道安全代理服务，所有访问数据库的行为都必须经过该安全代理服务，在此服务中实现如数据加解密、存取控制等安全策略，安全代理服务通过数据库的访问接口实现数据存储",
+          "B. 应用系统通过加密API(JDBC,ODBC,CAPI等)对敏感数据进行加密，将加密数据存储到数据库的底层文件中；在进行数据检索时，将密文数据取回到客户端，再进行解密，应用系统自行管理密钥体系",
+          "C. 对数据存储的载体从操作系统或文件系统层面进行加解密",
+          "D. 使用“视图”+“触发器”+“扩展索引”+“外部调用”的方式实现数据加密，同时保证应用完全透明"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 160,
+        "type": "single",
+        "question": "MySQL（    ）用于记录MySQL数据库中的增删改操作。",
+        "options": [
+          "A. 二进制日志",
+          "B. 错误日志",
+          "C. 查询日志",
+          "D. 慢查询日志"
+        ],
+        "analysis": "",
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "set_name": "2026考证判断题4",
+    "items": [
+      {
+        "id": 1,
+        "type": "judge",
+        "question": "养成职业道德习惯是职业道德教育的内容之一。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "type": "judge",
+        "question": "服从管理，不问对错属于职业守则。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 3,
+        "type": "judge",
+        "question": "微型计算机的CPU主要由运算器和控制器组成。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 4,
+        "type": "judge",
+        "question": "文件误删除之后不要重启或者关闭系统。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 5,
+        "type": "judge",
+        "question": "计算机的软件是指计算机中的指令的集合。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 6,
+        "type": "judge",
+        "question": "计算机能直接执行机器语言程序。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 7,
+        "type": "judge",
+        "question": "一个完整的多媒体计算机系统，应包含三个组成部分，它们分别是文字处理系统、声音处理系统和图像处理系统。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 8,
+        "type": "judge",
+        "question": "在Windows系统中，对话框的形状是一个矩形框，在默认状态下，其大小是不能改变的。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 9,
+        "type": "judge",
+        "question": "DNS 工作于OSI 参考模型的网络层，在信道上传输原始的比特流。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 10,
+        "type": "judge",
+        "question": "IP报文中的部分字段的含义包含源mac地址。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 11,
+        "type": "judge",
+        "question": "220.0.9是B类IP地址。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 12,
+        "type": "judge",
+        "question": "由于 TCP 协议在建立连接和关闭连接时都采用三次握手制，所以 TCP 支持可靠传输。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 13,
+        "type": "judge",
+        "question": "UDP协议并不去处理报文的丢失、重复、时延、乱序等各种问题，而是让应用层来保证信息的可靠性传输。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 14,
+        "type": "judge",
+        "question": "DNS用来把具有可读性的MAC地址映射成IP地址。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 15,
+        "type": "judge",
+        "question": "二层交换机属于数据链路层设备，可以识别数据帧中的 mac 地址信息，根据 mac 地址转发数据，并将这些 mac 地址与对应的端口信息记录在自己的 mac 地址表中。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 16,
+        "type": "judge",
+        "question": "当在专用网内部的一些主机本来已经分配到了本地IP地址（即私网地址），但又想和因特网上的主机通信时，可使用NAT技术。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 17,
+        "type": "judge",
+        "question": "由于telnet不是加密协议，为保证路由器的登录安全，通常会在路由器上关闭telnet服务器功能，并用ssh进行远程登录。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 18,
+        "type": "judge",
+        "question": "信道干扰、网络攻击、网络拥塞都会影响到 wlan 无线网络的稳定性。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 19,
+        "type": "judge",
+        "question": "与普通的 UNIX系统一样， Linux系统使用树状的文件系统。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 20,
+        "type": "judge",
+        "question": "为了在Windows登录屏幕中不显示上次登录该台电脑的人员的用户名，可在本地组策略的安全选项中设置启用“交互式登录：不显示上次登录”。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 21,
+        "type": "judge",
+        "question": "华为交换机上创建 VLAN 的规则是不能创建VLAN4095，且不可以删除VLAN1。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 22,
+        "type": "judge",
+        "question": "交换机的Trunk端口发送数据帧时，不检查数据帧中携带的VLAN ID，直接将数据帧透传。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 23,
+        "type": "judge",
+        "question": "STP协议中，交换机不会逻辑阻塞根端口和备用端口。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 24,
+        "type": "judge",
+        "question": "在对路由器进行配置完成后，需要重启才能够生效。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 25,
+        "type": "judge",
+        "question": "OSPF 进程的 Router ID 修改之后立即生效。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 26,
+        "type": "judge",
+        "question": "在华为设备上，如果使用 AAA 认证进行授权，当远程服务器无响应时，可以从网络设备侧进行授权。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 27,
+        "type": "judge",
+        "question": "网络管理系统 SNMP 协议只能查看设备运行状态而不能下发配置。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 28,
+        "type": "judge",
+        "question": "思科交换机或路由器要配置远程登录的时候，通常要输入命令line vty 0 4，VTY是路由器的远程登陆的虚拟端口，0 4表示可以同时打开5个会话。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 29,
+        "type": "judge",
+        "question": "华为的管理级用户权限允许执行用于业务故障诊断的debugging命令及更改设备启动配置文件。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 30,
+        "type": "judge",
+        "question": "如果给一个组分配了某项权限或权利，那么该组中的所有成员都将继承这些权限或权利。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 31,
+        "type": "judge",
+        "question": "同一个局域网内，如果出现个别计算机无法上网，其他计算机都可以上网，可能是IP地址设置错误或IP地址冲突或自动分配的IP地址与实际IP地址不在同一网段所致。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 32,
+        "type": "judge",
+        "question": "通信流量分析是通过信息流向和流量特征的分析获取有用信息的一种技术手段。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 33,
+        "type": "judge",
+        "question": "iperf是常用的网络吞吐量测试工具，用于通过测量服务器可以处理的最大网络吞吐量来诊断网络速度问题。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 34,
+        "type": "judge",
+        "question": "在使用ping命令检查网络连通性时，返回值为“Request time out”表示“目标主机不可达”。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 35,
+        "type": "judge",
+        "question": "netstat -i命令用于显示所有网络接口的信息。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 36,
+        "type": "judge",
+        "question": "网络诊断命令Pathping用来显示数据包丢失情况的基本信息。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 37,
+        "type": "judge",
+        "question": "显示路由器中现有路由表使用route命令。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 38,
+        "type": "judge",
+        "question": "Nslookup命令是Unix提供的有关Internet域名查询的命令。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 39,
+        "type": "judge",
+        "question": "Iftop -p命令表示显示端口号。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 40,
+        "type": "judge",
+        "question": "SYN攻击属于DoS攻击的一种，它利用TCP协议缺陷，通过发送大量的半开放式连接请求，耗费CPU和内存资源。SYN攻击除了能影响主机外，还可以危害路由器、防火墙等网络。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "set_name": "2026考证单选题5",
+    "items": [
+      {
+        "id": 1,
+        "type": "single",
+        "question": "关于道德，正确的说法是（    ）。",
+        "options": [
+          "A. 道德在职业活动中不起作用",
+          "B. 道德在公共生活中几乎不起作用",
+          "C. 道德威力巨大，无坚不克",
+          "D. 道德是调节社会关系的重要手段"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 2,
+        "type": "single",
+        "question": "关于道德与法律的关系，正确的是（    ）。",
+        "options": [
+          "A. 在内容上没有交叉",
+          "B. 在最终目的上没有一致性",
+          "C. 在实践上是相互支撑的",
+          "D. 在适用范围上完全一致"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 3,
+        "type": "single",
+        "question": "社会主义公民道德建设的基本原则是（    ）。",
+        "options": [
+          "A. 爱国主义",
+          "B. 社会主义",
+          "C. 功利主义",
+          "D. 集体主义"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 4,
+        "type": "single",
+        "question": "网络安全工作者不需（    ）。",
+        "options": [
+          "A. 自觉维护国家信息安全，拒绝并抵制泄露国家秘密和破坏国家信息基础建设的行为",
+          "B. 自觉维护网络社会安全，拒绝并抵制通过计算机网络系统谋取非法利益和破坏社会和谐的行为",
+          "C. 自觉维护公众信息安全，拒绝并抵制通过计算机网络系统侵犯公众合法权益和泄露个人隐私的行为",
+          "D. 自觉维护个人信息安全，采取一切措施避免信息泄露"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 5,
+        "type": "single",
+        "question": "下列关于诚实守信的说法中，你认为不正确的是（    ）。",
+        "options": [
+          "A. 诚实守信是企业的无形形象",
+          "B. 诚实守信任何时候都与企业发展目标相冲突",
+          "C. 诚实守信是社会主义市场经济的内在要求",
+          "D. 诚实守信的企业最终能够取信于社会"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 6,
+        "type": "single",
+        "question": "职业纪律是企业的行为规范，职业纪律具有（    ）的特点。",
+        "options": [
+          "A. 每个从业人员都要遵守纪律和法律，尤其要恪守职业纪律和与职业活动相关",
+          "B. 只遵守与所从事职业相关的法律法规",
+          "C. 只遵守计量法",
+          "D. 只遵守标准化法"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 7,
+        "type": "single",
+        "question": "办事公道是指从业人员在进行职业活动时要做到（    ）。",
+        "options": [
+          "A. 追求真理，坚持原则",
+          "B. 奉献社会，助人为乐",
+          "C. 公私分明，实事求是",
+          "D. 有求必应，服务热情"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 8,
+        "type": "single",
+        "question": "职业道德作为职业行为准则，有着其他的（    ）不具备的特征。",
+        "options": [
+          "A. 社会行为准则",
+          "B. 工作行为准则",
+          "C. 职业行为准则",
+          "D. 社会交往准则"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 9,
+        "type": "single",
+        "question": "运算器的主要功能是（    ）。",
+        "options": [
+          "A. 实现算术运算和逻辑运算",
+          "B. 保存各种指令信息供系统其他部件使用",
+          "C. 分析指令并进行译码",
+          "D. 按主频指标规定发出时钟脉冲"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 10,
+        "type": "single",
+        "question": "下列排除计算机故障的基本原则中错误的是（    ）。",
+        "options": [
+          "A. 判断真伪",
+          "B. 先硬后软",
+          "C. 从简单到复杂",
+          "D. 由外到内"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 11,
+        "type": "single",
+        "question": "下列关于计算机软件系统的叙述中错误的是（    ）。",
+        "options": [
+          "A. 计算机软件系统的主要任务是提高机器的使用效率",
+          "B. 计算机软件系统的主要任务是为计算机系统提供物质基础",
+          "C. 计算机软件系统的主要任务是发挥和扩大机器的功能和用途",
+          "D. 计算机软件系统的主要任务是为用户使用计算机系统提供方便"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 12,
+        "type": "single",
+        "question": "在计算机中，必须将高级语言程序转换为（    ）才能被CPU执行。",
+        "options": [
+          "A. 汇编程序",
+          "B. 指令",
+          "C. 软件",
+          "D. 目标代码"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 13,
+        "type": "single",
+        "question": "计算机中对多媒体的定义是指（    ）。",
+        "options": [
+          "A. 多种表示和传播信息的载体",
+          "B. 各种信息的编码",
+          "C. 计算机的输入输出信息",
+          "D. 计算机屏幕显示的信息"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 14,
+        "type": "single",
+        "question": "Windows系统是一种（    ）。",
+        "options": [
+          "A. 分时操作系统",
+          "B. 命令操作系统",
+          "C. 文字操作系统",
+          "D. 视窗操作系统"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 15,
+        "type": "single",
+        "question": "在Linux系统中，默认情况下管理员创建了一个用户，就会在（    ）目录下创建一个用户主目录。",
+        "options": [
+          "A. /uesr",
+          "B. /home",
+          "C. /root",
+          "D. /ect"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 16,
+        "type": "single",
+        "question": "以下选项中，（    ）不是iOS操作系统的优点。",
+        "options": [
+          "A. 安全性较高",
+          "B. 稳定性较好",
+          "C. 应用数量多、品质高",
+          "D. 系统的封闭性"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 17,
+        "type": "single",
+        "question": "下列有关数据库的描述，正确的是（    ）。",
+        "options": [
+          "A. 数据库设计是指设计数据库管理系统",
+          "B. 数据库技术的根本目标是要解决数据共享的问题",
+          "C. 数据库是一个独立的系统，不需要操作系统的支持",
+          "D. 数据库系统中，数据的物理结构必须与逻辑结构一致"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 18,
+        "type": "single",
+        "question": "一名员工可以使用多台计算机，每台计算机只能由一名员工使用，则实体员工和计算机间的联系是（    ）。",
+        "options": [
+          "A. 一对多",
+          "B. 多对多",
+          "C. 多对一",
+          "D. 一对一"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 19,
+        "type": "single",
+        "question": "网络层属于OSI 7层参考模型中的一层，以下是网络层的功能是（    ）。",
+        "options": [
+          "A. 确保数据的传送正确无误",
+          "B. 确定数据包如何转发与路由",
+          "C. 在信道上传送比特流",
+          "D. 纠错与流控"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 20,
+        "type": "single",
+        "question": "ARP协议工作于TCP/IP协议栈的哪一层（    ）。",
+        "options": [
+          "A. 应用层",
+          "B. 传输层",
+          "C. 网络层",
+          "D. 链路层"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 21,
+        "type": "single",
+        "question": "TCP与UDP协议的相同之处在于都是（    ）。",
+        "options": [
+          "A. 面向连接的协议",
+          "B. 面向非连接的协议",
+          "C. 传输层协议",
+          "D. 以上均不对"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 22,
+        "type": "single",
+        "question": "DNS协议的功能是（    ）。",
+        "options": [
+          "A. 为客户机分配IP地址",
+          "B. 访问HTTP的应用程序",
+          "C. 将计算机名翻译为IP地址",
+          "D. 将MAC地址翻译为IP地址"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 23,
+        "type": "single",
+        "question": "以下说法中错误的是（    ）。",
+        "options": [
+          "A. 中继器是工作在物理层的设备",
+          "B. 集线器和以太网交换机工作在数据链路层",
+          "C. 桥能隔离网络层广播",
+          "D. 路由器是工作在网络层的设备"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 24,
+        "type": "single",
+        "question": "以下不是组网常见使用的设备是（    ）。",
+        "options": [
+          "A. 路由器",
+          "B. 交换机",
+          "C. 堡垒机",
+          "D. 无线AP"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 25,
+        "type": "single",
+        "question": "以下不是无线网络性能测试的主要项目是（    ）。",
+        "options": [
+          "A. 网络延时测试",
+          "B. 密码复杂度测试",
+          "C. 信号强度测试",
+          "D. 传输带宽测试"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 26,
+        "type": "single",
+        "question": "如果连接同一个SSID的无线客户端想从一个AP漫游到另一个AP，那么两个AP之间信号重叠的区域范围一般为（    ）。",
+        "options": [
+          "A. 50%",
+          "B. 不需要重叠",
+          "C. 100%",
+          "D. 10%-15%"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 27,
+        "type": "single",
+        "question": "当一个内部网络对外的出口只有一个时，那么最好配置（    ）。",
+        "options": [
+          "A. 默认路由",
+          "B. 主机路由",
+          "C. 动态路由",
+          "D. 静态路由"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 28,
+        "type": "single",
+        "question": "IPSec需要使用一个称为（    ）的信令协议来建立两台主机之间的逻辑连接。",
+        "options": [
+          "A. AH认证头部协议",
+          "B. SA安全关联组协议",
+          "C. PGP隐私",
+          "D. TLS传输安全协议"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 29,
+        "type": "single",
+        "question": "在局域网中，以下选项中最重要的故障检测工作是（    ）。",
+        "options": [
+          "A. 对文件服务器的维护",
+          "B. 对终端客户机的维护",
+          "C. 对hub的维护",
+          "D. 对网络适配器的维护"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 30,
+        "type": "single",
+        "question": "使用（    ）来判断故障发生在企业网内部还是外部。",
+        "options": [
+          "A. ping 1.202.66.222",
+          "B. tracert 1.202.66.222",
+          "C. netstat 1.202.66.222",
+          "D. arp 1.202.66.222"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 31,
+        "type": "single",
+        "question": "2005年4月1日正式施行的《电子签名法》，被称为“中国首部真正意义上的信息化法律”，自此电子签名与传统手写签名和盖章具有同等的法律效力。下列关于电子签名说法错误的是（    ）。",
+        "options": [
+          "A. 电子签名是指数据电文中以电子形式所含、所附用于识别签名人身份并表明签名人认可其中内容的数据",
+          "B. 电子签名适用于民事活动中的合同或者其他文件、单证等文书",
+          "C. 电子签名需要第三方认证，由依法设立的电子认证服务提供者提供认证服务",
+          "D. 电子签名制作数据用于电子签名时，属于电子签名人和电子认证服务提供者共有"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 32,
+        "type": "single",
+        "question": "信息安全等级保护中，第三级适用的正确的是（    ）。",
+        "options": [
+          "A. 适用于一般的信息和信息系统，其受到破坏后，会对公民、法人和其他组织的权益有一定的影响，但不危害国家安全、社会秩序、经济建设和公共利益",
+          "B. 适用于一定程度上涉及国家安全、社会秩序、经济建设和公共利益的一般信息和信息系统，其受到破坏后，会对国家安全、社会秩序、经济建设和公共利益造成一般损害",
+          "C. 适用于涉及国家安全、社会秩序、经济建设和公共利益的信息和信息系统，其受到破坏后，会对国家安全、社会秩序、经济建设和公共利益造成严重损害",
+          "D. 适用于涉及国家安全、社会秩序、经济建设和公共利益的重要信息和信息系统，其受到破坏后，会对国家安全、社会秩序、经济建设和公共利益造成特别严重损害"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 33,
+        "type": "single",
+        "question": "以下哪一项设备工作在OSI参考模型的数据链路层（    ）。",
+        "options": [
+          "A. 广域网交换机",
+          "B. 路由器",
+          "C. 中继器",
+          "D. 集线器"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 34,
+        "type": "single",
+        "question": "IP协议的特征是（    ）。",
+        "options": [
+          "A. 可靠，无连接",
+          "B. 不可靠，无连接",
+          "C. 可靠，面向连接",
+          "D. 不可靠，面向连接"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 35,
+        "type": "single",
+        "question": "B类IP地址的范围是（    ）。",
+        "options": [
+          "A. 1.0.0.0 - 126.0.0.0",
+          "B. 128.0.0.0 - 191.255.0.0",
+          "C. 192.0.1.0 - 223.255.255.0",
+          "D. 224.0.0.0 - 239.255.255.255"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 36,
+        "type": "single",
+        "question": "当已经分片的数据报需要重新组装时，目的主机需要使用IP数据报头中的（    ）进行重组。",
+        "options": [
+          "A. 首部长度字段",
+          "B. 服务类型ToS字段",
+          "C. 版本字段",
+          "D. 标识符字段"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 37,
+        "type": "single",
+        "question": "以下不属于UDP报文字段部分字节的含义和作用的是（    ）。",
+        "options": [
+          "A. 源端口",
+          "B. 目的端口",
+          "C. 报文长度",
+          "D. 序号"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 38,
+        "type": "single",
+        "question": "DHCP在网络中的作用是非常巨大的，它可以为网络中的计算机自动分配TCP/IP地址、（    ）、网关地址、DNS地址、WINS服务器地址等参数，使用DHCP服务器，可以极大地减轻网络管理的负担。",
+        "options": [
+          "A. FTP地址",
+          "B. 子网掩码",
+          "C. 域名",
+          "D. 服务端口"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 39,
+        "type": "single",
+        "question": "以下描述中，不正确的是（    ）。",
+        "options": [
+          "A. 设置了交换机的管理地址后，就可以使用telnet方式来登录连接交换机，并实现对交换机的管理与配置",
+          "B. 首次配置交换机时，必须采用console口登录配置",
+          "C. 默认情况下，交换机的所有端口均属于vlan1，设置管理地址，实际上就是设置vlan1接口的地址",
+          "D. 交换机允许同时建立多个telnet登录连接"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 40,
+        "type": "single",
+        "question": "以下选项中对于NAT叙述错误的是（    ）。",
+        "options": [
+          "A. NAT是“网络地址转换”的缩写",
+          "B. 地址转换又称地址翻译，用来实现私有地址和公用网络地址之间的转换",
+          "C. 当内部网络的主机访问外部网络的时候，一定不需要NAT",
+          "D. 地址转换的提出为解决IP地址紧张的问题提供了一个有效途径"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 41,
+        "type": "single",
+        "question": "为保证路由器不被陌生访客所使用，通常不会对console口设置（    ）。",
+        "options": [
+          "A. 密码ciper模式登录",
+          "B. AAA认证登录",
+          "C. 密码simple模式登录",
+          "D. 免密登录"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 42,
+        "type": "single",
+        "question": "下列哪一项是WLAN最常用的上网认证方式：（    ）。",
+        "options": [
+          "A. WEP认证",
+          "B. SIM认证",
+          "C. 宽带拨号认证",
+          "D. PPoE认证"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 43,
+        "type": "single",
+        "question": "RedHat Linux使用（    ）包实现系统安装的管理。",
+        "options": [
+          "A. tar",
+          "B. RPM",
+          "C. patch",
+          "D. gm"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 44,
+        "type": "single",
+        "question": "操作系统安全加固措施不包括：（    ）。",
+        "options": [
+          "A. 设置密码安全策略",
+          "B. 禁用来宾账户",
+          "C. 开启并设置内置防火墙",
+          "D. 从“开始”菜单中删除“运行菜单”"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 45,
+        "type": "single",
+        "question": "主机系统安全涉及的控制点包括：身份鉴别、安全标记、访问控制、可信路径、安全审计等（    ）个控制点。",
+        "options": [
+          "A. 8",
+          "B. 9",
+          "C. 10",
+          "D. 7"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 46,
+        "type": "single",
+        "question": "TCSEC（可信计算机系统评估标准）将网络安全分为（    ）类应用服务的职责。",
+        "options": [
+          "A. 一",
+          "B. 二",
+          "C. 三",
+          "D. 四"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 47,
+        "type": "single",
+        "question": "（    ）公司在2013年开始向零信任架构转型之后，带动“零信任”安全架构的流行。",
+        "options": [
+          "A. 亚马逊",
+          "B. Intuit",
+          "C. 腾讯",
+          "D. Google"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 48,
+        "type": "single",
+        "question": "以下哪一项不是单机状态下的安全措施（    ）。",
+        "options": [
+          "A. 物理保护计算机，不允许非授权人员接触计算机",
+          "B. 访问控制，非授权人员无法读取或复制计算机中的信息",
+          "C. 防止计算机感染病毒",
+          "D. 禁止接入任何输出设备"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 49,
+        "type": "single",
+        "question": "签名不可以解决的鉴别问题有（    ）。",
+        "options": [
+          "A. 发送者伪造",
+          "B. 发送者否认",
+          "C. 接收方篡改",
+          "D. 第三方冒充"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 50,
+        "type": "single",
+        "question": "网络安全中的访问控制规则是处理主体对客体访问（    ）的合法性问题，一个主体只能访问经过授权使用的给定客体。",
+        "options": [
+          "A. 权限设置",
+          "B. 机制设置",
+          "C. 方法设置",
+          "D. 对象设置"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 51,
+        "type": "single",
+        "question": "在Linux中（    ）就是收缩进程所享有的特权，以防进程滥用特权。",
+        "options": [
+          "A. 量权权限原则",
+          "B. 适度权限原则",
+          "C. 最小权限原则",
+          "D. 必要权限原则"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 52,
+        "type": "single",
+        "question": "按照通用标准规范(Common Criteria Specification)，安全审计主要包含数据生成、事件选择、事件存储、（    ）、审计分析、审计复核6个主要功能模块。",
+        "options": [
+          "A. 事件响应",
+          "B. 自动响应",
+          "C. 事件分析",
+          "D. 及时响应"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 53,
+        "type": "single",
+        "question": "Linux系统安全配置不包括（    ）。",
+        "options": [
+          "A. 及时升级补丁程序",
+          "B. 配置账户密码策略",
+          "C. 启用telnet登录",
+          "D. 禁用不需要的服务"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 54,
+        "type": "single",
+        "question": "在Windows Server计算机设置最小密码长度为8，应该如何来实现这一目标（    ）。",
+        "options": [
+          "A. 设置计算机本地策略中的密码策略，设置“密码长度最小值”为8",
+          "B. 设置计算机账户策略中的密码策略，设置“密码长度最小值”为8",
+          "C. 设置计算机本地策略中的安全选项，设置“密码长度最小值”为8",
+          "D. 制定一个行政规定，要求用户的密码长度最小为8"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 55,
+        "type": "single",
+        "question": "密码学的目的是（    ）。",
+        "options": [
+          "A. 研究数据加密",
+          "B. 研究数据解密",
+          "C. 研究数据保密",
+          "D. 研究信息安全"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 56,
+        "type": "single",
+        "question": "数据库的概念模型独立于（    ）。",
+        "options": [
+          "A. 具体的机器和DBMS",
+          "B. E-R图",
+          "C. 信息世界",
+          "D. 现实世界"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 57,
+        "type": "single",
+        "question": "以下属于恶意代码的一组是（    ）。",
+        "options": [
+          "A. 病毒、木马、蠕虫、正版软件、间谍软件",
+          "B. 病毒、替代程序、僵尸程序、间谍软件",
+          "C. 病毒、木马、蠕虫、僵尸程序、后门",
+          "D. 病毒、木马、蠕虫、僵尸程序、读屏软件"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 58,
+        "type": "single",
+        "question": "监视恶意代码主体程序是否正常的技术是（    ）。",
+        "options": [
+          "A. 备份文件",
+          "B. 超级权限",
+          "C. HOOK技术",
+          "D. 进程守护"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 59,
+        "type": "single",
+        "question": "（    ）技术常用来保护软件版权，防止软件被破解。",
+        "options": [
+          "A. 压缩",
+          "B. 加壳",
+          "C. 脱壳",
+          "D. 破壳"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 60,
+        "type": "single",
+        "question": "分析已有的程序，寻求比源代码更高级的抽象表现形式，这就是软件（    ）。",
+        "options": [
+          "A. 反向思维",
+          "B. 逆向思维",
+          "C. 逆向工程",
+          "D. 抽象工程"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 61,
+        "type": "single",
+        "question": "应用服务的职责是（    ）。",
+        "options": [
+          "A. 跨Bounded Context业务逻辑",
+          "B. DTO转换",
+          "C. 事务AOP、权限AOP、日志AOP、异常AOP、外部系统访问：邮件、消息队列",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 62,
+        "type": "single",
+        "question": "应用服务有以下（    ）应用类型。",
+        "options": [
+          "A. WEB应用",
+          "B. API应用",
+          "C. 移动应用",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 63,
+        "type": "single",
+        "question": "DNS服务，可用于实现（    ）解析。",
+        "options": [
+          "A. 域名",
+          "B. MAC",
+          "C. 系统",
+          "D. 服务"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 64,
+        "type": "single",
+        "question": "Windows的DNS服务配置过程中，将IP地址解析为域名，需要配置（    ）。",
+        "options": [
+          "A. 正向查找区域",
+          "B. 反向查找区域",
+          "C. 正向解析区域",
+          "D. 反向解析区域"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 65,
+        "type": "single",
+        "question": "DNS放大攻击的原理是（    ）。",
+        "options": [
+          "A. 攻击者向公共DNS服务器发送DNS名称查询，使用受害者的地址作为源地址，导致公共DNS服务器的响应都被发送到目标系统",
+          "B. 攻击者将恶意数据注入DNS解析器的缓存系统，以将用户重定向到他们选择的网站",
+          "C. 利用DNS协议使用客户端-服务器模型注入恶意软件和其他数据。使用这些数据有效负载，网络犯罪分子可以接管DNS服务器，然后可能访问其管理功能和驻留在其上的应用程序",
+          "D. 攻击者会使用受感染主机的动态IP地址充当后端僵尸网络主机的反向代理"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 66,
+        "type": "single",
+        "question": "在DNS服务配置完成后，要进行IP地址和域名正反解析测试，所使用的命令是（    ）。",
+        "options": [
+          "A. ipconfig/release",
+          "B. ipconfig/flushdns",
+          "C. nslookup",
+          "D. ipconfig/all"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 67,
+        "type": "single",
+        "question": "万维网（World Wide Web）最核心的技术是（    ）。",
+        "options": [
+          "A. Java",
+          "B. HTML和HTTP",
+          "C. QoS",
+          "D. TCP/IP"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 68,
+        "type": "single",
+        "question": "在配置IIS的网站时，希望网站以html文档的方式打开以“.xyz”结尾的未知文档，可通过配置（    ）实现。",
+        "options": [
+          "A. NIME类型",
+          "B. MINE类型",
+          "C. MIME类型",
+          "D. NINE类型"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 69,
+        "type": "single",
+        "question": "WEB服务的安全威胁分为（    ）。",
+        "options": [
+          "A. 完整性",
+          "B. 保密性",
+          "C. 拒绝服务、认证鉴别",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 70,
+        "type": "single",
+        "question": "为确保WEB服务安全，下列说法正确的是（    ）。",
+        "options": [
+          "A. 安装有IIS组件",
+          "B. 确保默认WEB站点和管理WEB站点的安全",
+          "C. 使FrontPage Server Extension(FPSE)有效",
+          "D. 启用所有的WEB服务"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 71,
+        "type": "single",
+        "question": "FTP的工作模式分主动模式和被动模式。主要是站在服务器的角度去看问题，主动模式下服务器一般开放TCP（    ）端口进行数据传输。",
+        "options": [
+          "A. 21",
+          "B. 随机",
+          "C. 80",
+          "D. 20"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 72,
+        "type": "single",
+        "question": "在IIS中搭建FTP网站，下列说法正确的是（    ）。",
+        "options": [
+          "A. 基本访问方式是不需要账号和密码登录的",
+          "B. FTP的默认端口不能修改",
+          "C. 访问FTP的权限可以设置读取和写入方式",
+          "D. 身份验证不可以采用匿名方式"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 73,
+        "type": "single",
+        "question": "FTP常见的威胁不包括（    ）。",
+        "options": [
+          "A. 匿名身份验证",
+          "B. DDOS攻击",
+          "C. 网络钓鱼攻击",
+          "D. XSS攻击"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 74,
+        "type": "single",
+        "question": "匿名FTP访问通常使用（    ）作为用户名。",
+        "options": [
+          "A. guest",
+          "B. email地址",
+          "C. anonymous",
+          "D. 主机id"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 75,
+        "type": "single",
+        "question": "DHCP在网络中起着重要作用，它可以为网络中的计算机自动分配TCP/IP地址、（    ）、网关地址、DNS地址、WINS服务器地址等参数，使用DHCP服务器，可以极大地减轻网管的负担。",
+        "options": [
+          "A. FTP地址",
+          "B. 子网掩码",
+          "C. 域名",
+          "D. 服务端口"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 76,
+        "type": "single",
+        "question": "如果DHCP安装成功，将在%systemroot%\\system32文件夹下自动创建一个名为（    ）的文件夹。",
+        "options": [
+          "A. bootp",
+          "B. dhcp",
+          "C. dhcpmessage",
+          "D. dhcplog"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 77,
+        "type": "single",
+        "question": "在实际网络中，针对DHCP攻击的手段不包含（    ）。",
+        "options": [
+          "A. DHCP饿死攻击",
+          "B. 仿冒DHCP Server攻击",
+          "C. DHCP中间人攻击",
+          "D. DHCP劫持攻击"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 78,
+        "type": "single",
+        "question": "在DHCP服务配置完成后，手动在客户端获得TCP/IP信息，查看所有TCP/IP信息的命令是（    ）。",
+        "options": [
+          "A. ipconfig/release",
+          "B. ipconfig/renew",
+          "C. ipconfig/all",
+          "D. nslookup"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 79,
+        "type": "single",
+        "question": "以下关于VPN说法正确的是（    ）。",
+        "options": [
+          "A. VPN指的是用户通过公用网络建立的临时的、逻辑隔离的、安全的连接",
+          "B. VPN指的是用户自己租用线路，和公共网络物理上完全隔离的、安全的线路",
+          "C. VPN不能做到信息认证和身份认证",
+          "D. VPN只能提供身份认证、不能提供加密数据的功能"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 80,
+        "type": "single",
+        "question": "Samba的主配置文件是（    ）。",
+        "options": [
+          "A. /bin/smb/smb.conf",
+          "B. /etc/samba/smb.conf",
+          "C. /bin/samba/smb.conf",
+          "D. /bin/samba/samba.conf"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 81,
+        "type": "single",
+        "question": "下列关于VLAN的描述中，错误的是（    ）。",
+        "options": [
+          "A. VLAN技术可以将一个规模较大的冲突域隔离成若干个规模较小的冲突域",
+          "B. VLAN技术可以将一个规模较大的二层广播域隔离成若干个规模较小的二层广播域",
+          "C. 位于不同VLAN中的计算机之间可以通过技术实现进行通信",
+          "D. 位于同一VLAN中的计算机之间可以进行二层通信"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 82,
+        "type": "single",
+        "question": "当Trunk类型的端口在接收到带tag的报文时，以下说法正确的是（    ）。",
+        "options": [
+          "A. 不会判断该端口是否允许该VLAN tag的数据通过",
+          "B. 不做任何处理直接透传",
+          "C. 如果端口不允许该VLAN tag的数据通过，直接丢弃",
+          "D. 打上本端口的PVID信息，再发送出去"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 83,
+        "type": "single",
+        "question": "关于STP，下列描述正确的是（    ）。",
+        "options": [
+          "A. STP是数据链路层协议",
+          "B. STP是网络层协议",
+          "C. STP是传输层协议",
+          "D. STP是应用层协议"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 84,
+        "type": "single",
+        "question": "当要配置路由器某个接口的地址时应采用的命令是（    ）。",
+        "options": [
+          "A. ip address 1.1.1.1 netmask 255.0.0.0",
+          "B. ip address 1.1.1.1/24",
+          "C. set ip address 1.1.1.1 subnetmask 24",
+          "D. ip address 1.1.1.1 255.255.255.248"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 85,
+        "type": "single",
+        "question": "以下4条路由都以静态路由的形式存在于某路由器的IP路由表中，那么这台路由器对于目的IP地址为8.1.1.1的IP报文将根据以下哪条路由来转发（    ）。",
+        "options": [
+          "A. 0.0.0.0/0",
+          "B. 8.0.0.0/8",
+          "C. 8.1.0.0/16",
+          "D. 18.0.0.0/16"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 86,
+        "type": "single",
+        "question": "交换机不支持以下哪种方式对其进行配置（    ）。",
+        "options": [
+          "A. 通过mini usb对交换机进行配置",
+          "B. 通过FTP对交换机进行配置",
+          "C. 通过stelnet对交换机进行配置",
+          "D. 通过console口对交换机进行配置"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 87,
+        "type": "single",
+        "question": "用户通过（    ）端口对交换机进行带外管理配置。",
+        "options": [
+          "A. console",
+          "B. line",
+          "C. LAN",
+          "D. WAN"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 88,
+        "type": "single",
+        "question": "一个交换机用户的权限等级为2，则用户所能够使用的命令的等级为（    ）。",
+        "options": [
+          "A. 0",
+          "B. 1",
+          "C. 2",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 89,
+        "type": "single",
+        "question": "当网络中出现故障时，管理员通过查询日志发现是因为某台路由器的配置被修改了，那么以下措施中无法避免这种状况的再次发生的是（    ）。",
+        "options": [
+          "A. 管理员应该通过配置ACL来控制只有管理员能够登录设备",
+          "B. 管理员应该在路由的管理端口上启用port-security",
+          "C. 管理员应该配置AAA来对登录设备的用户进行认证和授权",
+          "D. 管理员应该配置除管理员之外的所有账户登录设备的权限级别为0"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 90,
+        "type": "single",
+        "question": "在Windows Server 2016工作组中，每台计算机把自己的资源信息、用户帐户信息和安全信息存放在本地的（    ）中。",
+        "options": [
+          "A. SAM数据库",
+          "B. 防火墙",
+          "C. 活动目录数据库",
+          "D. 文件夹"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 91,
+        "type": "single",
+        "question": "对于Windows系统网络安全管理方面，下面（    ）不属于对此方面的安全管理措施。",
+        "options": [
+          "A. 禁止空连接",
+          "B. 共享权限的修改",
+          "C. 关闭不必要的网络服务和网络端口",
+          "D. 系统补丁"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 92,
+        "type": "single",
+        "question": "关于UNIX/Linux系统的root账号，说法错误的是（    ）。",
+        "options": [
+          "A. root账号是一个超级用户账户，可以对系统进行任何操作",
+          "B. UNIX/Linux超级用户账户只有一个",
+          "C. 除非必要，避免以超级用户登录",
+          "D. 在UNIX系统中，只要将用户的UID和GID设置为0就可以将其变成超级用户"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 93,
+        "type": "single",
+        "question": "在Linux系统中，用户和组配置文件所在的目录是（    ）。",
+        "options": [
+          "A. /",
+          "B. /etc",
+          "C. /home",
+          "D. /bin"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 94,
+        "type": "single",
+        "question": "Linux系统中修改主机访问控制（IP限制）的文件是（    ）。",
+        "options": [
+          "A. /etc/hosts.allow",
+          "B. /etc/hosts.deny",
+          "C. /etc/sysctl.conf",
+          "D. /etc/shadow"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 95,
+        "type": "single",
+        "question": "保障UNIX/Linux系统账号安全最为关键的措施是（    ）。",
+        "options": [
+          "A. 文件/etc/passwd和/etc/group必须有写保护",
+          "B. 删除/etc/passwd、/etc/group",
+          "C. 设置足够强度的账号密码",
+          "D. 使用shadow密码"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 96,
+        "type": "single",
+        "question": "在Linux中，以下（    ）做法不能提升网络安全性。",
+        "options": [
+          "A. 取消不必要的服务",
+          "B. 定期检查系统中的日志",
+          "C. 开放ping",
+          "D. 防IP欺骗"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 97,
+        "type": "single",
+        "question": "Linux系统安全增强技术包括以下（    ）选项。",
+        "options": [
+          "A. 开放远程访问",
+          "B. 配置最小权限",
+          "C. 设置容易记有规律的口令",
+          "D. 启用anonymous账户"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 98,
+        "type": "single",
+        "question": "每一个文件或文件夹的安全选项卡里面包括了访问控制列表和（    ）项。",
+        "options": [
+          "A. 访问共享",
+          "B. 访问安全",
+          "C. 访问控制",
+          "D. 访问管理"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 99,
+        "type": "single",
+        "question": "访问控制的模型是（    ）。",
+        "options": [
+          "A. 正式描述访问控制ID规范",
+          "B. 自主访问控制，强制访问控制，基于角色的访问控制和基于属性的访问控制",
+          "C. 正式描述敏感标签",
+          "D. 没有任何选择"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 100,
+        "type": "single",
+        "question": "文件系统中，文件访问控制信息存储的合理位置是（    ）。",
+        "options": [
+          "A. 文件控制块",
+          "B. 文件分配表",
+          "C. 用户口令表",
+          "D. 系统注册表"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 101,
+        "type": "single",
+        "question": "关于系统补丁正确的说法是（    ）。",
+        "options": [
+          "A. 信息内网中的机器可以直接接入互联网更新系统补丁",
+          "B. 系统补丁都是对系统有益的，补丁装得越多越好",
+          "C. 系统补丁装与不装区别不大，没什么作用",
+          "D. 系统补丁能有效的修复系统漏洞，加强系统的安全性"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 102,
+        "type": "single",
+        "question": "安装系统补丁的方法不包括（    ）。",
+        "options": [
+          "A. 手动安装",
+          "B. 在线更新",
+          "C. 工具软件安装",
+          "D. 系统安装"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 103,
+        "type": "single",
+        "question": "防病毒软件都有判断特定程序行为是否为（    ）程序的技术机制，通常称为杀毒引擎。",
+        "options": [
+          "A. 环境",
+          "B. 系统",
+          "C. 应用",
+          "D. 病毒"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 104,
+        "type": "single",
+        "question": "Windows病毒包括脚本病毒和（    ）。",
+        "options": [
+          "A. 海外病毒",
+          "B. 宏病毒",
+          "C. 流感病毒",
+          "D. 毒虫病毒"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 105,
+        "type": "single",
+        "question": "以下（    ）不是属于计算机病毒检测技术。",
+        "options": [
+          "A. 特征代码法",
+          "B. 奇偶校验法",
+          "C. 行为监测法",
+          "D. 软件模拟法"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 106,
+        "type": "single",
+        "question": "下列哪一种防病毒软件的实施策略在内部公司网络中是最有效的（    ）。",
+        "options": [
+          "A. 工作站防病毒软件",
+          "B. 服务器防毒软件",
+          "C. 病毒墙",
+          "D. 病毒库及时更新"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 107,
+        "type": "single",
+        "question": "下面关于域名的说法正确的是（    ）。",
+        "options": [
+          "A. 域名专指一个服务器的名字",
+          "B. 域名就是网址",
+          "C. 域名可以自己任意取",
+          "D. 域名系统按地理域或机构域分层采用层次结构"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 108,
+        "type": "single",
+        "question": "在Internet中，用字符串表示的IP地址称为（    ）。",
+        "options": [
+          "A. 账户",
+          "B. 域名",
+          "C. 主机名",
+          "D. 用户名"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 109,
+        "type": "single",
+        "question": "每一个Web页面，包括主页都有一个唯一的地址，通常称该地址为（    ）。",
+        "options": [
+          "A. Web页面地址",
+          "B. 主页地址",
+          "C. 网页搜索地址",
+          "D. 统一资源定位器URL"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 110,
+        "type": "single",
+        "question": "使用IE浏览器浏览网页时，出于安全方面的考虑，需要禁止执行JavaScript，可以在IE中（    ）。",
+        "options": [
+          "A. 禁用ActiveX",
+          "B. 禁用cookie",
+          "C. 禁用没有标记为安全的ActiveX控件",
+          "D. 禁用脚本"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 111,
+        "type": "single",
+        "question": "常见的Web攻击方法不包括（    ）。",
+        "options": [
+          "A. 恶意代码上传下载",
+          "B. 利用服务器配置漏洞",
+          "C. SQL注入攻击",
+          "D. 业务测试"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 112,
+        "type": "single",
+        "question": "在访问因特网过程中，为了防止Web页面中恶意代码对自己计算机的损害，可以采取的防范措施是（    ）。",
+        "options": [
+          "A. 利用SSL访问Web站点",
+          "B. 将要访问的Web站点按其可信度分配到浏览器的不同安全区域",
+          "C. 在浏览器中安装数字证书",
+          "D. 要求Web站点安装数字证书"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 113,
+        "type": "single",
+        "question": "渗透测试报告不包括（    ）。",
+        "options": [
+          "A. 漏洞危害",
+          "B. 漏洞截图",
+          "C. 使用工具",
+          "D. 修复建议"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 114,
+        "type": "single",
+        "question": "域名是政府网站的基本组成部分和重要身份标识。关于《国务院办公厅关于加强政府网站域名管理的通知》（国办函〔2018〕55号）对域名解析安全防护和域名监测处置要求，以下四个选项中，（    ）是不正确的。",
+        "options": [
+          "A. 积极采取域名系统安全协议技术，防止域名被劫持、被冒用，确保域名解析安全",
+          "B. 应委托具有应急灾备、抗攻击等能力的域名解析服务提供商进行域名解析，鼓励对政府网站域名进行集中解析",
+          "C. 租用网络虚拟空间的，所租用的空间应当位于服务商的境内节点",
+          "D. 使用内容分发网络（CDN）服务的，应确保将境内用户的域名解析地址指向其境外节点时的安全"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 115,
+        "type": "single",
+        "question": "《互联网域名管理办法》规定，申请设立域名注册管理机构的，应具有完善的业务发展计划和技术方案以及与从事顶级域名运行管理相适应的（    ）、资金、专业人员以及符合电信管理机构要求的信息管理系统。",
+        "options": [
+          "A. 设备",
+          "B. 场地",
+          "C. 环境",
+          "D. 系统"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 116,
+        "type": "single",
+        "question": "CDN的关键技术主要有（    ）和分发技术。",
+        "options": [
+          "A. 负载均衡",
+          "B. 内容存储",
+          "C. 调度运算",
+          "D. 网络加速"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 117,
+        "type": "single",
+        "question": "下列选项中，不属于数据备份的主要方式的是（    ）。",
+        "options": [
+          "A. 完全备份",
+          "B. 增量备份",
+          "C. 差异备份",
+          "D. 系统备份"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 118,
+        "type": "single",
+        "question": "只备份上次备份以后有变化的数据，属于数据备份类型中的（    ）。",
+        "options": [
+          "A. 完全备份",
+          "B. 增量备份",
+          "C. 差分备份",
+          "D. 按需备份"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 119,
+        "type": "single",
+        "question": "（    ）是操作系统引导记录区的意思，它通常位于硬盘的0磁道1柱面1扇区，是操作系统可以直接访问的第一个扇区。",
+        "options": [
+          "A. DIR区",
+          "B. DBR区",
+          "C. FAT区",
+          "D. MBR区"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 120,
+        "type": "single",
+        "question": "下列选项中，不属于Oracle数据库三种标准的备份方式的是（    ）。",
+        "options": [
+          "A. 导出/导入",
+          "B. 热备份",
+          "C. 冷备份",
+          "D. 逻辑备份"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 121,
+        "type": "single",
+        "question": "如果计算机出现无法上网的现象，则可能的原因是（    ）。",
+        "options": [
+          "A. 没有插U盘",
+          "B. 打印机没开",
+          "C. 网线没插好",
+          "D. 没有安装文字处理软件"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 122,
+        "type": "single",
+        "question": "关于在网络设计阶段进行通信流量分析时可以采用简单的80/20规则，下列描述中正确的是（    ）。",
+        "options": [
+          "A. 这种设计思路可以最大限度地满足用户的远程联网需求",
+          "B. 这个规则可以随时控制网络的运行状态",
+          "C. 这个规则适用于内部交流较多而外部访问较少的网络",
+          "D. 这个规则使用于网络允许存在具有特殊应用的网段"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 123,
+        "type": "single",
+        "question": "路由器故障诊断可以使用多种工具（    ）。",
+        "options": [
+          "A. 路由器诊断命令",
+          "B. 网络管理工具",
+          "C. 局域网或广域网分析仪在内的其他故障诊断工具",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 124,
+        "type": "single",
+        "question": "ping命令中，将IP地址格式表示的主机的网络地址解析为计算机名的参数的是（    ）。",
+        "options": [
+          "A. -n",
+          "B. -t",
+          "C. -a",
+          "D. -l"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 125,
+        "type": "single",
+        "question": "利用（    ）命令可以显示统计信息和当前TCP/IP网络连接的情况，用户或网络管理员可以得到非常详细的统计结果。",
+        "options": [
+          "A. ipconfig",
+          "B. netstat",
+          "C. tracert",
+          "D. ping"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 126,
+        "type": "single",
+        "question": "Pathping命令的功能是（    ）。",
+        "options": [
+          "A. 显示与IP、TCP、UDP和ICMP协议相关的统计信息",
+          "B. 解决NetBIOS名称解析问题",
+          "C. 显示数据包到达目标主机所经过的路径",
+          "D. 是一个路由跟踪工具，可以确定可能导致网络故障的路由器或链接"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 127,
+        "type": "single",
+        "question": "在Windows操作系统中，采用（    ）命令查看本机路由表。",
+        "options": [
+          "A. nslookup",
+          "B. route print",
+          "C. netstat",
+          "D. nbtstat"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 128,
+        "type": "single",
+        "question": "在Windows命令行窗口中进入nslookup交互工作方式，然后输入set type=mx，这样的设置可以（    ）。",
+        "options": [
+          "A. 切换到指定的域名服务器",
+          "B. 查询邮件服务器的地址",
+          "C. 由地址查找对应的域名",
+          "D. 查询域名对应的各种资源"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 129,
+        "type": "single",
+        "question": "以下对Iftop的描述正确的是（    ）。",
+        "options": [
+          "A. 是一款实时流量监控工具",
+          "B. Iftop可以监控TCP/IP连接等",
+          "C. Iftop无报表功能",
+          "D. Iftop必须以root身份才能运行"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 130,
+        "type": "single",
+        "question": "攻击者用传输数据来冲击网络接口，使服务器过于繁忙以至于不能应答请求的攻击方式是（    ）。",
+        "options": [
+          "A. 拒绝服务攻击",
+          "B. 地址欺骗攻击",
+          "C. 会话劫持",
+          "D. 信号包探测程序攻击"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 131,
+        "type": "single",
+        "question": "常规端口扫描和半开式扫描的区别是（    ）。",
+        "options": [
+          "A. 没有区别",
+          "B. 没有完成三次握手、缺少ACK过程",
+          "C. 半开式采用UDP方式扫描",
+          "D. 扫描准确性不一样"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 132,
+        "type": "single",
+        "question": "许多黑客攻击都是利用软件实现中的缓冲区溢出的漏洞，对此最可靠的解决方案是（    ）。",
+        "options": [
+          "A. 安装防火墙",
+          "B. 安装入侵检测系统",
+          "C. 给系统安装最新的补丁",
+          "D. 安装防病毒软件"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 133,
+        "type": "single",
+        "question": "特洛伊木马具有（    ）和非授权性的特点。",
+        "options": [
+          "A. 隐藏性",
+          "B. 稳定性",
+          "C. 安全性",
+          "D. 快速性"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 134,
+        "type": "single",
+        "question": "攻击者截获并记录了从A到B的数据，于是从早期所截获的数据中提取出信息重新发往B称为（    ）。",
+        "options": [
+          "A. 中间人攻击",
+          "B. 字典攻击",
+          "C. 强力攻击",
+          "D. 重放攻击"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 135,
+        "type": "single",
+        "question": "系统安全事件可分为（    ）两大类。",
+        "options": [
+          "A. 存在恶意活动的多次事件和阈值以内的恶意行为",
+          "B. 存在恶意活动的单次事件和超过阈值的恶意行为",
+          "C. 存在恶意活动的多次事件和超过阈值的恶意行为",
+          "D. 存在恶意活动的单次事件和阈值以内的恶意行为"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 136,
+        "type": "single",
+        "question": "对系统漏洞攻击造成的危害不包括（    ）。",
+        "options": [
+          "A. 攻击或控制整个电脑",
+          "B. 植入木马、病毒",
+          "C. 窃取电脑中的重要资料和信息",
+          "D. 破坏系统"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 137,
+        "type": "single",
+        "question": "网络钓鱼使用的最主要的欺骗技术是（    ）。",
+        "options": [
+          "A. 仿冒某些公司的网站或电子邮件",
+          "B. 攻破某些网站，然后修改他的程序代码",
+          "C. 直接窃取用户电脑的一些记录",
+          "D. 发送大量垃圾邮件"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 138,
+        "type": "single",
+        "question": "根据病毒存在的媒体分类不包括（    ）。",
+        "options": [
+          "A. 网络病毒",
+          "B. 文件病毒",
+          "C. 引导型病毒",
+          "D. 驻留型病毒"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 139,
+        "type": "single",
+        "question": "下列不属于数据库漏洞的是（    ）。",
+        "options": [
+          "A. 安全特性缺陷",
+          "B. 操作系统后门",
+          "C. 垃圾邮件",
+          "D. 数据库账号管理"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 140,
+        "type": "single",
+        "question": "下列各项中，（    ）不是文件型病毒的特点。",
+        "options": [
+          "A. 文件型病毒通常在运行主程序时进入内存",
+          "B. 文件型病毒可以通过检查主程序长度来判断其存在",
+          "C. 以自身逻辑部分取代合法的引导程序模块，导致系统瘫痪",
+          "D. 病毒以某种形式隐藏在主程序中，并不修改主程序"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 141,
+        "type": "single",
+        "question": "下列对跨站脚本攻击（XSS）的描述正确的是：（    ）。",
+        "options": [
+          "A. XSS攻击指的是恶意攻击者在WEB页面里插入恶意代码，当用户浏览该页面时嵌入其中WEB页面的代码会被执行，从而达到恶意攻击用户的特殊目的",
+          "B. XSS攻击是DDoS攻击的一种变种",
+          "C. XSS攻击就是CC攻击",
+          "D. XSS攻击就是利用被控制的机器不断地向被攻击网站发送访问请求，迫使HTTP连接超出限制，当CPU资源耗尽，那么网站也就被攻击垮了，从而达到攻击的目的"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 142,
+        "type": "single",
+        "question": "关于源代码审核，描述错误的是（    ）。",
+        "options": [
+          "A. 源代码审核有利于发现软件编码中存在的安全问题",
+          "B. 源代码审核工程遵循PDCA模型",
+          "C. 源代码审核方式包括人工审核和工具审核",
+          "D. 源代码审核工具包括商业工具和开源工具"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 143,
+        "type": "single",
+        "question": "面向对象的编程语言不包括（    ）。",
+        "options": [
+          "A. JAVA",
+          "B. PYTHON",
+          "C. C",
+          "D. C++"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 144,
+        "type": "single",
+        "question": "在安全审计的风险评估阶段，通常是按（    ）顺序来进行的。",
+        "options": [
+          "A. 侦查阶段-控制阶段-渗透阶段",
+          "B. 控制阶段-侦查阶段-渗透阶段",
+          "C. 渗透阶段-侦查阶段-控制阶段",
+          "D. 侦查阶段-渗透阶段-控制阶段"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 145,
+        "type": "single",
+        "question": "木马的组成部分有（    ）。",
+        "options": [
+          "A. 管理者",
+          "B. 用户",
+          "C. 客户端和服务器端",
+          "D. 程序"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 146,
+        "type": "single",
+        "question": "常见的网络通信协议后门不包括（    ）。",
+        "options": [
+          "A. ICMP",
+          "B. IGMP",
+          "C. TCP",
+          "D. IP"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 147,
+        "type": "single",
+        "question": "在网页上挂载恶意代码属于（    ）类型的恶意代码传播方式。",
+        "options": [
+          "A. 利用操作系统和应用软件的漏洞进行传播",
+          "B. 通过网站传播",
+          "C. 利用用户之间的信任关系传播",
+          "D. 利用移动媒介传播"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 148,
+        "type": "single",
+        "question": "关于恶意代码流行趋势，以下说法（    ）是错误的。",
+        "options": [
+          "A. 从传播速度上来看，恶意代码的暴发和传播速度越来越快",
+          "B. 从攻击意图来看，恶意代码的开发者越来越专业化，其意图也从娱乐和技术炫耀逐渐转为恶意牟利",
+          "C. 从功能上来看，恶意代码的分工越来越细",
+          "D. 从传播范围来看，恶意代码呈现单一平台传播的特征"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 149,
+        "type": "single",
+        "question": "企业在选择防病毒产品时，选择单一品牌防毒软件产品的好处是（    ）。",
+        "options": [
+          "A. 更简化的管理流程",
+          "B. 划算的总体成本",
+          "C. 容易更新",
+          "D. 以上都正确"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 150,
+        "type": "single",
+        "question": "常见的漏洞扫描技术有（    ）。",
+        "options": [
+          "A. 端口扫描技术",
+          "B. ping扫描技术",
+          "C. TCP扫描技术、UDP扫描技术",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 151,
+        "type": "single",
+        "question": "下列（    ）工具不属于WEB服务器漏洞扫描工具。",
+        "options": [
+          "A. Nikto",
+          "B. paros Proxy",
+          "C. WEB Dumper",
+          "D. Nessus"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 152,
+        "type": "single",
+        "question": "关于防病毒软件的实时扫描的描述中，（    ）说法是错误的。",
+        "options": [
+          "A. 可以查找文件是否被病毒行为修改的扫描技术",
+          "B. 扫描动作在背景中发生，不需要用户的参与",
+          "C. 扫描只局限于检查已知的恶意代码签名，无法检测到未知的恶意代码",
+          "D. 在访问某个文件时，执行实时扫描的防毒产品会检查这个被打开的文件"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 153,
+        "type": "single",
+        "question": "以下用于进行数据恢复的工具软件是（    ）。",
+        "options": [
+          "A. MSOffice2010",
+          "B. WINRAR",
+          "C. EasyRecover",
+          "D. 金山毒霸"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 154,
+        "type": "single",
+        "question": "X-SCAN软件在完成系统或网络漏洞扫描后，不可以产生的报告类型是（    ）。",
+        "options": [
+          "A. doc",
+          "B. xml",
+          "C. html",
+          "D. txt"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 155,
+        "type": "single",
+        "question": "Windows2016的系统日志文件有应用程序日志，安全日志、系统日志、DNS服务器日志等等，这些日志默认位置：%systemroot%/system32/config，默认文件大小（    ）。",
+        "options": [
+          "A. 128KB",
+          "B. 256KB",
+          "C. 512KB",
+          "D. 1024KB"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 156,
+        "type": "single",
+        "question": "最近，李明发现自己的计算机经常无缘无故地死机，运行速度也明显变慢，怀疑感染了计算机病毒。他首先应采取的合理措施是（    ）。",
+        "options": [
+          "A. 重新安装操作系统",
+          "B. 用杀毒软件查杀病毒",
+          "C. 立即关机以后不再使用",
+          "D. 对所有磁盘进行格式化"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 157,
+        "type": "single",
+        "question": "使用Windows10的自带工具恢复系统，是在（    ）窗口下操作。",
+        "options": [
+          "A. 设置\\系统和安全\\备份和还原(Windows 7)",
+          "B. 设置\\系统和安全\\备份和还原(Windows 10)",
+          "C. 控制面板\\系统和安全\\备份和还原(Windows 7)",
+          "D. 控制面板\\系统和安全\\备份和还原(Windows 10)"
+        ],
+        "analysis": "",
+        "answer": 2
+      },
+      {
+        "id": 158,
+        "type": "single",
+        "question": "数据库常见攻击方法的检测有快照对比和（    ）。",
+        "options": [
+          "A. 使用资源管理器（Solaris使用ps-aux命令）检查当前内存、CPU等资源占用情况",
+          "B. 检测系统进程和快照对比，找出非法进程",
+          "C. 页面快照",
+          "D. 日志分析"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 159,
+        "type": "single",
+        "question": "数据库加密方法有（    ）。",
+        "options": [
+          "A. 密本方式",
+          "B. 密码块链方式",
+          "C. 子密钥数据库加密技术、秘密同态技术",
+          "D. 以上都是"
+        ],
+        "analysis": "",
+        "answer": 3
+      },
+      {
+        "id": 160,
+        "type": "single",
+        "question": "下列关于SQL Server数据库日志的说法错误是（    ）。",
+        "options": [
+          "A. 当修改数据库时，必先写日志",
+          "B. 日志文件是维护数据库完整性的重要工具",
+          "C. 所有的对SQL数据库的操作都需要写日志",
+          "D. 当日志文件的空间占满时，将无法写日志"
+        ],
+        "analysis": "",
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "set_name": "2026考证判断题5",
+    "items": [
+      {
+        "id": 1,
+        "type": "judge",
+        "question": "企业文化具有约束的功能。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "type": "judge",
+        "question": "企业员工因时间紧急未经授权私下代表企业签约，为公司创造了利润，这种行为是对的。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 3,
+        "type": "judge",
+        "question": "计算机硬件结构由存储器、CPU、输入设备和输出设备构成。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 4,
+        "type": "judge",
+        "question": "微型计算机的I/O设备通过USB接口与主机连接。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 5,
+        "type": "judge",
+        "question": "集线器上所有端口独享同一个带宽。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 6,
+        "type": "judge",
+        "question": "1个字节是由8个二进制数位组成。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 7,
+        "type": "judge",
+        "question": "应用软件是用户利用计算机及其提供的系统软件为解决各种实际问题而编制的程序。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 8,
+        "type": "judge",
+        "question": "操作系统的功能之一是提高计算机的运行速度。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 9,
+        "type": "judge",
+        "question": "应用层负责为应用程序提供网络服务。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 10,
+        "type": "judge",
+        "question": "在TCP/IP层次模型中与OSI参考模型第四层相对应的主要协议有TCP和UDP，其中后者提供无连接的不可靠传输服务。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 11,
+        "type": "judge",
+        "question": "网段192.168.1.0/24，192.168.2.0/24，192.168.3.0/24，192.168.0.0/24能够汇聚成一个网段192.168.0.0/22。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 12,
+        "type": "judge",
+        "question": "IPv6报文的基本首部长度是固定值。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 13,
+        "type": "judge",
+        "question": "TCP通话的双方是通过“三次握手”来建立TCP会话的，所谓三次握手是指TCP会话建立过程总共交换了三个TCP段，分别是SYN段、SYN+ACK段、ACK段。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 14,
+        "type": "judge",
+        "question": "ICMP协议用来在网络设备间传递各种差错和控制信息，它对于收集各种网络信息、诊断和排除各种网络故障具有至关重要的作用。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 15,
+        "type": "judge",
+        "question": "在分层网络设计模型中，核心层提供了将设备接入网络的途径，并控制允许哪些设备通过网络进行通信。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 16,
+        "type": "judge",
+        "question": "交换机上安全策略定制越多的拒绝规则，越有利于网络安全。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 17,
+        "type": "judge",
+        "question": "路由器所有的接口属于同一个广播域。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 18,
+        "type": "judge",
+        "question": "如果更改了AP射频的配置参数，必须重启AP后命令才能生效。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 19,
+        "type": "judge",
+        "question": "UNIX系统中，将某个用户的uid和gid修改成0，则这个用户就拥有了和root一样的权限。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 20,
+        "type": "judge",
+        "question": "Windows server 2016中的F盘是fat32格式，预转换成NTFS格式，可以用chkdsk /f实现。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 21,
+        "type": "judge",
+        "question": "在L2交换机上，可以通过配置三层VLAN接口实现VLAN间的通信。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 22,
+        "type": "judge",
+        "question": "交换机上可以用vlan batch批量创建vlan简化配置。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 23,
+        "type": "judge",
+        "question": "园区网络规划时，可以按照业务类型进行VLAN的规划。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 24,
+        "type": "judge",
+        "question": "STP协议中，交换机会逻辑阻塞非根端口和非指定端口。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 25,
+        "type": "judge",
+        "question": "查询设备ospf协议的配置信息，可以在ospf协议视图下输入命令“display this”。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 26,
+        "type": "judge",
+        "question": "SNMP报文是通过TCP来承载的。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 27,
+        "type": "judge",
+        "question": "所有品牌的网络设备都支持通过SNMP被第三方进行管理。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 28,
+        "type": "judge",
+        "question": "访问级权限的用户，telnet到交换机后可以修改配置。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 29,
+        "type": "judge",
+        "question": "最低级别的telnet用户登录路由器后，可以修改路由器配置。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 30,
+        "type": "judge",
+        "question": "Windows操作系统默认的系统管理员账号为admin。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 31,
+        "type": "judge",
+        "question": "浏览一些站点时，出现的全是乱码的原因是该站点加密了。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 32,
+        "type": "judge",
+        "question": "路由器在转发某个数据包时，如果未匹配到对应的明细路由且无默认路由，将直接丢弃数据包。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 33,
+        "type": "judge",
+        "question": "三层模型将网络划分为核心层、汇聚层和接入层，每一层都有着特定的作用。其中，网络汇聚层实现资源访问控制和流量控制等功能。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 34,
+        "type": "judge",
+        "question": "在使用ipconfig命令时，默认情况下，仅显示绑定到TCP/IP的适配器的IP地址、子网掩码、默认网关和DNS服务器。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 35,
+        "type": "judge",
+        "question": "Arp用于确定对应IP地址的网卡物理地址，ARP命令能够查看本地计算机或另一台计算机的ARP高速缓存中的当前内容。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 36,
+        "type": "judge",
+        "question": "tracert命令用来检验数据包是通过什么路径到达目的地的。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 37,
+        "type": "judge",
+        "question": "Nbtstat -r命令显示NetBIOS名称缓存。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 38,
+        "type": "judge",
+        "question": "使用在另一台计算机上远程将某些netsh命令与netsh –r参数配合使用时，远程注册表服务必须在远程计算机上运行。如果未运行，Windows将显示“找不到网络路径”错误消息。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 0
+      },
+      {
+        "id": 39,
+        "type": "judge",
+        "question": "Net config作用是显示密码、登录限制和域信息的当前配置。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
+      },
+      {
+        "id": 40,
+        "type": "judge",
+        "question": "为了保障网络安全，防止外部网对内部网的侵犯，通常在内部网与外部网之间设置入侵检测。（    ）",
+        "options": [
+          "对",
+          "错"
+        ],
+        "analysis": "",
+        "answer": 1
       }
     ]
   }

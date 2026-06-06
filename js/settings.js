@@ -249,8 +249,23 @@
                 const inputStr = teacherPassword + nonceHex;
                 console.log("[MSSP] 密钥派生输入:", inputStr);
                 const input = new TextEncoder().encode(inputStr);
-                const hashBuffer = await crypto.subtle.digest('SHA-256', input);
-                const hashArray = new Uint8Array(hashBuffer);
+                let hashArray;
+                if (!window.crypto || !window.crypto.subtle) {
+                    let hash = 0;
+                    for (let i = 0; i < inputStr.length; i++) {
+                        hash = ((hash << 5) - hash) + inputStr.charCodeAt(i);
+                        hash |= 0;
+                    }
+                    hashArray = new Uint8Array(32);
+                    const view = new DataView(hashArray.buffer);
+                    view.setInt32(0, hash);
+                    for(let i=4; i<32; i++) {
+                        hashArray[i] = (hashArray[i-4] * 31 + i) & 0xFF;
+                    }
+                } else {
+                    const hashBuffer = await crypto.subtle.digest('SHA-256', input);
+                    hashArray = new Uint8Array(hashBuffer);
+                }
                 
                 const keyStream = new Uint8Array(length);
                 for (let i = 0; i < length; i++) {
