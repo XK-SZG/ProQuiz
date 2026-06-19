@@ -39,7 +39,7 @@
             `;
 
             // 卡片式列表，每行3个，高度增加
-            html += '<div class="max-h-[400px] overflow-y-auto mb-4 text-left grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 pr-1 nav-scroll">';
+            html += '<div class="max-h-[400px] overflow-y-auto mb-4 text-left grid grid-cols-2 gap-3 pr-1 nav-scroll">';
             questionSets.forEach((set, idx) => {
                 html += `
                     <label class="flex items-start gap-3 p-3 border border-slate-200 dark:border-slate-700 rounded-xl cursor-pointer hover:border-indigo-500 dark:hover:border-indigo-500 hover:bg-indigo-50/50 dark:hover:bg-indigo-900/20 transition-all group has-[:checked]:border-indigo-500 has-[:checked]:bg-indigo-50 dark:has-[:checked]:bg-indigo-900/30">
@@ -258,7 +258,14 @@
             }
             
             document.getElementById('single-q-score').innerText = `${getPoints(q.type)}分`;
-            document.getElementById('single-q-text').innerText = q.question;
+            // 支持图片显示（兼容新旧格式）
+            const questionEl = document.getElementById('single-q-text');
+            const questionText = q.question || q.question_text || '';
+            const questionImage = q.question_image || '';
+            questionEl.innerHTML = `
+                <div class="question-text">${questionText}</div>
+                ${questionImage ? `<img src="${questionImage}" class="mt-4 max-w-full rounded-lg border border-slate-200 dark:border-slate-700 shadow-sm question-img" alt="题目图片" loading="lazy" onerror="this.style.display='none'" />` : ''}
+            `;
             const optDiv = document.getElementById('single-options'); const shortDiv = document.getElementById('short-answer-area'); const memoDiv = document.getElementById('memo-area');
             const btn = document.getElementById('btn-action'); const feedDiv = document.getElementById('single-feedback');
             optDiv.innerHTML = ''; optDiv.classList.add('hidden'); shortDiv.classList.add('hidden'); memoDiv.classList.add('hidden'); feedDiv.classList.add('hidden');
@@ -266,18 +273,21 @@
             
             if (state.mode === 'memorize') { renderMemoStep(); btn.innerText = state.memoStep === 4 ? '完成本题' : '下一步'; } 
             else if (q.type === 'short') { shortDiv.classList.remove('hidden'); document.getElementById('single-short-input').value = state.answers[state.currentIdx] || ''; } 
-            else { 
-                optDiv.classList.remove('hidden'); 
-                q.options.forEach((opt, i) => { 
-                    const b = document.createElement('button'); 
+            else {
+                optDiv.classList.remove('hidden');
+                q.options.forEach((opt, i) => {
+                    const b = document.createElement('button');
                     const icon = (q.type === 'single' || q.type === 'judge') ? '<i data-lucide="circle" class="w-5 h-5 flex-shrink-0"></i>' : '<i data-lucide="square" class="w-5 h-5 flex-shrink-0"></i>';
-                    b.className = 'option-btn w-full p-4 text-left border border-slate-200 dark:border-slate-700 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-300 flex items-center gap-3 group'; 
-                    b.innerHTML = `<span class="text-slate-300 dark:text-slate-600 group-hover:text-indigo-400 transition-300">${icon}</span><span class="flex-1">${opt}</span>`; 
-                    b.onclick = () => { if(state.singleStage==='answering') selectSingleOption(i, b); }; 
-                    b.dataset.idx = i; 
-                    optDiv.appendChild(b); 
-                }); 
-                lucide.createIcons(); 
+                    b.className = 'option-btn w-full p-4 text-left border border-slate-200 dark:border-slate-700 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-300 flex items-start gap-3 group';
+                    // 兼容新旧格式
+                    const optText = typeof opt === 'string' ? opt : (opt.text || opt.option_text || '');
+                    const optImage = typeof opt === 'object' ? (opt.image || opt.option_image || '') : '';
+                    b.innerHTML = `<span class="text-slate-300 dark:text-slate-600 group-hover:text-indigo-400 transition-300">${icon}</span><div class="flex-1"><span>${optText}</span>${optImage ? `<img src="${optImage}" class="mt-2 max-w-sm rounded border border-slate-300 dark:border-slate-600 option-img" alt="选项图片" loading="lazy" onerror="this.style.display='none'" />` : ''}</div>`;
+                    b.onclick = () => { if(state.singleStage==='answering') selectSingleOption(i, b); };
+                    b.dataset.idx = i;
+                    optDiv.appendChild(b);
+                });
+                lucide.createIcons();
             }
             if (state.mode === 'speed') resetSpeedTimer(q);
             

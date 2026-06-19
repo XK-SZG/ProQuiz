@@ -456,8 +456,10 @@
             var content = '';
             var ans = state.answers[idx]; // 获取当前答案状态
 
-            // 搜索高亮处理
-            var qText = q.question;
+            // 搜索高亮处理（兼容新旧格式）
+            var questionText = q.question || q.question_text || '';
+            var questionImage = q.question_image || '';
+            var qText = questionText;
             var isMatch = _searchState && _searchState.isActive && _searchState.matches.includes(idx);
             var isCurrentMatch = isMatch && _searchState.matches[_searchState.currentIndex] === idx;
             
@@ -467,18 +469,27 @@
                     div.classList.add('ring-4', 'ring-amber-400', 'dark:ring-amber-500');
                 }
             }
+            
+            // 添加题干图片
+            var qImageHtml = questionImage ? '<img src="' + questionImage + '" class="mt-3 max-w-full rounded-lg border border-slate-200 dark:border-slate-700 shadow-sm question-img" alt="题目图片" loading="lazy" onerror="this.style.display=\'none\'" />' : '';
 
             if (q.type === 'single' || q.type === 'judge') {
                 content = '<div class="grid gap-2 mt-3">' + q.options.map(function(opt, oid) {
                     var isChecked = ans === oid ? 'checked' : '';
-                    var optText = isMatch ? highlightText(opt, _searchState.query) : opt;
-                    return '<label class="scroll-option-lbl flex items-center p-3 border border-slate-200 dark:border-slate-700 rounded-lg cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-all" data-qidx="' + idx + '" data-oid="' + oid + '"><input type="radio" name="q_' + idx + '" value="' + oid + '" class="w-5 h-5 text-indigo-600" ' + isChecked + '><span class="ml-3 text-slate-700 dark:text-slate-300">' + optText + '</span></label>';
+                    // 兼容新旧格式
+                    var rawText = typeof opt === 'string' ? opt : (opt.text || opt.option_text || '');
+                    var optImage = typeof opt === 'object' ? (opt.image || opt.option_image || '') : '';
+                    var optText = isMatch ? highlightText(rawText, _searchState.query) : rawText;
+                    return '<label class="scroll-option-lbl flex items-start p-3 border border-slate-200 dark:border-slate-700 rounded-lg cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-all" data-qidx="' + idx + '" data-oid="' + oid + '"><input type="radio" name="q_' + idx + '" value="' + oid + '" class="w-5 h-5 text-indigo-600 mt-0.5" ' + isChecked + '><div class="ml-3 text-slate-700 dark:text-slate-300"><span>' + optText + '</span>' + (optImage ? '<img src="' + optImage + '" class="mt-2 max-w-sm rounded border border-slate-300 dark:border-slate-600 option-img" alt="选项图片" loading="lazy" onerror="this.style.display=\'none\'" />' : '') + '</div></label>';
                 }).join('') + '</div>';
             } else if (q.type === 'multiple') {
                 content = '<div class="grid gap-2 mt-3">' + q.options.map(function(opt, oid) {
                     var isChecked = (Array.isArray(ans) && ans.includes(oid)) ? 'checked' : '';
-                    var optText = isMatch ? highlightText(opt, _searchState.query) : opt;
-                    return '<label class="scroll-option-lbl flex items-center p-3 border border-slate-200 dark:border-slate-700 rounded-lg cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-all" data-qidx="' + idx + '" data-oid="' + oid + '"><input type="checkbox" name="q_' + idx + '" value="' + oid + '" class="w-5 h-5 text-indigo-600" ' + isChecked + '><span class="ml-3 text-slate-700 dark:text-slate-300">' + optText + '</span></label>';
+                    // 兼容新旧格式
+                    var rawText = typeof opt === 'string' ? opt : (opt.text || opt.option_text || '');
+                    var optImage = typeof opt === 'object' ? (opt.image || opt.option_image || '') : '';
+                    var optText = isMatch ? highlightText(rawText, _searchState.query) : rawText;
+                    return '<label class="scroll-option-lbl flex items-start p-3 border border-slate-200 dark:border-slate-700 rounded-lg cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-all" data-qidx="' + idx + '" data-oid="' + oid + '"><input type="checkbox" name="q_' + idx + '" value="' + oid + '" class="w-5 h-5 text-indigo-600 mt-0.5" ' + isChecked + '><div class="ml-3 text-slate-700 dark:text-slate-300"><span>' + optText + '</span>' + (optImage ? '<img src="' + optImage + '" class="mt-2 max-w-sm rounded border border-slate-300 dark:border-slate-600 option-img" alt="选项图片" loading="lazy" onerror="this.style.display=\'none\'" />' : '') + '</div></label>';
                 }).join('') + '</div>';
             } else {
                 var textVal = ans || '';
@@ -508,7 +519,7 @@
                 div.className = div.className.replace('border-slate-200 dark:border-slate-800', extraClass);
             }
 
-            div.innerHTML = '<div class="flex justify-between mb-2"><span class="text-xs font-bold text-slate-400">#' + (idx + 1) + ' ' + q.type.toUpperCase() + '</span><span class="text-xs font-bold text-indigo-500 bg-indigo-50 dark:bg-indigo-900/30 dark:text-indigo-400 px-2 py-1 rounded">' + getPoints(q.type) + '分</span></div><h4 class="font-bold text-slate-800 dark:text-slate-100 text-lg">' + qText + '</h4>' + content + analysisHtml;
+            div.innerHTML = '<div class="flex justify-between mb-2"><span class="text-xs font-bold text-slate-400">#' + (idx + 1) + ' ' + q.type.toUpperCase() + '</span><span class="text-xs font-bold text-indigo-500 bg-indigo-50 dark:bg-indigo-900/30 dark:text-indigo-400 px-2 py-1 rounded">' + getPoints(q.type) + '分</span></div><h4 class="font-bold text-slate-800 dark:text-slate-100 text-lg">' + qText + '</h4>' + qImageHtml + content + analysisHtml;
             
             // 如果已交卷，禁用输入并标记选项颜色
             if (state.scrollSubmitted) {

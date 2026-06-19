@@ -442,3 +442,42 @@
         .dark #verify-status-header .text-slate-400 {
             color: #94a3b8 !important;
         }
+
+        /* === 题目图片样式 === */
+        .question-text {
+            line-height: 1.6;
+            margin-bottom: 0.5rem;
+        }
+
+        .question-img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        /* 选项中的图片 */
+        .option-img {
+            max-width: 24rem;
+            height: auto;
+            display: block;
+        }
+
+        /* 响应式优化 */
+        @media (max-width: 640px) {
+            .question-img,
+            .option-img {
+                max-width: 100%;
+            }
+        }
+
+        /* 图片加载优化 */
+        img[loading="lazy"] {
+            opacity: 0;
+            transition: opacity 0.3s ease-in;
+        }
+
+        img[loading="lazy"].loaded,
+        img[loading="lazy"]:not([src=""]) {
+            opacity: 1;
+        }
