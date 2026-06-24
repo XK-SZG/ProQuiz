@@ -10,6 +10,8 @@
             {"action":"show","type":"range","val1":"155","val2":"158"}
         ];
 
+        // 以下配置保留用于UI显示和数据兼容
+        // 但相关的编码解码功能已禁用
         var MSSP_MODE_INDEX = {
             'sequential-2way': 1,
             'sequential-1way': 2,
@@ -36,8 +38,8 @@
             desktopBaseWidth: 10 // 桌面端基础宽度
         };
 
-        // 口令配置已移至 js/secret.js (Git 忽略文件)
-        // 若未配置，则默认使用空字符串
+        // 口令配置保留但不再使用（功能已禁用）
+        // 已移至 js/secret.js (Git 忽略文件)
         if (typeof MSSP_INTERNAL_SECRET === 'undefined') {
-            var MSSP_INTERNAL_SECRET = ``;
+            var MSSP_INTERNAL_SECRET = ``; // 已禁用
         }

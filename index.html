@@ -25,7 +25,8 @@
     <script src="dynamic_background/theme_cosmic.js"></script>
 
     <!-- 其他库 -->
-    <script src="lib/qrcode.min.js"></script>
+    <!-- 二维码库已移除，等待重构 -->
+    <!-- <script src="lib/qrcode.min.js"></script> -->
 
     <!-- 配置 Tailwind 暗黑模式 -->
     <script>
@@ -317,14 +318,12 @@
                 </div>
                 <!-- 动态生成的成绩单卡片 -->
                 <div id="mssp-report-card" class="relative max-w-[350px] mx-auto bg-white p-3 rounded-2xl shadow-xl overflow-hidden border border-slate-200">
-                <!-- 安全画布：置于底层，增加不透明度 -->
-                <canvas id="security-canvas" class="absolute inset-0 w-full h-full"></canvas>
                 
                 <!-- 内容层 -->
                 <div class="relative z-10">
                     <div class="flex justify-between items-start mb-4 opacity-40">
                         <div class="text-left">
-                            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest mb-1 ">Student Report</p>
+                            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest mb-1">Student Report</p>
                             <h3 id="report-name" class="text-lg font-bold text-slate-800 leading-tight">---</h3>
                             <p class="text-[10px] text-slate-500 font-bold mt-1">练习方式：<span id="report-mode" class="text-indigo-600">---</span></p>
                             <p id="report-time" class="text-[18px] font-mono text-slate-500 mt-1">2026-01-11 14:00:00</p>
@@ -335,14 +334,17 @@
                         </div>
                     </div>
                     
-                    <!-- 二维码容器：略微缩小以适应紧凑布局 -->
-                    <div id="qrcode-container" class="bg-white p-1.5 rounded-lg shadow-inner mx-auto w-56 h-56 flex items-center justify-center border border-slate-100">
-                        <!-- 二维码 -->
+                    <!-- 二维码容器：显示占位信息 -->
+                    <div id="qrcode-container" class="bg-slate-50 p-8 rounded-lg mx-auto w-56 h-56 flex items-center justify-center border border-slate-100">
+                        <div class="text-center text-slate-400">
+                            <i data-lucide="qr-code" class="w-12 h-12 mx-auto mb-2 opacity-30"></i>
+                            <p class="text-xs">成绩单功能<br>正在重构中</p>
+                        </div>
                     </div>
                     
                     <p class="mt-2 text-[9px] text-center text-slate-400 leading-tight">
-                        此成绩单由 MSSP 协议加密。篡改文字会导致指纹校验失效。<br>
-                        Verification ID: <span id="report-fingerprint" class="font-mono">---</span>
+                        此功能正在重构，暂时不可用。<br>
+                        <span id="report-fingerprint" class="font-mono">---</span>
                     </p>
                 </div>
             </div>
@@ -350,6 +352,14 @@
 
             <!-- VERIFY RESULT VIEW -->
             <section id="view-verify-result" class="view-section hidden h-[calc(100vh-64px)] flex flex-col">
+                <!-- 禁用提示横幅 -->
+                <div class="shrink-0 bg-amber-50 dark:bg-amber-900/20 border-b border-amber-200 dark:border-amber-800 p-3 text-center">
+                    <div class="flex items-center justify-center gap-2 text-amber-800 dark:text-amber-300 text-sm">
+                        <i data-lucide="construction" class="w-4 h-4"></i>
+                        <span>二维码验证功能正在重构中，暂时不可用</span>
+                    </div>
+                </div>
+                
                 <div class="shrink-0 px-4 py-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800" id="verify-topbar-wrapper">
                     <div id="verify-status-header" class="flex items-center justify-between flex-wrap gap-2 transition-colors duration-300">
                         <div class="flex items-center gap-3">
@@ -557,17 +567,18 @@
                     </div>
                 </div>
 
-                <!-- 成绩单安全设置模块 -->
-                <div class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4 mb-6">
+                <!-- 成绩单安全设置模块（已禁用） -->
+                <div class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4 mb-6 opacity-50 pointer-events-none">
                     <h3 class="font-bold mb-2 flex items-center gap-2">
-                        <i data-lucide="shield-check" class="w-4 h-4 text-indigo-600"></i> 
+                        <i data-lucide="shield-check" class="w-4 h-4 text-indigo-600"></i>
                         成绩单安全设置
+                        <span class="text-xs font-normal text-amber-600 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/30 px-2 py-0.5 rounded">功能重构中</span>
                     </h3>
                     <div>
                         <label class="block text-sm font-medium text-slate-600 dark:text-slate-400 mb-1">教师核验口令 (MSSP 协议密钥)</label>
                         <div class="relative">
-                            <input type="password" id="cfg-verify-pwd" onchange="autoSaveSettings()" class="w-full p-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg dark:text-white focus:ring-2 focus:ring-indigo-500 outline-none transition-all" placeholder="设置用于加解密成绩单的口令">
-                            <p class="text-[10px] text-slate-400 mt-1">注：学生生成成绩单与教师扫码验证时，两台设备的此口令必须一致才能解密成功。</p>
+                            <input type="password" id="cfg-verify-pwd" disabled class="w-full p-2 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg dark:text-white cursor-not-allowed" placeholder="功能暂不可用">
+                            <p class="text-[10px] text-slate-400 mt-1">注：此功能正在重构，暂时不可用。</p>
                         </div>
                     </div>
                 </div>
