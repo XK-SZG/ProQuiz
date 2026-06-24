@@ -1,16 +1,110 @@
 var MSSPEncoder = {
             encodeOption(ans) {
                 if (ans === undefined || ans === null || ans === '') return 7;
-                if (typeof ans === 'number') return ans & 0x7; 
+                if (typeof ans === 'number') return ans & 0x7;
                 if (Array.isArray(ans)) return ans.length > 0 ? (ans[0] & 0x7) : 7;
                 if (typeof ans === 'string') return 7; // 简答题统一为 7
                 return 7;
             },
             
+            /**
+             * Phase 2: 霍夫曼编码选项
+             * @param {number} optCode - 选项代码 (0-7)
+             * @param {MSSPBitBuffer} bitBuffer - 位缓冲区
+             */
+            encodeOptionHuffman(optCode, bitBuffer) {
+                const entry = MSSP_HUFFMAN_TABLE.encode[optCode];
+                if (!entry) {
+                    // 降级：未知选项使用固定3位
+                    bitBuffer.write(optCode, 3);
+                    return 3;
+                }
+                bitBuffer.write(entry.code, entry.bits);
+                return entry.bits;
+            },
+            
+            /**
+             * Phase 1: 题集预设模板编码
+             * 检查是否匹配预设模板，匹配则用4位编码，否则用原方式
+             */
+            encodeSelectedSets(sets) {
+                const sortedSets = [...sets].sort((a, b) => a - b);
+                
+                // 检查是否匹配预设模板
+                for (let i = 0; i < MSSP_PRESET_SETS.length; i++) {
+                    const preset = MSSP_PRESET_SETS[i];
+                    if (sortedSets.length === preset.length &&
+                        sortedSets.every((val, idx) => val === preset[idx])) {
+                        console.log(`[V3压缩] 题集匹配预设#${i}，节省 ${sets.length * 6 - 4} bits`);
+                        return { usePreset: true, presetId: i, bits: 4 };
+                    }
+                }
+                
+                // 不匹配预设，使用原格式
+                console.log(`[V3压缩] 题集不匹配预设，使用完整编码`);
+                return { usePreset: false, sets: sortedSets, bits: 5 + sortedSets.length * 6 };
+            },
+            
+            /**
+             * Phase 1: 错题ID差分编码
+             * 按ID排序后存储差值，而非绝对值
+             */
+            encodeMistakesDelta(sessionMistakes, answers) {
+                if (sessionMistakes.length === 0) return { data: [], bits: 0 };
+                
+                // 按ID排序并去重（防止delta=0）
+                const sorted = [...sessionMistakes]
+                    .sort((a, b) => a.id - b.id)
+                    .filter((m, idx, arr) => idx === 0 || m.id !== arr[idx - 1].id); // 去重
+                
+                if (sorted.length < sessionMistakes.length) {
+                    console.warn(`⚠️ 发现${sessionMistakes.length - sorted.length}个重复题目ID，已去重`);
+                }
+                
+                const encoded = [];
+                let prevId = 0;
+                let totalBits = 0;
+                
+                sorted.forEach(m => {
+                    const delta = m.id - prevId;
+                    const userAns = answers[m.sessionIdx];
+                    const optCode = this.encodeOption(userAns);
+                    
+                    // 调试日志：记录编码过程
+                    if (sorted.length < 10) {
+                        console.log(`[编码] 题目ID:${m.id}, sessionIdx:${m.sessionIdx}, 用户答案:`, userAns, `→ optCode:${optCode}`);
+                    }
+                    
+                    // 可变长度编码差值
+                    let deltaBits;
+                    if (delta <= 15) {
+                        // 0 + 4位delta: 小间隔(常见于顺序做题)
+                        deltaBits = 5;
+                        encoded.push({ flag: 0, deltaType: 0, delta, optCode, bits: deltaBits });
+                    } else if (delta <= 127) {
+                        // 10 + 7位delta: 中间隔
+                        deltaBits = 9;
+                        encoded.push({ flag: 1, deltaType: 0, delta, optCode, bits: deltaBits });
+                    } else {
+                        // 11 + 10位delta: 大间隔
+                        deltaBits = 12;
+                        encoded.push({ flag: 1, deltaType: 1, delta, optCode, bits: deltaBits });
+                    }
+                    
+                    totalBits += deltaBits + 3; // delta + optCode(3bits)
+                    prevId = m.id;
+                });
+                
+                const savedBits = sessionMistakes.length * 13 - totalBits;
+                console.log(`[V3压缩] 错题差分编码：${sessionMistakes.length}题，节省 ${savedBits} bits (${(savedBits/sessionMistakes.length/13*100).toFixed(1)}%)`);
+                
+                return { data: encoded, bits: totalBits };
+            },
+            
             async pack(data, teacherPassword) {
-                console.group("--- MSSP 打包调试 ---");
+                console.group("--- MSSP V3 打包调试 ---");
                 const { name, score, duration, startTime, answers, mistakes, mode, selectedSets, questionIds } = data;
-                const modeIdx = MSSP_MODE_INDEX[mode] || 0; // 获取索引
+                const modeIdx = MSSP_MODE_INDEX[mode] || 0;
                 const nonce = Math.floor(Math.random() * 0xFFFF);
                 const nonceHex = nonce.toString(16).padStart(4, '0');
 
@@ -19,7 +113,7 @@ var MSSPEncoder = {
 
                 const payloadBit = new MSSPBitBuffer();
                 payloadBit.write(timestamp & 0xFFFFF, 20);
-                payloadBit.write(Math.min(data.duration, 8191), 13); // 最大 8191 秒
+                payloadBit.write(Math.min(data.duration, 8191), 13);
                 payloadBit.write(Math.min(score, 127), 7);
                 payloadBit.write(modeIdx & 0xF, 4);
                 payloadBit.write(fullHash >>> 0, 32);
@@ -28,44 +122,95 @@ var MSSPEncoder = {
                 payloadBit.write(nameBytes.length, 4);
                 nameBytes.forEach(b => payloadBit.write(b, 8));
 
-                // 写入选择的题集信息
+                // Phase 1优化：题集预设模板编码
                 const sets = selectedSets || [];
-                payloadBit.write(Math.min(sets.length, 31), 5); // 最多记录 31 个题集
-                sets.slice(0, 31).forEach(idx => {
-                    payloadBit.write(idx & 0x3F, 6); // 假设题集索引不超过 63
-                });
+                const setsEncoding = this.encodeSelectedSets(sets);
+                if (setsEncoding.usePreset) {
+                    payloadBit.write(1, 1); // 标志：使用预设
+                    payloadBit.write(setsEncoding.presetId, 3); // 预设ID (0-7)
+                } else {
+                    payloadBit.write(0, 1); // 标志：不使用预设
+                    payloadBit.write(Math.min(setsEncoding.sets.length, 31), 5);
+                    setsEncoding.sets.slice(0, 31).forEach(idx => {
+                        payloadBit.write(idx & 0x3F, 6);
+                    });
+                }
 
-                // 仅过滤出属于当前 session 的错题进行打包
+                // Phase 1优化：错题差分编码
                 const sessionMistakes = mistakes.filter(m => m.sessionIdx !== undefined);
                 const errorCount = Math.min(sessionMistakes.length, 1300);
                 payloadBit.write(errorCount, 11);
                 
+                if (sessionMistakes.length > 1300) {
+                    console.warn(`⚠️ 错题数量超限！实际${sessionMistakes.length}题，仅记录前${errorCount}题`);
+                    console.warn(`超出的${sessionMistakes.length - 1300}题将在验证时显示为"未记录"`);
+                }
                 console.log(`准备打包错题数量: ${errorCount}`);
 
-                sessionMistakes.slice(0, errorCount).forEach((m, i) => {
-                    const userAns = answers[m.sessionIdx];
-                    const optCode = this.encodeOption(userAns);
-                    console.log(`错题[${i}] ID:${m.id} | SessionIdx:${m.sessionIdx} | 原始值:${JSON.stringify(userAns)} | 编码Code:${optCode}`);
+                if (errorCount > 0) {
+                    const mistakesEncoding = this.encodeMistakesDelta(
+                        sessionMistakes.slice(0, errorCount),
+                        answers
+                    );
                     
-                    payloadBit.write(m.id & 0x3FF, 10);
-                    payloadBit.write(optCode, 3);
-                });
+                    let totalOptBits = 0;
+                    mistakesEncoding.data.forEach((item, i) => {
+                        // 差分编码ID
+                        if (item.flag === 0) {
+                            payloadBit.write(0, 1);
+                            payloadBit.write(item.delta, 4);
+                        } else if (item.deltaType === 0) {
+                            payloadBit.write(1, 1);
+                            payloadBit.write(0, 1);
+                            payloadBit.write(item.delta, 7);
+                        } else {
+                            payloadBit.write(1, 1);
+                            payloadBit.write(1, 1);
+                            payloadBit.write(item.delta, 10);
+                        }
+                        
+                        // 暂时回退到固定3位编码，确保编解码一致性
+                        payloadBit.write(item.optCode, 3);
+                        
+                        if (i < 5) {
+                            console.log(`错题[${i}] Delta:${item.delta} Opt:${item.optCode}`);
+                        }
+                    });
+                }
 
-                // V2: 写入实际参与答题的正确题目 ID 列表 (仅在随机抽选模式下，错题 ID 已在上方写入)
+                // V3: 正确题目ID列表（抽选模式）- 同样使用差分编码
                 const isDrawMode = mode === 'random-2way-draw' || mode === 'random-1way-draw';
                 let qIdCount = 0;
                 if (isDrawMode) {
                     const mistakeIds = new Set(sessionMistakes.map(m => m.id));
-                    const correctIds = (questionIds || []).filter(id => !mistakeIds.has(id));
+                    const correctIds = (questionIds || []).filter(id => !mistakeIds.has(id)).sort((a, b) => a - b);
                     qIdCount = Math.min(correctIds.length, 2000);
-                    payloadBit.write(qIdCount, 11); // 最多 2047 题
-                    correctIds.slice(0, qIdCount).forEach(id => {
-                        payloadBit.write(id & 0x3FF, 10);
-                    });
+                    payloadBit.write(qIdCount, 11);
+                    
+                    if (qIdCount > 0) {
+                        let prevId = 0;
+                        correctIds.slice(0, qIdCount).forEach(id => {
+                            const delta = id - prevId;
+                            // 使用与错题相同的差分编码
+                            if (delta <= 15) {
+                                payloadBit.write(0, 1);
+                                payloadBit.write(delta, 4);
+                            } else if (delta <= 127) {
+                                payloadBit.write(1, 1);
+                                payloadBit.write(0, 1);
+                                payloadBit.write(delta, 7);
+                            } else {
+                                payloadBit.write(1, 1);
+                                payloadBit.write(1, 1);
+                                payloadBit.write(delta, 10);
+                            }
+                            prevId = id;
+                        });
+                        console.log(`[V3压缩] 正确题ID差分编码：${qIdCount}题`);
+                    }
                 } else {
-                    payloadBit.write(0, 11); // 非抽选模式，写入 0 表示没有携带题目 ID 列表
+                    payloadBit.write(0, 11);
                 }
-                console.log(`打包正确题目 ID 数量: ${qIdCount}`);
 
                 const payloadBytes = payloadBit.finish();
                 let checksum = 0;
@@ -79,18 +224,86 @@ var MSSPEncoder = {
                 encryptedPayload.forEach(b => finalBit.write(b, 8));
                 finalBit.write(checksum, 8);
 
+                const finalBytes = finalBit.finish();
+                console.log(`[V3压缩] 最终数据: ${finalBytes.length} bytes (${finalBytes.length * 8} bits)`);
                 console.groupEnd();
-                return MSSPCodec.encode(finalBit.finish());
+                return MSSPCodec.encode(finalBytes);
             }
         };
 
         var MSSPDecoder = {
+            /**
+             * Phase 2: 霍夫曼解码选项
+             * @param {MSSPBitBuffer} pBit - 位缓冲区
+             * @returns {number} 解码后的选项代码 (0-7)
+             */
+            decodeOptionHuffman(pBit) {
+                let bitString = '';
+                // 最多读取4位（最长编码）
+                for (let i = 0; i < 4; i++) {
+                    const bit = pBit.read(1);
+                    if (bit === null || bit === undefined) {
+                        console.error('[霍夫曼解码] 读取位失败，已读取:', bitString);
+                        return 7; // 数据不足，返回空
+                    }
+                    bitString += bit.toString();
+                    
+                    // 检查是否匹配解码表
+                    if (MSSP_HUFFMAN_TABLE.decode[bitString] !== undefined) {
+                        return MSSP_HUFFMAN_TABLE.decode[bitString];
+                    }
+                }
+                
+                // 降级：如果无法解码，返回7（空）
+                console.warn('[霍夫曼解码] 无法解码:', bitString);
+                return 7;
+            },
+            
+            /**
+             * Phase 1: 差分解码辅助函数
+             */
+            decodeDeltaSequence(pBit, count) {
+                const ids = [];
+                let prevId = 0;
+                
+                for (let i = 0; i < count; i++) {
+                    const flag = pBit.read(1);
+                    let delta;
+                    
+                    if (flag === 0) {
+                        // 小间隔: 4位
+                        delta = pBit.read(4);
+                    } else {
+                        const deltaType = pBit.read(1);
+                        if (deltaType === 0) {
+                            // 中间隔: 7位
+                            delta = pBit.read(7);
+                        } else {
+                            // 大间隔: 10位
+                            delta = pBit.read(10);
+                        }
+                    }
+                    
+                    prevId += delta;
+                    ids.push(prevId);
+                    
+                    // 调试日志
+                    if (i < 5 || delta === 0) {
+                        console.log(`[解码] 索引${i}: flag=${flag}, delta=${delta}, 累积ID=${prevId}`);
+                    }
+                }
+                
+                return ids;
+            },
+            
             async unpack(code, teacherPassword, currentAnswers) {
                 console.group("--- MSSP 解码流程 ---");
                 try {
                     const rawBytes = MSSPCodec.decode(code);
                     const bit = MSSPBitBuffer.fromUint8Array(rawBytes);
                     const version = bit.read(8);
+                    console.log(`[Unpack] 检测到版本: V${version}`);
+                    
                     const nonce = bit.read(16);
                     const nonceHex = nonce.toString(16).padStart(4, '0');
 
@@ -111,7 +324,7 @@ var MSSPEncoder = {
                     const pBit = MSSPBitBuffer.fromUint8Array(decryptedPayload);
                     const result = {
                         timestamp: pBit.read(20),
-                        duration: pBit.read(13), 
+                        duration: pBit.read(13),
                         score: pBit.read(7),
                         modeIdx: pBit.read(4),
                         storedFullHash: pBit.read(32) >>> 0
@@ -123,40 +336,78 @@ var MSSPEncoder = {
                     for(let i=0; i<nameLen; i++) nBytes[i] = pBit.read(8);
                     result.name = new TextDecoder().decode(nBytes);
 
-                    // 读取题集信息
-                    const setsCount = pBit.read(5);
-                    result.selectedSets = [];
-                    for (let i = 0; i < setsCount; i++) {
-                        result.selectedSets.push(pBit.read(6));
+                    // V3: 读取题集信息（支持预设模板）
+                    if (version >= 3) {
+                        const usePreset = pBit.read(1);
+                        if (usePreset === 1) {
+                            const presetId = pBit.read(3);
+                            result.selectedSets = [...MSSP_PRESET_SETS[presetId]];
+                            console.log(`[V3解码] 题集使用预设#${presetId}: ${result.selectedSets}`);
+                        } else {
+                            const setsCount = pBit.read(5);
+                            result.selectedSets = [];
+                            for (let i = 0; i < setsCount; i++) {
+                                result.selectedSets.push(pBit.read(6));
+                            }
+                        }
+                    } else {
+                        // V2及更早：原格式
+                        const setsCount = pBit.read(5);
+                        result.selectedSets = [];
+                        for (let i = 0; i < setsCount; i++) {
+                            result.selectedSets.push(pBit.read(6));
+                        }
                     }
 
-                    // --- 关键：读取错题 ---
+                    // V3: 读取错题（支持差分编码）
                     const errorCount = pBit.read(11);
                     console.log(`[Unpack] 读取到错题总数: ${errorCount}`);
                     result.errors = [];
-                    for (let i = 0; i < errorCount; i++) {
-                        const id = pBit.read(10);
-                        const optCode = pBit.read(3);
-                        result.errors.push({ id, optCode });
+                    
+                    if (version >= 3 && errorCount > 0) {
+                        // V3: 差分编码ID + 固定3位选项
+                        const errorIds = this.decodeDeltaSequence(pBit, errorCount);
+                        for (let i = 0; i < errorCount; i++) {
+                            // 使用固定3位解码选项
+                            const optCode = pBit.read(3);
+                            result.errors.push({ id: errorIds[i], optCode });
+                        }
+                        console.log(`[V3解码] 错题差分解码完成，前3题ID: ${errorIds.slice(0, 3)}`);
+                    } else {
+                        // V2及更早：绝对值编码
+                        for (let i = 0; i < errorCount; i++) {
+                            const id = pBit.read(10);
+                            const optCode = pBit.read(3);
+                            result.errors.push({ id, optCode });
+                        }
                     }
 
-                    // V2: 读取实际参与答题的正确题目 ID 列表
+                    // V2+: 读取正确题目 ID 列表
                     result.questionIds = [];
                     if (version >= 2) {
                         try {
                             const qIdCount = pBit.read(11);
-                            for (let i = 0; i < qIdCount; i++) {
-                                result.questionIds.push(pBit.read(10));
+                            
+                            if (version >= 3 && qIdCount > 0) {
+                                // V3: 差分编码
+                                result.questionIds = this.decodeDeltaSequence(pBit, qIdCount);
+                                console.log(`[V3解码] 正确题差分解码: ${qIdCount}题`);
+                            } else {
+                                // V2: 绝对值编码
+                                for (let i = 0; i < qIdCount; i++) {
+                                    result.questionIds.push(pBit.read(10));
+                                }
                             }
+                            
                             // 加上错题的 ID，还原出完整的答题题目 ID 列表
-                            if (qIdCount > 0 || result.modeIdx === 8 || result.modeIdx === 9) { // 8: random-2way-draw, 9: random-1way-draw
+                            if (qIdCount > 0 || result.modeIdx === 8 || result.modeIdx === 9) {
                                 result.errors.forEach(err => {
                                     result.questionIds.push(err.id);
                                 });
                             }
-                            console.log(`[Unpack] 读取到正确题目 ID 数量: ${qIdCount}, 总题目数量: ${result.questionIds.length}`);
+                            console.log(`[Unpack] 正确题: ${qIdCount}, 总题目: ${result.questionIds.length}`);
                         } catch(e2) {
-                            console.warn("读取题目 ID 列表时出错（可能是 V1 数据）:", e2);
+                            console.warn("读取题目 ID 列表时出错:", e2);
                         }
                     }
 
@@ -319,7 +570,14 @@ var MSSPEncoder = {
                 iconDiv.innerHTML = '<i data-lucide="shield-check" class="w-10 h-10"></i>';
                 title.innerText = isRemote ? "认证有效 (远程)" : "官方认证有效";
                 msg.innerText = "数据解密成功，成绩记录完整。";
-                tamperWarn.classList.add('hidden');
+                
+                // 检查是否达到1300题容量限制
+                if (result.data.errors && result.data.errors.length >= 1300) {
+                    tamperWarn.classList.remove('hidden');
+                    tamperWarn.innerHTML = `<i data-lucide="alert-triangle" class="w-4 h-4 shrink-0 mt-0.5"></i> <span><b>容量警告：</b>错题数量达到上限（1300题），超出部分未被记录。未在错题表中的题目可能实际答错但因容量限制未记录。</span>`;
+                } else {
+                    tamperWarn.classList.add('hidden');
+                }
             }
 
             // 填充详细字段
@@ -611,7 +869,9 @@ var MSSPEncoder = {
                 if (isCorrectAnswer && item.isCorrect) marks += ' <span class="text-[10px] font-bold text-emerald-600 ml-1">← 正确答案</span>';
                 if (isCorrectAnswer && !isUserAnswer && !item.isCorrect) marks += ' <span class="text-[10px] font-bold text-emerald-600 ml-1">← 正确答案</span>';
 
-                questionHtml += '<div class="' + optClass + '"><span class="font-bold mr-2">' + optLetter + '.</span>' + escapeVerifyHtml(optText) + marks + '</div>';
+                // 修复：确保 optText 是字符串
+                var optTextStr = (typeof optText === 'string') ? optText : (optText && optText.text) || String(optText);
+                questionHtml += '<div class="' + optClass + '"><span class="font-bold mr-2">' + optLetter + '.</span>' + escapeVerifyHtml(optTextStr) + marks + '</div>';
             });
             questionHtml += '</div>';
         } else if (q.type === 'short') {
@@ -704,10 +964,28 @@ var MSSPEncoder = {
         }
 
         qp.forEach(function(q) {
+            var userOptCode = errorMap[q.id];
+            
+            // 关键逻辑说明：
+            // MSSP 协议设计：只记录错题（包括未答题），不记录正确答案
+            // - 在错题表中 → 答错或未答（optCode可能是0-6表示答案，7表示未答）
+            // - 不在错题表中 → 答对了
+            //
+            // 因此判断逻辑：
+            // 1. userOptCode === undefined → 答对了（不在错题表）
+            // 2. userOptCode === 7 → 未答题（在错题表，但optCode为7）
+            // 3. userOptCode !== undefined && userOptCode !== 7 → 答错了（在错题表，有具体答案）
+            
+            var inErrorMap = (userOptCode !== undefined);
+            var isUnanswered = (userOptCode === 7);
+            var isCorrect = !inErrorMap; // 只有不在错题表才是答对
+            
             allResults.push({
                 qData: q,
-                isCorrect: (errorMap[q.id] === undefined),
-                userOptCode: errorMap[q.id]
+                isCorrect: isCorrect,
+                userOptCode: userOptCode,
+                isUnanswered: isUnanswered,
+                maybeIncomplete: !inErrorMap && (errors.length >= 1300) // 警告：可能因容量限制未记录
             });
         });
         var total = allResults.length;

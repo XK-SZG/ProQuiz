@@ -54,19 +54,166 @@ var BaseTheme = class {
                 }, 500);
             }
             
-            // 4. 检查外部数据
-            if (typeof questionSets === 'undefined') {
-                showAlert('未检测到题目数据！请确保 questions.js 文件存在并正确引入。', '严重错误');
-            } else {
+            // 4. 加载题目数据 (支持带缓存的动态加载)
+            loadQuestionsData().then(() => {
                 // 构建全局 questionPool 以兼容旧代码
                 window.questionPool = [];
-                questionSets.forEach(set => {
-                    window.questionPool = window.questionPool.concat(set.items);
-                });
+                if (typeof questionSets !== 'undefined') {
+                    questionSets.forEach(set => {
+                        window.questionPool = window.questionPool.concat(set.items);
+                    });
+                }
                 updateDashboard();
                 loadSettingsToUI();
-            }
+            });
         };
+
+        // --- 动态加载题库并带重试和缓存 ---
+        async function loadQuestionsData() {
+            // 如果已经被直接引入加载了（例如直接打开本地文件），则跳过
+            if (typeof questionSets !== 'undefined') {
+                return;
+            }
+
+            const FILE_URL = 'questions.js';
+
+            // 【降级兼容】如果是在本地双击 HTML (file:// 协议) 打开，由于浏览器严格的安全策略限制，
+            // fetch() 无法直接读取本地文件。同时本地读取速度极快，不需要进度条，直接退回到原生 <script> 加载。
+            if (window.location.protocol === 'file:') {
+                return new Promise((resolve, reject) => {
+                    const script = document.createElement('script');
+                    script.src = FILE_URL;
+                    script.onload = () => resolve();
+                    script.onerror = () => {
+                        showAlert('本地加载 questions.js 失败！请检查文件是否放在同一目录下。', '严重错误');
+                        reject(new Error('Failed to load questions.js locally'));
+                    };
+                    document.head.appendChild(script);
+                });
+            }
+
+            const CACHE_NAME = 'proquiz-questions-cache-v1';
+
+            try {
+                // 1. 尝试从缓存中读取
+                if ('caches' in window) {
+                    const cache = await caches.open(CACHE_NAME);
+                    const cachedResponse = await cache.match(FILE_URL);
+                    if (cachedResponse) {
+                        console.log('从本地缓存加载 questions.js');
+                        const scriptContent = await cachedResponse.text();
+                        executeScriptContent(scriptContent);
+                        return;
+                    }
+                }
+            } catch (e) {
+                console.warn('缓存读取失败，将尝试网络加载', e);
+            }
+
+            // 2. 显示加载提示进度条
+            const progressModal = document.createElement('div');
+            progressModal.innerHTML = `
+                <div id="loading-overlay" class="fixed inset-0 z-[200] bg-slate-900/90 flex flex-col items-center justify-center p-4">
+                    <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-2xl max-w-sm w-full text-center">
+                        <i data-lucide="cloud-download" class="w-10 h-10 text-indigo-500 mx-auto mb-4 animate-bounce"></i>
+                        <h3 class="text-lg font-bold text-slate-800 dark:text-slate-100 mb-2">正在下载题库数据...</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4" id="loading-msg">文件较大，请耐心等待 (0%)</p>
+                        <div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2 mb-2 overflow-hidden">
+                            <div id="loading-bar" class="bg-indigo-600 h-2 rounded-full transition-all duration-300" style="width: 0%"></div>
+                        </div>
+                        <p class="text-xs text-rose-500 hidden" id="loading-retry-msg"></p>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(progressModal);
+            lucide.createIcons();
+
+            // 3. 网络请求及重试逻辑
+            let retries = 3;
+            let success = false;
+            
+            while (retries > 0 && !success) {
+                try {
+                    const response = await fetch(FILE_URL);
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+
+                    // 流式读取以显示进度
+                    const reader = response.body.getReader();
+                    const contentLength = +response.headers.get('Content-Length');
+                    let receivedLength = 0;
+                    let chunks = [];
+
+                    while(true) {
+                        const {done, value} = await reader.read();
+                        if (done) break;
+                        chunks.push(value);
+                        receivedLength += value.length;
+                        
+                        if (contentLength) {
+                            const percent = Math.round((receivedLength / contentLength) * 100);
+                            document.getElementById('loading-bar').style.width = percent + '%';
+                            document.getElementById('loading-msg').innerText = `已下载 ${percent}%`;
+                        } else {
+                            document.getElementById('loading-msg').innerText = `正在下载... (${Math.round(receivedLength/1024)} KB)`;
+                        }
+                    }
+
+                    // 合并 chunks
+                    let chunksAll = new Uint8Array(receivedLength);
+                    let position = 0;
+                    for(let chunk of chunks) {
+                        chunksAll.set(chunk, position);
+                        position += chunk.length;
+                    }
+                    const scriptContent = new TextDecoder("utf-8").decode(chunksAll);
+                    
+                    // 放入缓存
+                    if ('caches' in window) {
+                        const cache = await caches.open(CACHE_NAME);
+                        const resToCache = new Response(scriptContent, {
+                            headers: { 'Content-Type': 'application/javascript' }
+                        });
+                        await cache.put(FILE_URL, resToCache);
+                    }
+
+                    // 执行脚本
+                    executeScriptContent(scriptContent);
+                    success = true;
+
+                } catch (e) {
+                    retries--;
+                    console.error(`下载失败，剩余重试次数: ${retries}`, e);
+                    if (retries > 0) {
+                        document.getElementById('loading-retry-msg').innerText = `网络异常，正在进行第 ${4-retries} 次重试...`;
+                        document.getElementById('loading-retry-msg').classList.remove('hidden');
+                        await new Promise(r => setTimeout(r, 2000)); // 等待 2 秒后重试
+                    } else {
+                        showAlert('题库下载失败！\n请检查网络连接后刷新页面重试。', '严重错误');
+                        document.getElementById('loading-overlay').innerHTML = `
+                            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-2xl text-center">
+                                <i data-lucide="wifi-off" class="w-10 h-10 text-rose-500 mx-auto mb-4"></i>
+                                <h3 class="text-lg font-bold text-rose-600 mb-2">加载失败</h3>
+                                <p class="text-sm text-slate-500 mb-4">网络不佳或文件不存在，请检查后刷新。</p>
+                                <button onclick="location.reload()" class="px-6 py-2 bg-indigo-600 text-white rounded-lg">刷新重试</button>
+                            </div>
+                        `;
+                        lucide.createIcons();
+                        throw e; // 阻止后续执行
+                    }
+                }
+            }
+            
+            // 4. 清理 UI
+            if (success && progressModal.parentNode) {
+                progressModal.parentNode.removeChild(progressModal);
+            }
+        }
+
+        function executeScriptContent(content) {
+            const script = document.createElement('script');
+            script.textContent = content;
+            document.head.appendChild(script);
+        }
 
         function initUserName() {
             const name = localStorage.getItem('user_name');
