@@ -323,8 +323,17 @@
                     var idx = parseInt(target.dataset.idx);
                     if (!isNaN(idx)) {
                         var newHeight = entry.borderBoxSize ? entry.borderBoxSize[0].blockSize : entry.contentRect.height;
-                        // 加上 margin/gap 的预估值 (这里假设卡片间距为 24px, 即 space-y-6)
-                        newHeight += 24; 
+                        
+                        // 获取真实的 margin
+                        var computedStyle = window.getComputedStyle(target);
+                        var marginTop = parseFloat(computedStyle.marginTop) || 0;
+                        var marginBottom = parseFloat(computedStyle.marginBottom) || 0;
+                        newHeight += marginTop + marginBottom;
+                        
+                        // 加上 gap 的预估值 (假设使用 flex/grid 的 gap，或者外层有 space-y-6 = 24px)
+                        // 通常卡片是按绝对定位放置的，所以没有真实的 DOM flow gap，这里保留 24 像素的间距
+                        newHeight += 24;
+                        
                         if (Math.abs(_vList.itemHeights[idx] - newHeight) > 2) {
                             _vList.itemHeights[idx] = newHeight;
                             changed = true;

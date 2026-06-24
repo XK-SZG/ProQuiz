@@ -39,7 +39,7 @@
             `;
 
             // 卡片式列表，每行3个，高度增加
-            html += '<div class="max-h-[400px] overflow-y-auto mb-4 text-left grid grid-cols-2 gap-3 pr-1 nav-scroll">';
+            html += '<div class="max-h-[400px] overflow-y-auto mb-4 text-left grid grid-cols-1 sm:grid-cols-2 gap-3 pr-1 nav-scroll">';
             questionSets.forEach((set, idx) => {
                 html += `
                     <label class="flex items-start gap-3 p-3 border border-slate-200 dark:border-slate-700 rounded-xl cursor-pointer hover:border-indigo-500 dark:hover:border-indigo-500 hover:bg-indigo-50/50 dark:hover:bg-indigo-900/20 transition-all group has-[:checked]:border-indigo-500 has-[:checked]:bg-indigo-50 dark:has-[:checked]:bg-indigo-900/30">
@@ -356,11 +356,13 @@
             feedDiv.classList.remove('hidden');
 
             const contentDiv = document.getElementById('single-feedback-content');
-            if (q.type !== 'short') { 
-                const isCorrect = checkCorrect(q, userAns); 
-                if (!isCorrect) state.mistakesSession.push(q); 
-                contentDiv.innerHTML = `<span class="font-bold">解析:</span> ${q.analysis}<br><span class="font-bold mt-2 block">正确答案: ${formatAnswer(q)}</span>`; 
-                document.querySelectorAll('.option-btn').forEach(b => { 
+            if (q.type !== 'short') {
+                const isCorrect = checkCorrect(q, userAns);
+                // 只记录做错的题目，如果是用户没做（为空），不记录进错题本
+                const hasAnswered = (userAns !== undefined && userAns !== null && userAns !== '' && (!Array.isArray(userAns) || userAns.length > 0));
+                if (!isCorrect && hasAnswered) state.mistakesSession.push(q);
+                contentDiv.innerHTML = `<span class="font-bold">解析:</span> ${q.analysis}<br><span class="font-bold mt-2 block">正确答案: ${formatAnswer(q)}</span>`;
+                document.querySelectorAll('.option-btn').forEach(b => {
                     const idx = parseInt(b.dataset.idx); 
                     if (((q.type === 'single' || q.type === 'judge') && idx === q.answer) || (q.type === 'multiple' && q.answer.includes(idx))) { b.classList.add('correct'); b.classList.remove('selected'); }
                     else if (b.classList.contains('selected')) { b.classList.add('wrong'); b.classList.remove('selected'); } 
@@ -395,11 +397,10 @@
                 }
             }
             state.singleStage = 'reviewing'; document.getElementById('btn-action').innerText = '下一题';
-            if (state.mode !== 'exam') {
+            if (state.mode === 'speed') {
                 clearInterval(state.timer);
-                stopIntensityLoop(); // <--- 添加这行：提交单题后停止加速
-                // 并重置强度，防止背景卡在高速状态
-                if (bgManager) bgManager.setIntensity(0); 
+                stopIntensityLoop(); // 停止单题加速
+                if (bgManager) bgManager.setIntensity(0);
             }
 
             updateGlobalProgress();

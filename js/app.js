@@ -38,15 +38,6 @@ var BaseTheme = class {
                 console.error("BackgroundManager class not found. Check core.js");
             }
             
-            // 检测是否有扫码验证请求（已禁用：等待重构）
-            const urlParams = new URLSearchParams(window.location.search);
-            const msspCode = urlParams.get('mssp');
-            if (msspCode) {
-                // 延迟一点等页面和 Lucide 图标加载完
-                // setTimeout(() => runMSSPVerification(msspCode), 800);
-                console.warn('[验证] MSSP验证功能已禁用，URL参数将被忽略');
-            }
-
             // 3. 检测新用户
             if (!localStorage.getItem('user_name')) {
                 setTimeout(() => {
@@ -66,6 +57,14 @@ var BaseTheme = class {
                 }
                 updateDashboard();
                 loadSettingsToUI();
+                
+                // 5. 题库加载完成后，检测 MSSP 验证（URL 参数）
+                const urlParams = new URLSearchParams(window.location.search);
+                const msspCode = urlParams.get('mssp');
+                if (msspCode) {
+                    // 延迟一点等页面和 Lucide 图标加载完
+                    setTimeout(() => runMSSPVerification(msspCode), 300);
+                }
             });
         };
 

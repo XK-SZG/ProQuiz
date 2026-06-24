@@ -25,8 +25,8 @@
     <script src="dynamic_background/theme_cosmic.js"></script>
 
     <!-- 其他库 -->
-    <!-- 二维码库已移除，等待重构 -->
-    <!-- <script src="lib/qrcode.min.js"></script> -->
+    <!-- 二维码库（PSRS v2 重构版） -->
+    <script src="lib/qrcode.min.js"></script>
 
     <!-- 配置 Tailwind 暗黑模式 -->
     <script>
@@ -49,6 +49,7 @@
     <script src="js/quiz-memo.js"></script>
     <script src="js/quiz-scroll.js"></script>
     <script src="js/quiz-engine.js"></script>
+    <script src="js/psrs-codec.js"></script>    <!-- PSRS v2 编解码器（必须在 mssp.js 之前） -->
     <script src="js/mssp.js"></script>
     <script src="js/app.js"></script>
 
@@ -309,8 +310,8 @@
                 <p id="res-greeting" class="text-slate-500 dark:text-slate-400 mb-2"></p>
                 <p id="res-timestamp" class="text-xs text-slate-400 dark:text-slate-500 mb-2"></p>
                 <div class="grid grid-cols-2 gap-4 max-w-md mx-auto mb-2">
-                    <div class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm"><p class="text-xs text-slate-500 uppercase">实得分数</p><div class="flex items-baseline justify-center gap-1 mt-2"><h3 id="res-score" class="text-3xl font-bold text-indigo-600 dark:text-indigo-400">0</h3><span class="text-sm text-slate-400">/ <span id="res-total">100</span></span></div></div>
-                    <div class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm"><p class="text-xs text-slate-500 uppercase">平均速度</p><h3 id="res-time" class="text-3xl font-bold text-slate-800 dark:text-slate-100 mt-2">0s</h3></div>
+                    <div class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm"><p class="text-xs text-slate-500 uppercase">实得分数</p><div class="flex items-baseline justify-center gap-1 mt-2"><h3 id="res-score" class="text-3xl font-bold text-indigo-600 dark:text-indigo-400">0</h3><span class="text-sm text-slate-400">/ <span id="res-total">100</span></span></div></div>
+                    <div class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-4 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm"><p class="text-xs text-slate-500 uppercase">平均速度</p><h3 id="res-time" class="text-3xl font-bold text-slate-800 dark:text-slate-100 mt-2">0s</h3></div>
                 </div>
                 <div class="flex justify-center gap-4 mb-2">
                     <button onclick="switchView('dashboard')" class="px-8 py-3 bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700">返回首页</button>
@@ -318,6 +319,8 @@
                 </div>
                 <!-- 动态生成的成绩单卡片 -->
                 <div id="mssp-report-card" class="relative max-w-[350px] mx-auto bg-white p-3 rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <!-- 安全画布：置于底层，增加不透明度 -->
+                <canvas id="security-canvas" class="absolute inset-0 w-full h-full"></canvas>
                 
                 <!-- 内容层 -->
                 <div class="relative z-10">
@@ -334,17 +337,14 @@
                         </div>
                     </div>
                     
-                    <!-- 二维码容器：显示占位信息 -->
-                    <div id="qrcode-container" class="bg-slate-50 p-8 rounded-lg mx-auto w-56 h-56 flex items-center justify-center border border-slate-100">
-                        <div class="text-center text-slate-400">
-                            <i data-lucide="qr-code" class="w-12 h-12 mx-auto mb-2 opacity-30"></i>
-                            <p class="text-xs">成绩单功能<br>正在重构中</p>
-                        </div>
+                    <!-- 二维码容器：透明背景让动态画布透过 -->
+                    <div id="qrcode-container" class="p-1.5 rounded-lg mx-auto w-84 h-84 flex items-center justify-center">
+                        <!-- 二维码将在这里动态生成，透明背景，动态画布透过显示 -->
                     </div>
                     
                     <p class="mt-2 text-[9px] text-center text-slate-400 leading-tight">
-                        此功能正在重构，暂时不可用。<br>
-                        <span id="report-fingerprint" class="font-mono">---</span>
+                        此成绩单由 PSRS 协议加密。篡改文字会导致指纹校验失效。<br>
+                        Verification ID: <span id="report-fingerprint" class="font-mono">---</span>
                     </p>
                 </div>
             </div>
@@ -352,14 +352,6 @@
 
             <!-- VERIFY RESULT VIEW -->
             <section id="view-verify-result" class="view-section hidden h-[calc(100vh-64px)] flex flex-col">
-                <!-- 禁用提示横幅 -->
-                <div class="shrink-0 bg-amber-50 dark:bg-amber-900/20 border-b border-amber-200 dark:border-amber-800 p-3 text-center">
-                    <div class="flex items-center justify-center gap-2 text-amber-800 dark:text-amber-300 text-sm">
-                        <i data-lucide="construction" class="w-4 h-4"></i>
-                        <span>二维码验证功能正在重构中，暂时不可用</span>
-                    </div>
-                </div>
-                
                 <div class="shrink-0 px-4 py-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800" id="verify-topbar-wrapper">
                     <div id="verify-status-header" class="flex items-center justify-between flex-wrap gap-2 transition-colors duration-300">
                         <div class="flex items-center gap-3">
@@ -567,18 +559,18 @@
                     </div>
                 </div>
 
-                <!-- 成绩单安全设置模块（已禁用） -->
-                <div class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4 mb-6 opacity-50 pointer-events-none">
+                <!-- 成绩单安全设置模块（PSRS v2 已重构） -->
+                <div class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4 mb-6">
                     <h3 class="font-bold mb-2 flex items-center gap-2">
                         <i data-lucide="shield-check" class="w-4 h-4 text-indigo-600"></i>
                         成绩单安全设置
-                        <span class="text-xs font-normal text-amber-600 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/30 px-2 py-0.5 rounded">功能重构中</span>
+                        <span class="text-xs font-normal text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/30 px-2 py-0.5 rounded">PSRS v2</span>
                     </h3>
                     <div>
-                        <label class="block text-sm font-medium text-slate-600 dark:text-slate-400 mb-1">教师核验口令 (MSSP 协议密钥)</label>
+                        <label class="block text-sm font-medium text-slate-600 dark:text-slate-400 mb-1">教师核验口令 (PSRS 协议密钥)</label>
                         <div class="relative">
-                            <input type="password" id="cfg-verify-pwd" disabled class="w-full p-2 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg dark:text-white cursor-not-allowed" placeholder="功能暂不可用">
-                            <p class="text-[10px] text-slate-400 mt-1">注：此功能正在重构，暂时不可用。</p>
+                            <input type="password" id="cfg-verify-pwd" onchange="autoSaveSettings()" class="w-full p-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg dark:text-white focus:ring-2 focus:ring-indigo-500 outline-none transition-all" placeholder="留空则仅使用 CRC-16 校验">
+                            <p class="text-[10px] text-slate-400 mt-1">注：设置口令后将启用 HMAC-SHA256 防篡改校验，提高安全性。留空则仅使用 CRC-16 完整性检测。</p>
                         </div>
                     </div>
                 </div>

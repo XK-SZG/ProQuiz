@@ -180,19 +180,26 @@
             background: white; /* 成绩单强制使用白色背景，模拟真实纸质感 */
             color: #1e293b;
         }
-        /* 防止二维码容器在暗黑模式下反色导致无法识别 */
+        /* 二维码容器：透明背景，让动态画布透过 */
         #qrcode-container {
             overflow: hidden;
+            background: transparent !important;
         }
         #qrcode-container img,
         #qrcode-container canvas {
             max-width: 100%;
+            background: transparent !important;
             max-height: 100%;
             width: 100% !important;
             height: 100% !important;
             display: block;
             margin: 0 auto;
             object-fit: contain;
+            /* 禁用图像平滑，保持二维码清晰锐利 */
+            image-rendering: -moz-crisp-edges;
+            image-rendering: -webkit-crisp-edges;
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
         }
         #security-canvas {
             pointer-events: none;

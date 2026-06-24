@@ -3,27 +3,27 @@ function renderMistakes() {
             const mistakes = JSON.parse(localStorage.getItem('quiz_mistakes')) || []; 
             if (mistakes.length === 0) { list.innerHTML = '<div class="text-center py-10 text-slate-400 dark:text-slate-600">目前没有错题！</div>'; 
             return; 
-        } 
+        }
         list.innerHTML = mistakes.map(m => `
             <div class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-5 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
                 <span class="text-xs font-bold text-rose-500 bg-rose-50 dark:bg-rose-900/30 px-2 py-1 rounded uppercase">
-                    ${m.type}
+                    ${m.type || '未知'}
                 </span>
                 <h4 class="font-bold text-slate-800 dark:text-slate-100 mt-2 mb-2">
-                    ${m.question}
+                    ${m.question || m.question_text || '暂无题目描述'}
                 </h4>
                 <div class="text-sm text-slate-600 dark:text-slate-400 bg-slate-50 dark:bg-slate-800 p-3 rounded space-y-2">
                     <p>
-                        <span class="font-bold">解析：</span> 
-                        ${m.analysis}
+                        <span class="font-bold">解析：</span>
+                        ${m.analysis || '暂无解析'}
                     </p>
                     <p class="text-slate-500 dark:text-slate-500">
-                        <span class="font-bold">答案：</span> 
-                        ${m.type === 'short' ? m.answer : formatAnswer(m)}
+                        <span class="font-bold">答案：</span>
+                        ${m.type === 'short' ? (m.answer || '暂无答案') : (typeof formatAnswer === 'function' ? formatAnswer(m) : m.answer)}
                     </p>
                 </div>
             </div>
-            `).join(''); 
+            `).join('');
         }
         
         function clearMistakes() { 

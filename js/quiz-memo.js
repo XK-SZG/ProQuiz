@@ -207,11 +207,21 @@ function renderMemoStep() { document.getElementById('memo-area').classList.remov
             // 3. 切换视图（必须先切换，Card 才有物理尺寸）
             switchView('result');
 
-            // 4. 渲染报表（已禁用：等待重构）
-            // requestAnimationFrame(() => {
-            //     renderMSSPReport(name, earned, timeSpent);
-            // });
-            console.log('[成绩单] 二维码功能已禁用，等待重构');
+            // 4. 渲染报表（PSRS v2 重构版）
+            requestAnimationFrame(() => {
+                renderMSSPReport({
+                    name: name,
+                    earned: earned,
+                    total: total,
+                    timeSpent: timeSpent,
+                    startTime: state.startTime,
+                    mode: state.mode,
+                    selectedSets: state.selectedSets,
+                    questions: state.questions,
+                    answers: state.answers,
+                    answersScore: state.answersScore
+                });
+            });
 
             // 5. 存储数据
             const h = JSON.parse(localStorage.getItem('quiz_history')) || []; 
